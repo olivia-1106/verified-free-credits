@@ -24,7 +24,7 @@ LANGS = {
     "zh": {
         "file": "README.md", "label": "简体中文",
         "title": "免费额度实测数据库",
-        "intro": "免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。",
+        "intro": "免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库持续更新**：新平台核实后增补，过期条目标记保留，变更见 CHANGELOG。",
         "stats": "共 **{n}** 条 · 实测可领 {v} · 陷阱 {t} · 有门槛 {g} · 已过期 {e} · 更新于 {u}",
         "site": "筛选站", "data": "结构化数据", "changelog": "变更日志",
         "note": "只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。",
@@ -44,7 +44,7 @@ LANGS = {
     "en": {
         "file": "README.en.md", "label": "English",
         "title": "Verified Free Credits",
-        "intro": "Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules.",
+        "intro": "Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Actively maintained**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.",
         "stats": "**{n}** entries · verified {v} · traps {t} · gated {g} · expired {e} · updated {u}",
         "site": "Filterable site", "data": "structured data", "changelog": "changelog",
         "note": "Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.",
@@ -62,7 +62,7 @@ LANGS = {
     "zht": {
         "file": "README.zh-TW.md", "label": "繁體中文（粵語）",
         "title": "免費額度實測資料庫",
-        "intro": "免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。",
+        "intro": "免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫會持續更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。",
         "stats": "共 **{n}** 條 · 實測領到 {v} · 陷阱 {t} · 有門檻 {g} · 已過期 {e} · 更新於 {u}",
         "site": "篩選站", "data": "結構化數據", "changelog": "變更記錄",
         "note": "只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。",
@@ -82,7 +82,7 @@ LANGS = {
     "ja": {
         "file": "README.ja.md", "label": "日本語",
         "title": "無料クレジット実測データベース",
-        "intro": "無料のクラウド / GPU / AI API / 開発者ツール向けクレジットを、公式サイトの宣伝文句と、実際にアカウントへ付与された内容に分けて記録しています。カード登録の罠、地域制限、電話・本人確認の壁、有効期限とチェックインのルールまで含みます。",
+        "intro": "無料のクラウド / GPU / AI API / 開発者ツール向けクレジットを、公式サイトの宣伝文句と、実際にアカウントへ付与された内容に分けて記録しています。カード登録の罠、地域制限、電話・本人確認の壁、有効期限とチェックインのルールまで含みます。**継続的に更新しています**：新しい特典は確認でき次第追加し、終了したものも印を付けて残します。変更は CHANGELOG に記録します。",
         "stats": "全 **{n}** 件 · 取得確認済み {v} · 罠 {t} · 条件あり {g} · 終了 {e} · 更新 {u}",
         "site": "絞り込みサイト", "data": "構造化データ", "changelog": "変更履歴",
         "note": "公開されている条件と実測結果のみを記録しています。キーの共有、大量登録、複数アカウント、リスク管理の回避は扱いません。特典は予告なく変わるため、取得前に公式ページをご確認ください。",
@@ -181,11 +181,11 @@ def index_html():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verified Free Credits — claimed vs actually credited</title>
-<meta name="description" content="{len(OFFERS)} free cloud, GPU, AI API and dev-tool offers checked by signing up: landing-page claims vs what actually lands in the account, card traps, region limits, expiry and check-in rules.">
+<meta name="description" content="{len(OFFERS)} free cloud, GPU, AI API and dev-tool offers checked by signing up: landing-page claims vs what actually lands in the account, card traps, region limits, expiry and check-in rules. **Actively maintained**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.">
 <link rel="canonical" href="https://olivia-1106.github.io/verified-free-credits/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Verified Free Credits — claimed vs actually credited">
-<meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules.">
+<meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules. **Actively maintained**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.">
 <meta property="og:url" content="https://olivia-1106.github.io/verified-free-credits/">
 <meta name="twitter:card" content="summary">
 <style>
@@ -221,7 +221,7 @@ input {{ flex:1; min-width:180px; }}
 <p class="sub">Free cloud, GPU, AI API and dev-tool credits, checked by actually
 signing up: landing-page claims vs what lands in the account, card traps,
 region limits, expiry and check-in rules. Updated {html.escape(UPDATED)},
-{len(OFFERS)} offers. Always confirm on the official page before claiming.<br>
+{len(OFFERS)} offers. Always confirm on the official page before claiming. <strong>Actively maintained</strong> — new offers are added as they are verified, expired ones stay listed and marked.<br>
 <a href="https://github.com/olivia-1106/verified-free-credits">GitHub repo</a> ·
 <a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.en.md">Full table (English)</a> ·
 <a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.md">简体中文</a> ·

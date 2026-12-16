@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English** · [繁體中文（粵語）](README.zh-TW.md) · [日本語](README.ja.md)
 
-Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules.
+Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Actively maintained**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.
 
 **42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-16
 
