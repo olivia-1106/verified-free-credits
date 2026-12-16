@@ -176,15 +176,15 @@ def index_html():
     cats = sorted({c for o in OFFERS for c in o["category"]})
     cat_opts = "".join(f'<option value="{c}">{c}</option>' for c in cats)
     return f"""<!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>免费额度实测数据库 · Verified Free Credits</title>
-<meta name="description" content="{len(OFFERS)} 家免费云 / GPU / AI API / 开发者工具额度实测：官网宣称 vs 账号实测到账，绑卡陷阱、地区限制、到期与签到规则。">
+<title>Verified Free Credits — claimed vs actually credited</title>
+<meta name="description" content="{len(OFFERS)} free cloud, GPU, AI API and dev-tool offers checked by signing up: landing-page claims vs what actually lands in the account, card traps, region limits, expiry and check-in rules.">
 <link rel="canonical" href="https://olivia-1106.github.io/verified-free-credits/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="免费额度实测数据库 · Verified Free Credits">
+<meta property="og:title" content="Verified Free Credits — claimed vs actually credited">
 <meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules.">
 <meta property="og:url" content="https://olivia-1106.github.io/verified-free-credits/">
 <meta name="twitter:card" content="summary">
@@ -217,31 +217,34 @@ input {{ flex:1; min-width:180px; }}
 </head>
 <body>
 <main>
-<h1>免费额度实测数据库 · Verified Free Credits</h1>
-<p class="sub">免费云 / GPU / AI API / 开发者工具额度：官网宣称 vs 账号实测到账，
-绑卡陷阱、地区限制、到期与签到规则。更新于 {html.escape(UPDATED)}，共 {len(OFFERS)} 条。
-领取前以官方页面为准。<br>
-Free cloud, GPU, AI API and dev-tool credits: landing-page claims vs what
-actually lands in the account — card traps, region limits, expiry and
-check-in rules. <a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.en.md">Read the full table in English →</a></p>
+<h1>Verified Free Credits</h1>
+<p class="sub">Free cloud, GPU, AI API and dev-tool credits, checked by actually
+signing up: landing-page claims vs what lands in the account, card traps,
+region limits, expiry and check-in rules. Updated {html.escape(UPDATED)},
+{len(OFFERS)} offers. Always confirm on the official page before claiming.<br>
+<a href="https://github.com/olivia-1106/verified-free-credits">GitHub repo</a> ·
+<a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.en.md">Full table (English)</a> ·
+<a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.md">简体中文</a> ·
+<a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.zh-TW.md">繁體中文（粵語）</a> ·
+<a href="https://github.com/olivia-1106/verified-free-credits/blob/main/README.ja.md">日本語</a></p>
 <div class="filters">
-<select id="status"><option value="">全部状态</option>
-<option value="verified">✅ 实测可领</option><option value="trap">🪤 陷阱避坑</option>
-<option value="gated">🚧 有门槛</option><option value="expired">⌛ 已过期</option></select>
-<select id="cat"><option value="">全部品类</option>{cat_opts}</select>
-<select id="card"><option value="">绑卡不限</option>
-<option value="no">免绑卡</option><option value="yes">要绑卡</option></select>
-<input id="q" type="search" placeholder="搜索名称、模型、坑…">
+<select id="status"><option value="">All statuses</option>
+<option value="verified">✅ Verified claimable</option><option value="trap">🪤 Traps</option>
+<option value="gated">🚧 Gated</option><option value="expired">⌛ Expired</option></select>
+<select id="cat"><option value="">All categories</option>{cat_opts}</select>
+<select id="card"><option value="">Card: any</option>
+<option value="no">No card</option><option value="yes">Card required</option></select>
+<input id="q" type="search" placeholder="Search name, model, pitfall…">
 </div>
 <div class="count" id="count"></div>
 <div id="list"></div>
 </main>
 <script>
 const OFFERS = {data_js};
-const STATUS = {{verified:"✅ 实测可领", trap:"🪤 陷阱", gated:"🚧 有门槛",
-  expired:"⌛ 已过期", unverified:"❔ 未核实"}};
-const CARD = {{no:"免绑卡", yes:"要绑卡", at_redemption:"兑换时强制绑卡",
-  verification_hold:"验证扣款"}};
+const STATUS = {{verified:"✅ Verified", trap:"🪤 Trap", gated:"🚧 Gated",
+  expired:"⌛ Expired", unverified:"❔ Unverified"}};
+const CARD = {{no:"No card", yes:"Card required", at_redemption:"Card forced at redemption",
+  verification_hold:"Verification hold"}};
 const $ = id => document.getElementById(id);
 function render() {{
   const s=$("status").value, c=$("cat").value, card=$("card").value,
@@ -250,15 +253,15 @@ function render() {{
     (!s || o.status===s) && (!c || o.category.includes(c)) &&
     (!card || (card==="no" ? o.card_required==="no" : o.card_required!=="no")) &&
     (!q || JSON.stringify(o).toLowerCase().includes(q)));
-  $("count").textContent = rows.length + " / " + OFFERS.length + " 条";
+  $("count").textContent = rows.length + " / " + OFFERS.length + " offers";
   $("list").innerHTML = rows.map(o => `
     <article class="card">
       <h2>${{o.source_url ? `<a href="${{o.source_url}}" target="_blank" rel="noopener">${{o.name}}</a>` : o.name}}</h2><span class="badge">${{STATUS[o.status]||o.status}}</span>
       <span class="badge">${{CARD[o.card_required]||""}}</span>
-      <p class="meta">${{o.category.join(" · ")}}${{o.expiry ? " · 到期 "+o.expiry : ""}}${{o.renewal ? " · "+o.renewal : ""}} · 核实 ${{o.verified_date||""}}</p>
-      <p class="claim">宣称：${{o.offer_claimed||""}}</p>
-      <p class="real">实测：${{o.offer_verified||""}}</p>
-      ${{(o.pitfalls||[]).length ? `<p class="pit">⚠ ${{o.pitfalls.join("；")}}</p>` : ""}}
+      <p class="meta">${{o.category.join(" · ")}}${{o.expiry ? " · expires "+o.expiry : ""}}${{o.renewal ? " · "+o.renewal : ""}} · verified ${{o.verified_date||""}}</p>
+      <p class="claim">Claimed: ${{o.offer_claimed||""}}</p>
+      <p class="real">Verified: ${{o.offer_verified||""}}</p>
+      ${{(o.pitfalls_en||o.pitfalls||[]).length ? `<p class="pit">⚠ ${{(o.pitfalls_en||o.pitfalls).join("; ")}}</p>` : ""}}
     </article>`).join("");
 }}
 ["status","cat","card","q"].forEach(id => $(id).addEventListener("input", render));
