@@ -74,7 +74,8 @@ def readme(lang):
             f"共 **{len(OFFERS)}** 条 · 实测可领 {counts['verified']} · "
             f"陷阱 {counts['trap']} · 有门槛 {counts['gated']} · "
             f"已过期 {counts['expired']} · 更新于 {UPDATED}\n",
-            "筛选站：`index.html`（GitHub Pages）· 结构化数据："
+            "筛选站：[olivia-1106.github.io/verified-free-credits]"
+            "(https://olivia-1106.github.io/verified-free-credits/) · 结构化数据："
             "[`data/offers.json`](data/offers.json) · 变更日志："
             "[`CHANGELOG.md`](CHANGELOG.md) · "
             "[English](README.en.md)\n",
@@ -91,7 +92,8 @@ def readme(lang):
             f"**{len(OFFERS)}** entries · verified {counts['verified']} · "
             f"traps {counts['trap']} · gated {counts['gated']} · "
             f"expired {counts['expired']} · updated {UPDATED}\n",
-            "Filterable site: `index.html` (GitHub Pages) · structured "
+            "Filterable site: [olivia-1106.github.io/verified-free-credits]"
+            "(https://olivia-1106.github.io/verified-free-credits/) · structured "
             "data: [`data/offers.json`](data/offers.json) · changelog: "
             "[`CHANGELOG.md`](CHANGELOG.md) · [简体中文](README.md)\n",
             "> Public terms and first-hand verification only. No shared "
@@ -105,6 +107,13 @@ def readme(lang):
             out.append(f"## {titles[status]}（{len(group)}）\n" if lang == "zh"
                        else f"## {titles[status]} ({len(group)})\n")
             out.append(table(group, lang))
+    if lang == "zh":
+        out.append("## 许可\n\n代码 MIT；数据与文档 CC BY 4.0（转载请署名回链）。"
+                   "详见 [LICENSE](LICENSE)。\n")
+    else:
+        out.append("## License\n\nCode: MIT. Data and documentation: "
+                   "CC BY 4.0 (attribution with a link back). "
+                   "See [LICENSE](LICENSE).\n")
     return "\n".join(out)
 
 
@@ -118,6 +127,13 @@ def index_html():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>免费额度实测数据库 · Verified Free Credits</title>
+<meta name="description" content="{len(OFFERS)} 家免费云 / GPU / AI API / 开发者工具额度实测：官网宣称 vs 账号实测到账，绑卡陷阱、地区限制、到期与签到规则。">
+<link rel="canonical" href="https://olivia-1106.github.io/verified-free-credits/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="免费额度实测数据库 · Verified Free Credits">
+<meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules.">
+<meta property="og:url" content="https://olivia-1106.github.io/verified-free-credits/">
+<meta name="twitter:card" content="summary">
 <style>
 :root {{ color-scheme: light dark; --bg:#fff; --fg:#1a1a1a; --muted:#666;
   --card:#f6f6f6; --line:#ddd; --accent:#2563eb; }}

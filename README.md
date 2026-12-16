@@ -4,7 +4,7 @@
 
 共 **42** 条 · 实测可领 25 · 陷阱 3 · 有门槛 10 · 已过期 4 · 更新于 2026-12-16
 
-筛选站：`index.html`（GitHub Pages）· 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md) · [English](README.en.md)
+筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md) · [English](README.en.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
@@ -69,3 +69,7 @@
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | llm-api | Free API access | New sign-ups closed at check time | 否 |  | 2026-12-02 | 新注册关闭 |
 | **[Lightning AI](https://lightning.ai/)** | gpu, cloud | Free GPU studios | New sign-ups closed at check time | 否 |  | 2026-12-02 | 新注册关闭 |
 | **[Packet.ai](https://packet.ai/token-factory)** | llm-api | Free inference period | Free period ended 2026-12-16 08:00 HKT; Hong Kong listed as restricted region in terms | 否 | 2026-12-16 | 2026-12-16 | 免费期后按 token 扣钱包，Reserved 模型按分钟收费勿误开 |
+
+## 许可
+
+代码 MIT；数据与文档 CC BY 4.0（转载请署名回链）。详见 [LICENSE](LICENSE)。

@@ -4,7 +4,7 @@ Free cloud, GPU, AI API and dev-tool credits — every entry separates the landi
 
 **42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-16
 
-Filterable site: `index.html` (GitHub Pages) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md) · [简体中文](README.md)
+Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md) · [简体中文](README.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 
@@ -69,3 +69,7 @@ Filterable site: `index.html` (GitHub Pages) · structured data: [`data/offers.j
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | llm-api | Free API access | New sign-ups closed at check time | No |  | 2026-12-02 | New sign-ups closed |
 | **[Lightning AI](https://lightning.ai/)** | gpu, cloud | Free GPU studios | New sign-ups closed at check time | No |  | 2026-12-02 | New sign-ups closed |
 | **[Packet.ai](https://packet.ai/token-factory)** | llm-api | Free inference period | Free period ended 2026-12-16 08:00 HKT; Hong Kong listed as restricted region in terms | No | 2026-12-16 | 2026-12-16 | Per-token wallet billing after the free period; Reserved models bill per minute, do not open by mistake |
+
+## License
+
+Code: MIT. Data and documentation: CC BY 4.0 (attribution with a link back). See [LICENSE](LICENSE).
