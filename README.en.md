@@ -1,10 +1,12 @@
 # Verified Free Credits
 
+[简体中文](README.md) · **English** · [繁體中文（粵語）](README.zh-TW.md) · [日本語](README.ja.md)
+
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules.
 
 **42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-16
 
-Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md) · [简体中文](README.md)
+Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 

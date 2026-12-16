@@ -1,0 +1,77 @@
+# 免費額度實測資料庫
+
+[简体中文](README.md) · [English](README.en.md) · **繁體中文（粵語）** · [日本語](README.ja.md)
+
+免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。
+
+共 **42** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 4 · 更新於 2026-12-16
+
+篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
+
+> 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
+
+## ✅ 實測領到（25）
+
+| 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
+|---|---|---|---|---|---|---|---|
+| **[AgentRouter](https://agentrouter.org)** | LLM API, 簽到 | 每日簽到額度 | 每日簽到 $25（登出再登入一次）；得 2 個模型；長期唔用額度可能被收回 | 唔使 | 每日簽到 | 2026-12-16 | 得 2 個模型，寫錯模型名會報 503；長期唔用，額度可能被收回 |
+| **[Articul8 Bivia](https://app.articul8.ai/plan)** | LLM API | 10 億免費 tokens | 到帳 10 億 tokens（唔係 100 億），90 日過期；Bivia 係俾帶信心分數嘅類型化決定嘅決策模型，唔係聊天模型 | 唔使 | 註冊起 90 日 | 2026-12-06 | 係決策模型，唔係聊天模型；key 只係建立嗰陣顯示一次 |
+| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免費額度 | 到帳 $20.00，2026-12-31 過期；得一個模型（DeepSeek V4.1 Flash） | 唔使 | 2026-12-31 | 2026-12-11 | 實際到帳得宣稱嘅五分之一 |
+| **[Cloady](https://cloady.com/)** | 雲端 | 免費應用託管 | 免費檔：每月 10GB 流量、100 萬次 HTTP 請求、4 CPU 小時、360 GB-hours 記憶體；長期免費地區得德國 EU1、美國東、美國西 | 唔使 | 每月 1 號 UTC 重置 | 2026-12-02 | 7 日冇流量會自動暫停，要手動重啟；超規格上限，成個 workspace 變收費；得一個免費 workspace，唔好刪 |
+| **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | LLM API, 雲端 | 每日免費 neurons | 免費計劃有每日 neuron 額度 | 唔使 | 每日刷新 | 2026-12-02 |  |
+| **[Cohere](https://dashboard.cohere.com/api-keys)** | LLM API | 試用 key | 每月 1,000 次 API 調用，Chat 每個模型 20 RPM，只限非商業用途 | 唔使 | 每月刷新 | 2026-12-05 | 只限非商業用途 |
+| **[Firecrawl](https://www.firecrawl.dev/)** | 搜尋, 開發者工具 | 每月 1,000 credits 免費 | 帳戶到帳 1,025（計劃 1,000 + 獎勵 25），每月刷新，唔使綁卡 | 唔使 | 每月刷新 | 2026-12-15 | Smart Upgrade 預設係閂嘅，唔好誤開自動升級 |
+| **[Freebuff](https://freebuff.com/)** | LLM API, 開發者工具 | 每日 30 小時免費 | 香港帳戶每日 5 小時，下晝 4 點（HKT）補充；額度會跟連線地區變 | 唔使 | 每日刷新 | 2026-12-12 | 地區決定額度，香港得宣稱嘅六分之一；額度跟連線出口變，冇鎖定 |
+| **[Gamma](https://gamma.app/)** | 開發者工具, 圖片 | 免費計劃 credits | 400 credits，唔會刷新；每份最多 10 張投影片；匯出有水印 | 唔使 |  | 2026-12-06 | 額度唔刷新，用晒要靠推薦或者升級 |
+| **[GitHub Codespaces](https://github.com/features/codespaces)** | 雲端, 開發者工具 | 個人帳戶免費檔 | 每月 120 core-hours + 15 GB-month 儲存（2 核機約 60 小時/月），預設 $0 消費上限，唔使綁卡 | 唔使 | 每月刷新 | 2026-12-13 | 用完要停機慳額度，閒置預設 30 分鐘停機；唔適合 24 小時長開 |
+| **[GitHub Copilot Free](https://github.com/features/copilot)** | 開發者工具 | Copilot 免費檔 | Copilot Free 用得；Copilot Student 要學生身份 | 唔使 |  | 2026-12-07 | 學生版要核實學生身份 |
+| **[Gladia](https://www.gladia.io/)** | 語音 | €50 免費額度 | €50 到帳，唔使綁卡（Solaria-3 非同步轉寫約 312 小時） | 唔使 |  | 2026-12-07 |  |
+| **[Google Colab](https://colab.research.google.com/)** | GPU, 雲端 | 免費 GPU 筆記本 | 免費檔有每週 GPU 配額（實測約 30 小時/週）同 TPU 配額；只有部分比賽/TPU 要身份驗證 | 唔使 | 每週配額 | 2026-11-22 | GPU 型號同時間會跟負載浮動 |
+| **[Groq](https://console.groq.com/keys)** | LLM API | 免費計劃 | 永久免費，唔使綁卡；按模型限額，例如 Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | 唔使 |  | 2026-12-11 | 電郵魔法連結好易過期，用 Google 登入穩陣啲 |
+| **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | GPU | Spaces 免費 GPU | 免費帳戶有 ZeroGPU 配額 | 唔使 |  | 2026-12-02 | 配額按日計，旺季要排隊 |
+| **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | 搜尋, LLM API | 10,000,000 免費 tokens | 1000 萬 tokens 已核實；100 RPM / 100K TPM；只限非商業用途 | 唔使 |  | 2026-12-05 | 只限非商業用途；完整 key 只係建立嗰陣顯示 |
+| **[Kaggle](https://www.kaggle.com/)** | GPU, 雲端 | 免費 GPU 筆記本 | 用 Google 帳戶登入就有 GPU/TPU 筆記本配額 | 唔使 | 每週配額 | 2026-11-22 |  |
+| **[Oumi](https://oumi.ai/)** | LLM API | 新用戶 $50 額度 | 個人電郵得 $25（公司電郵先有 $50），有效期至 2027-03-11 | 唔使 | 2027-03-11 | 2026-12-11 | 個人電郵得一半 |
+| **[Prized](https://prized.dev/dashboard)** | 雲端 | $30 免費額度 | 一次性 $30 到帳；Nano 開發盒 2 vCPU / 2GB / 40GB，$0.014/小時，閒置 2 小時自動暫停 | 唔使 |  | 2026-12-04 | 額度約 3 個月量級，冇明確到期日 |
+| **[Simular Box](https://box.simular.ai/)** | 雲端 | 免費雲端電腦 | Free 計劃 $0，一次性 5,000 credits；實測部機 2 核 / 3.8Gi 記憶體 / 20G 硬碟；閒置會瞓，閒置 14 日會刪 | 唔使 |  | 2026-12-12 | 實測規格低過宣傳預期；閒置 14 日會刪，要定期喚醒 |
+| **[SubQ Savant](https://console.subq.ai/)** | LLM API | $15 推廣額度 | 帳單核實 $15.00 到帳；4M 上下文預覽模型用得 | 唔使 |  | 2026-12-04 | 頁面冇顯示到期日 |
+| **[Tabstack](https://tabstack.ai/pricing)** | 搜尋, 開發者工具 | 10,000 試用 credits | 10,000 credits 到帳，唔使綁卡，自動充值閂咗；Extract 10 credits/次，Research 250/action | 唔使 |  | 2026-12-11 | Research 一個任務可能行多個 action，消耗高過標價 |
+| **[TestMu Embody](https://www.testmuai.com/)** | 開發者工具 | 5,000 免費 credits（文件） | 到帳 1,000 complementary credits，2027-01-01 過期；免費檔 1 個並行 session、單次最長 30 分鐘 | 唔使 | 2027-01-01 | 2026-12-16 | 實際到帳 1,000，唔係文件寫嘅 5,000；另有 500 credits 要連接第一個 agent 先解鎖，未核實 |
+| **[Veida](https://veida.ai/)** | 圖片, 簽到 | 免費圖片生成額度 | Image v1 唔使 credits 無限用；其他模型要耗 credits；每日簽到加額度，有連續獎勵 | 唔使 | 每日簽到 | 2026-12-16 | 宣稱嘅 172 係首月累計上限，唔係註冊即到帳 |
+| **[VoidAI](https://voidai.app/dashboard/keys)** | LLM API | 每日 125,000 免費 credits | 每日 125,000 到帳，免費計劃永不過期，未用額度可以手動撥入 Vault（上限 250,000） | 唔使 | 每日刷新 | 2026-12-12 | Claude 存取要付費訂閱等條件，免費檔去唔到 |
+
+## 🪤 陷阱避伏（講一套做一套）（3）
+
+| 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
+|---|---|---|---|---|---|---|---|
+| **[Archil](https://archil.com/holiday-hackathon)** | 雲端 | 參加 Holiday Hackathon，GitHub/Google 登入送 $100，唔使綁卡 | 兌換頁強制綁卡開 Developer 計劃（今日 $0，首月後 $10/月，額度用晒按量收費） | 兌換時強制 |  | 2026-12-15 | 官網話唔使綁卡，兌換頁就強制綁卡開付費計劃；官網話額度一個月，兌換頁寫永不過期，講法唔一致 |
+| **[HPC-AI](https://hpc-ai.com/)** | LLM API | 註冊送 $2 | 查咗幾次餘額都係 $0.00，交易記錄係空嘅 | 唔使 |  | 2026-12-11 | 註冊成功頁話已送 $2，實際冇到帳；邀請碼額度名額已滿 |
+| **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | LLM API | 兩個 Flash 模型 $0/1M tokens | 模型真係 $0，但帳單文件要求先綁卡同買 API credits 先調用到 | 要 |  | 2026-12-15 | 免費模型喺付費門檻後面 |
+
+## 🚧 有門檻（綁卡/電話/實名/審核）（10）
+
+| 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
+|---|---|---|---|---|---|---|---|
+| **[AceCloud](https://acecloud.ai/)** | GPU, 雲端 | 約 $200 GPU 額度，唔使綁卡（FAQ） | 要 DigiLocker 個人 KYC 加可退嘅 INR 1.18 Razorpay 付款（可能要印度支付方式）；7 日同 30 日有效期講法唔一致 | 驗證扣款 |  | 2026-12-09 | 話唔使綁卡，但實際要 KYC 加付款驗證；有效期講法唔一致 |
+| **[CloudFerro CREODIAS](https://cloudferro.com/)** | 雲端, GPU | €250 額度 | 只俾企業，個人領唔到 | 唔使 |  | 2026-12-08 | 個人領唔到 |
+| **[Daytona](https://www.daytona.io/)** | 雲端 | 一次性 $200，唔使綁卡 | Gmail 電郵註冊被拒；Google 註冊卡喺電話驗證 | 唔使 |  | 2026-12-08 | 電話驗證先係真正門檻 |
+| **[Deepgram](https://deepgram.com/)** | 語音 | $200 免費額度，唔使綁卡，唔過期 | 電郵註冊多次報 Failed to sign up（過咗 reCAPTCHA 都一樣），帳戶好可能根本冇開到 | 唔使 |  | 2026-12-10 | 註冊流程本身可能卡死，Google 註冊或者搵返密碼未試 |
+| **[E2B](https://e2b.dev/)** | 雲端, 開發者工具 | $100 免費額度 | 餘額 $100.00，2028-01-01 過期，但 API 要先做一次性 $5 綁卡驗證先調用到 | 驗證扣款 | 2028-01-01 | 2026-12-05 | 額度到咗，但唔綁卡驗證就調唔到 API |
+| **[LandingAI ADE](https://landing.ai/)** | 開發者工具 | 1,000 免費 credits | 資格已核實：1,000 credits，90 日過期，唔使綁卡；將文件解析成結構化數據 | 唔使 | 註冊起 90 日 | 2026-12-08 |  |
+| **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | 雲端 | 最高 $150,000 額度 | 入門檔 $200（90 日），要 LinkedIn 驗證同綁卡驗證開 Azure；高檔位要企業驗證同大工作量 | 驗證扣款 |  | 2026-12-10 | 標題數字同入門檔差三個數量級 |
+| **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用戶 36 小時免費 GPU（A10 24GB） | 解鎖 GPU 要內地阿里雲帳戶實名驗證；國際帳戶綁唔到 | 唔使 |  | 2026-12-11 | API 每日次數已改點數制，唔係固定 2,000 次 |
+| **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 圖片 | 新帳戶 100 credits | 資格已查：100 credits，註冊起 7 日有效，唔使綁卡；未領 | 唔使 | 註冊起 7 日 | 2026-12-07 | 註冊起 7 日就過期，有需要先註冊 |
+| **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請之後，狀態一直係 In preparation | 唔使 |  | 2026-12-13 | 要真實項目申請審核；明文禁止 proxy/VPN/中繼用途 |
+
+## ⌛ 已過期 / 已閂（4）
+
+| 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
+|---|---|---|---|---|---|---|---|
+| **[AI21](https://www.ai21.com/)** | LLM API | 免費試用額度 | 核查嗰陣已經閂咗 | 唔使 |  | 2026-12-11 |  |
+| **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免費 API | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |
+| **[Lightning AI](https://lightning.ai/)** | GPU, 雲端 | 免費 GPU studios | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |
+| **[Packet.ai](https://packet.ai/token-factory)** | LLM API | 免費推理期 | 免費期 2026-12-16 朝早 8 點（HKT）完咗；條款將香港列為受限地區 | 唔使 | 2026-12-16 | 2026-12-16 | 免費期後按 token 扣銀包，Reserved 模型按分鐘收費，唔好誤開 |
+
+## 授權
+
+程式碼 MIT；數據同文件 CC BY 4.0（轉載請署名回鏈）。詳見 [LICENSE](LICENSE)。

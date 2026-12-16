@@ -1,10 +1,12 @@
 # 免费额度实测数据库
 
+**简体中文** · [English](README.en.md) · [繁體中文（粵語）](README.zh-TW.md) · [日本語](README.ja.md)
+
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。
 
 共 **42** 条 · 实测可领 25 · 陷阱 3 · 有门槛 10 · 已过期 4 · 更新于 2026-12-16
 
-筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md) · [English](README.en.md)
+筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
@@ -12,63 +14,63 @@
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
-| **[AgentRouter](https://agentrouter.org)** | llm-api, checkin | Daily check-in credit | $25 per daily check-in (logout/login once); only 2 models available; idle accounts may have credit reclaimed | 否 | daily check-in | 2026-12-16 | 模型只有 2 个，写错模型名报 503；长期闲置额度可能被回收 |
-| **[Articul8 Bivia](https://app.articul8.ai/plan)** | llm-api | 1B free tokens | 1.0B free tokens (not 10B), expires in 90 days; Bivia is a decision model returning typed decisions, not a chat model | 否 | 90 days from sign-up | 2026-12-06 | 是决策模型不是聊天模型；key 只显示一次 |
-| **[Asari AI](https://asari.ai/pricing)** | llm-api | $100 free credit | $20.00 credited, expires 2026-12-31; one model only (DeepSeek V4.1 Flash) | 否 | 2026-12-31 | 2026-12-11 | 实际到账是宣称的五分之一 |
-| **[Cloady](https://cloady.com/)** | cloud | Free app hosting | Free tier: 10GB traffic/month, 1M HTTP requests, 4 CPU-hours, 360 GB-hours RAM; long-term free regions only Germany EU1, US East, US West | 否 | monthly, resets 1st UTC | 2026-12-02 | 7 天没流量自动暂停，要手动重启；超规格上限整个 workspace 变付费；只有一个免费 workspace，勿删 |
-| **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | llm-api, cloud | Free tier neurons daily | Free daily neuron allowance on free plan | 否 | daily | 2026-12-02 |  |
-| **[Cohere](https://dashboard.cohere.com/api-keys)** | llm-api | Trial key | 1,000 API calls/month, chat 20 RPM per model, non-commercial only | 否 | monthly | 2026-12-05 | 仅非商业用途 |
-| **[Firecrawl](https://www.firecrawl.dev/)** | search, devtool | 1,000 credits/month free | 1,025 credits on account (1,000 plan + 25 bonus), refreshes monthly, no card | 否 | monthly | 2026-12-15 | Smart Upgrade 默认关，勿误开自动升级 |
-| **[Freebuff](https://freebuff.com/)** | llm-api, devtool | 30 free hours per day | Hong Kong accounts get 5 hours/day, refilling 16:00 HKT; allowance varies by connection region | 否 | daily | 2026-12-12 | 地区决定额度，香港只有宣称的六分之一；额度随连接出口变化，未锁定 |
-| **[Gamma](https://gamma.app/)** | devtool, image | Free plan credits | 400 credits, no refresh; max 10 slides per deck; exports carry watermark | 否 |  | 2026-12-06 | 额度不刷新，用完靠推荐或升级 |
-| **[GitHub Codespaces](https://github.com/features/codespaces)** | cloud, devtool | Free tier for personal accounts | 120 core-hours/month + 15 GB-month storage (2-core machine ≈ 60h/month), $0 spending limit by default, no card | 否 | monthly | 2026-12-13 | 用完停机省额度，闲置默认 30 分钟停机；不适合 24 小时常驻 |
-| **[GitHub Copilot Free](https://github.com/features/copilot)** | devtool | Free Copilot tier | Copilot Free available; Copilot Student requires student status | 否 |  | 2026-12-07 | 学生版要学生身份核验 |
-| **[Gladia](https://www.gladia.io/)** | voice | €50 free credit | €50 credited, no card (async transcription roughly 312 hours on Solaria-3) | 否 |  | 2026-12-07 |  |
-| **[Google Colab](https://colab.research.google.com/)** | gpu, cloud | Free GPU notebooks | Free tier with weekly GPU quota (about 30h/week observed) and TPU quota; identity verification only needed for some competitions/TPU | 否 | weekly quota | 2026-11-22 | GPU 型号和时长随负载浮动 |
-| **[Groq](https://console.groq.com/keys)** | llm-api | Free plan | Free forever, no card; per-model limits e.g. Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | 否 |  | 2026-12-11 | 邮箱魔法链接易过期，Google 登录更稳 |
-| **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | gpu | Free GPU for Spaces | Free ZeroGPU quota for Spaces on free account | 否 |  | 2026-12-02 | 配额按日计，热门时段排队 |
-| **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | search, llm-api | 10,000,000 free tokens | 10M tokens verified; 100 RPM / 100K TPM; non-commercial only | 否 |  | 2026-12-05 | 仅非商业用途；完整 key 只在创建时显示 |
-| **[Kaggle](https://www.kaggle.com/)** | gpu, cloud | Free GPU notebooks | Free GPU/TPU notebook quota with Google account sign-in | 否 | weekly quota | 2026-11-22 |  |
-| **[Oumi](https://oumi.ai/)** | llm-api | $50 new-user credit | $25 with personal email ($50 needs company email), valid to 2027-03-11 | 否 | 2027-03-11 | 2026-12-11 | 个人邮箱只有一半 |
-| **[Prized](https://prized.dev/dashboard)** | cloud | $30 free credit | $30 one-time credit credited; Nano dev box 2 vCPU / 2GB / 40GB at $0.014/hour, auto-pauses after 2h idle | 否 |  | 2026-12-04 | 额度约 3 个月量级，无明确日历到期日 |
-| **[Simular Box](https://box.simular.ai/)** | cloud | Free cloud computer | Free plan $0, one-time 5,000 credits; actual machine 2 cores / 3.8Gi RAM / 20G disk; sleeps when idle, deleted after 14 idle days | 否 |  | 2026-12-12 | 实测规格低于预期宣传；闲置 14 天删除，要定期唤醒 |
-| **[SubQ Savant](https://console.subq.ai/)** | llm-api | $15 promotional credit | $15.00 credit balance verified in billing; 4M-context preview model available | 否 |  | 2026-12-04 | 到期日页面未显示 |
-| **[Tabstack](https://tabstack.ai/pricing)** | search, devtool | 10,000 trial credits | 10,000 credits credited, no card, auto-recharge off; extract 10 credits, research 250/action | 否 |  | 2026-12-11 | Research 一个任务可能跑多个 action，消耗比标价高 |
-| **[TestMu Embody](https://www.testmuai.com/)** | devtool | 5,000 free credits (docs) | 1,000 complementary credits, expires 2027-01-01; free plan 1 parallel session, 30 min max | 否 | 2027-01-01 | 2026-12-16 | 实际到账 1,000 不是文档的 5,000；另有 500 credits 要连接首个 agent 才解锁，未核实 |
-| **[Veida](https://veida.ai/)** | image, checkin | Free image generation credits | Image v1 unlimited at 0 credits; other models cost credits; daily check-in adds credits with streak bonuses | 否 | daily check-in | 2026-12-16 | 宣称的 172 是首月累计上限，不是注册即到账 |
-| **[VoidAI](https://voidai.app/dashboard/keys)** | llm-api | 125,000 free credits daily | 125,000 credits/day credited, free plan never expires, unused credits can roll into Vault (cap 250,000) | 否 | daily | 2026-12-12 | Claude 访问要付费订阅等条件，免费档够不着 |
+| **[AgentRouter](https://agentrouter.org)** | LLM API, 签到 | 每日签到额度 | 每天签到 $25（退出重登一次）；只有 2 个模型；长期闲置额度可能被回收 | 否 | 每日签到 | 2026-12-16 | 模型只有 2 个，写错模型名报 503；长期闲置额度可能被回收 |
+| **[Articul8 Bivia](https://app.articul8.ai/plan)** | LLM API | 10 亿免费 tokens | 到账 10 亿 tokens（不是 100 亿），90 天过期；Bivia 是返回带信心分数的类型化决定的决策模型，不是聊天模型 | 否 | 注册起 90 天 | 2026-12-06 | 是决策模型不是聊天模型；key 只显示一次 |
+| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免费额度 | 到账 $20.00，2026-12-31 过期；只有一个模型（DeepSeek V4.1 Flash） | 否 | 2026-12-31 | 2026-12-11 | 实际到账是宣称的五分之一 |
+| **[Cloady](https://cloady.com/)** | 云 | 免费应用托管 | 免费档：每月 10GB 流量、100 万次 HTTP 请求、4 CPU 小时、360 GB-hours 内存；长期免费区域只有德国 EU1、美国东、美国西 | 否 | 每月 1 日 UTC 重置 | 2026-12-02 | 7 天没流量自动暂停，要手动重启；超规格上限整个 workspace 变付费；只有一个免费 workspace，勿删 |
+| **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | LLM API, 云 | 每日免费 neurons | 免费计划有每日 neuron 额度 | 否 | 每日刷新 | 2026-12-02 |  |
+| **[Cohere](https://dashboard.cohere.com/api-keys)** | LLM API | 试用 key | 每月 1,000 次 API 调用，Chat 每模型 20 RPM，仅非商业用途 | 否 | 每月刷新 | 2026-12-05 | 仅非商业用途 |
+| **[Firecrawl](https://www.firecrawl.dev/)** | 搜索, 开发者工具 | 每月 1,000 credits 免费 | 账号到账 1,025（计划 1,000 + 奖励 25），每月刷新，免绑卡 | 否 | 每月刷新 | 2026-12-15 | Smart Upgrade 默认关，勿误开自动升级 |
+| **[Freebuff](https://freebuff.com/)** | LLM API, 开发者工具 | 每天 30 小时免费 | 香港账号每天 5 小时，16:00 HKT 补充；额度随连接地区变化 | 否 | 每日刷新 | 2026-12-12 | 地区决定额度，香港只有宣称的六分之一；额度随连接出口变化，未锁定 |
+| **[Gamma](https://gamma.app/)** | 开发者工具, 图片 | 免费计划 credits | 400 credits，不刷新；每份最多 10 张幻灯片；导出带水印 | 否 |  | 2026-12-06 | 额度不刷新，用完靠推荐或升级 |
+| **[GitHub Codespaces](https://github.com/features/codespaces)** | 云, 开发者工具 | 个人账号免费档 | 每月 120 core-hours + 15 GB-month 存储（2 核机器约 60 小时/月），默认 $0 消费上限，免绑卡 | 否 | 每月刷新 | 2026-12-13 | 用完停机省额度，闲置默认 30 分钟停机；不适合 24 小时常驻 |
+| **[GitHub Copilot Free](https://github.com/features/copilot)** | 开发者工具 | Copilot 免费档 | Copilot Free 可用；Copilot Student 要学生身份 | 否 |  | 2026-12-07 | 学生版要学生身份核验 |
+| **[Gladia](https://www.gladia.io/)** | 语音 | €50 免费额度 | €50 到账，免绑卡（Solaria-3 异步转写约 312 小时） | 否 |  | 2026-12-07 |  |
+| **[Google Colab](https://colab.research.google.com/)** | GPU, 云 | 免费 GPU 笔记本 | 免费档有每周 GPU 配额（实测约 30 小时/周）和 TPU 配额；只有部分比赛/TPU 要身份验证 | 否 | 每周配额 | 2026-11-22 | GPU 型号和时长随负载浮动 |
+| **[Groq](https://console.groq.com/keys)** | LLM API | 免费计划 | 永久免费，免绑卡；按模型限额，如 Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | 否 |  | 2026-12-11 | 邮箱魔法链接易过期，Google 登录更稳 |
+| **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | GPU | Spaces 免费 GPU | 免费账号有 ZeroGPU 配额 | 否 |  | 2026-12-02 | 配额按日计，热门时段排队 |
+| **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | 搜索, LLM API | 10,000,000 免费 tokens | 1000 万 tokens 已核实；100 RPM / 100K TPM；仅非商业用途 | 否 |  | 2026-12-05 | 仅非商业用途；完整 key 只在创建时显示 |
+| **[Kaggle](https://www.kaggle.com/)** | GPU, 云 | 免费 GPU 笔记本 | Google 账号登录即有 GPU/TPU 笔记本配额 | 否 | 每周配额 | 2026-11-22 |  |
+| **[Oumi](https://oumi.ai/)** | LLM API | 新用户 $50 额度 | 个人邮箱 $25（企业邮箱才 $50），有效期至 2027-03-11 | 否 | 2027-03-11 | 2026-12-11 | 个人邮箱只有一半 |
+| **[Prized](https://prized.dev/dashboard)** | 云 | $30 免费额度 | 一次性 $30 到账；Nano 开发盒 2 vCPU / 2GB / 40GB，$0.014/小时，闲置 2 小时自动暂停 | 否 |  | 2026-12-04 | 额度约 3 个月量级，无明确日历到期日 |
+| **[Simular Box](https://box.simular.ai/)** | 云 | 免费云电脑 | Free 计划 $0，一次性 5,000 credits；实测机器 2 核 / 3.8Gi 内存 / 20G 磁盘；闲置休眠，闲置 14 天删除 | 否 |  | 2026-12-12 | 实测规格低于预期宣传；闲置 14 天删除，要定期唤醒 |
+| **[SubQ Savant](https://console.subq.ai/)** | LLM API | $15 推广额度 | 账单核实 $15.00 到账；4M 上下文预览模型可用 | 否 |  | 2026-12-04 | 到期日页面未显示 |
+| **[Tabstack](https://tabstack.ai/pricing)** | 搜索, 开发者工具 | 10,000 试用 credits | 10,000 credits 到账，免绑卡，自动充值关；Extract 10 credits/次，Research 250/action | 否 |  | 2026-12-11 | Research 一个任务可能跑多个 action，消耗比标价高 |
+| **[TestMu Embody](https://www.testmuai.com/)** | 开发者工具 | 5,000 免费 credits（文档） | 到账 1,000 complementary credits，2027-01-01 过期；免费档 1 个并行会话、单次最长 30 分钟 | 否 | 2027-01-01 | 2026-12-16 | 实际到账 1,000 不是文档的 5,000；另有 500 credits 要连接首个 agent 才解锁，未核实 |
+| **[Veida](https://veida.ai/)** | 图片, 签到 | 免费图片生成额度 | Image v1 免 credits 无限用；其他模型耗 credits；每日签到加额度带连续奖励 | 否 | 每日签到 | 2026-12-16 | 宣称的 172 是首月累计上限，不是注册即到账 |
+| **[VoidAI](https://voidai.app/dashboard/keys)** | LLM API | 每天 125,000 免费 credits | 每天 125,000 到账，免费计划永不过期，未用额度可手动滚入 Vault（上限 250,000） | 否 | 每日刷新 | 2026-12-12 | Claude 访问要付费订阅等条件，免费档够不着 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（3）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
-| **[Archil](https://archil.com/holiday-hackathon)** | cloud | Join the Holiday Hackathon, log in with GitHub/Google, get $100 credit, no card | Redemption page forces a card-backed Developer plan ($0 today, $10/month after first month, usage billed after credit) | 兑换时强制 |  | 2026-12-15 | 官网称免绑卡，兑换页强制绑卡开付费计划；官网称额度一个月，兑换页写永不过期，口径冲突 |
-| **[HPC-AI](https://hpc-ai.com/)** | llm-api | $2 free credit on sign-up | Balance stayed $0.00 across repeated checks; transaction history empty | 否 |  | 2026-12-11 | 注册成功页称已送 $2，实际未到账；邀请码额度名额已满 |
-| **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | llm-api | Two Flash models at $0 per 1M tokens | Models are $0, but billing docs require a card on file and purchased API credits before any API access | 是 |  | 2026-12-15 | 免费模型在付费门槛后面 |
+| **[Archil](https://archil.com/holiday-hackathon)** | 云 | 参加 Holiday Hackathon，GitHub/Google 登录送 $100，免绑卡 | 兑换页强制绑卡开 Developer 计划（今日 $0，首月后 $10/月，额度用完按量收费） | 兑换时强制 |  | 2026-12-15 | 官网称免绑卡，兑换页强制绑卡开付费计划；官网称额度一个月，兑换页写永不过期，口径冲突 |
+| **[HPC-AI](https://hpc-ai.com/)** | LLM API | 注册送 $2 | 多次核查余额一直 $0.00，交易记录为空 | 否 |  | 2026-12-11 | 注册成功页称已送 $2，实际未到账；邀请码额度名额已满 |
+| **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | LLM API | 两个 Flash 模型 $0/1M tokens | 模型确实 $0，但账单文档要求先绑卡并购买 API credits 才能调用 | 是 |  | 2026-12-15 | 免费模型在付费门槛后面 |
 
 ## 🚧 有门槛（绑卡/电话/实名/审核）（10）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
-| **[AceCloud](https://acecloud.ai/)** | gpu, cloud | About $200 GPU credit, no card (FAQ) | Requires DigiLocker personal KYC and a refundable INR 1.18 Razorpay payment that may need an Indian payment method; 7-day vs 30-day validity inconsistency | 验证扣款 |  | 2026-12-09 | 免绑卡说法与实际 KYC+付款验证不符；有效期口径冲突 |
-| **[CloudFerro CREODIAS](https://cloudferro.com/)** | cloud, gpu | €250 credit | Business-entity offer, not applicable to individuals | 否 |  | 2026-12-08 | 个人领不了 |
-| **[Daytona](https://www.daytona.io/)** | cloud | $200 one-time credit, no card | Gmail email registration rejected; Google sign-up paused at phone verification | 否 |  | 2026-12-08 | 电话验证是实际门槛 |
-| **[Deepgram](https://deepgram.com/)** | voice | $200 free credit, no card, no expiry | Email sign-up repeatedly failed with 'Failed to sign up' even after reCAPTCHA; account likely never created | 否 |  | 2026-12-10 | 注册流程本身可能卡死，Google 注册或找回密码待试 |
-| **[E2B](https://e2b.dev/)** | cloud, devtool | $100 free credit | $100.00 balance, expires 2028-01-01, but API blocked until a one-time $5 card verification | 验证扣款 | 2028-01-01 | 2026-12-05 | 额度到账但不用卡验证就调不了 API |
-| **[LandingAI ADE](https://landing.ai/)** | devtool | 1,000 free credits | Eligibility verified: 1,000 credits, 90-day expiry, no card; document parsing to structured data | 否 | 90 days from sign-up | 2026-12-08 |  |
-| **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | cloud | Up to $150,000 credits | Entry tier is $200 (90 days) with LinkedIn verification and card verification to open Azure; top tiers need business verification and large workloads | 验证扣款 |  | 2026-12-10 | headline 数字与入门档差三个数量级 |
-| **[ModelScope GPU](https://modelscope.cn/)** | gpu | 36 free GPU hours (A10 24GB) for new users | Unlocking GPU requires a mainland China Alibaba Cloud account with real-name verification; international accounts cannot bind | 否 |  | 2026-12-11 | API 每日次数已改点数制，不是固定 2,000 次 |
-| **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | image | 100 credits for new accounts | Eligibility checked: 100 credits valid 7 days from registration, no card; not yet claimed | 否 | 7 days from registration | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
-| **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; status remained 'In preparation' after applying with a real project site | 否 |  | 2026-12-13 | 要真实项目申请审核；明文禁止 proxy/VPN/中继用途 |
+| **[AceCloud](https://acecloud.ai/)** | GPU, 云 | 约 $200 GPU 额度，免绑卡（FAQ） | 要 DigiLocker 个人 KYC 加可退的 INR 1.18 Razorpay 付款（可能要印度支付方式）；7 天与 30 天有效期口径冲突 | 验证扣款 |  | 2026-12-09 | 免绑卡说法与实际 KYC+付款验证不符；有效期口径冲突 |
+| **[CloudFerro CREODIAS](https://cloudferro.com/)** | 云, GPU | €250 额度 | 只给企业主体，个人领不了 | 否 |  | 2026-12-08 | 个人领不了 |
+| **[Daytona](https://www.daytona.io/)** | 云 | 一次性 $200，免绑卡 | Gmail 邮箱注册被拒；Google 注册卡在电话验证 | 否 |  | 2026-12-08 | 电话验证是实际门槛 |
+| **[Deepgram](https://deepgram.com/)** | 语音 | $200 免费额度，免绑卡，不过期 | 邮箱注册多次报 Failed to sign up（过了 reCAPTCHA 也一样），账号很可能没建好 | 否 |  | 2026-12-10 | 注册流程本身可能卡死，Google 注册或找回密码待试 |
+| **[E2B](https://e2b.dev/)** | 云, 开发者工具 | $100 免费额度 | 余额 $100.00，2028-01-01 过期，但 API 要先做一次性 $5 绑卡验证才能调 | 验证扣款 | 2028-01-01 | 2026-12-05 | 额度到账但不用卡验证就调不了 API |
+| **[LandingAI ADE](https://landing.ai/)** | 开发者工具 | 1,000 免费 credits | 资格已核实：1,000 credits，90 天过期，免绑卡；把文档解析成结构化数据 | 否 | 注册起 90 天 | 2026-12-08 |  |
+| **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | 云 | 最高 $150,000 额度 | 入门档 $200（90 天），要 LinkedIn 验证和绑卡验证开 Azure；高档位要企业验证和大工作量 | 验证扣款 |  | 2026-12-10 | headline 数字与入门档差三个数量级 |
+| **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用户 36 小时免费 GPU（A10 24GB） | 解锁 GPU 要大陆阿里云账号实名验证；国际账号绑不了 | 否 |  | 2026-12-11 | API 每日次数已改点数制，不是固定 2,000 次 |
+| **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 图片 | 新账号 100 credits | 资格已查：100 credits，注册起 7 天有效，免绑卡；尚未领取 | 否 | 注册起 7 天 | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
+| **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请后状态一直是 In preparation | 否 |  | 2026-12-13 | 要真实项目申请审核；明文禁止 proxy/VPN/中继用途 |
 
 ## ⌛ 已过期 / 已关闭（4）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
-| **[AI21](https://www.ai21.com/)** | llm-api | Free trial credits | Found closed at check time | 否 |  | 2026-12-11 |  |
-| **[Inception Labs](https://www.inceptionlabs.ai/)** | llm-api | Free API access | New sign-ups closed at check time | 否 |  | 2026-12-02 | 新注册关闭 |
-| **[Lightning AI](https://lightning.ai/)** | gpu, cloud | Free GPU studios | New sign-ups closed at check time | 否 |  | 2026-12-02 | 新注册关闭 |
-| **[Packet.ai](https://packet.ai/token-factory)** | llm-api | Free inference period | Free period ended 2026-12-16 08:00 HKT; Hong Kong listed as restricted region in terms | 否 | 2026-12-16 | 2026-12-16 | 免费期后按 token 扣钱包，Reserved 模型按分钟收费勿误开 |
+| **[AI21](https://www.ai21.com/)** | LLM API | 免费试用额度 | 核查时已关闭 | 否 |  | 2026-12-11 |  |
+| **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免费 API | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
+| **[Lightning AI](https://lightning.ai/)** | GPU, 云 | 免费 GPU studios | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
+| **[Packet.ai](https://packet.ai/token-factory)** | LLM API | 免费推理期 | 免费期 2026-12-16 08:00 HKT 结束；条款把香港列为受限地区 | 否 | 2026-12-16 | 2026-12-16 | 免费期后按 token 扣钱包，Reserved 模型按分钟收费勿误开 |
 
 ## 许可
 
