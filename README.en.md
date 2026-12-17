@@ -4,7 +4,7 @@
 
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Actively maintained**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.
 
-**42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-16
+**42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-17
 
 Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
@@ -61,7 +61,7 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | cloud | Up to $150,000 credits | Entry tier is $200 (90 days) with LinkedIn verification and card verification to open Azure; top tiers need business verification and large workloads | Verification hold |  | 2026-12-10 | Headline figure is three orders of magnitude above the entry tier |
 | **[ModelScope GPU](https://modelscope.cn/)** | gpu | 36 free GPU hours (A10 24GB) for new users | Unlocking GPU requires a mainland China Alibaba Cloud account with real-name verification; international accounts cannot bind | No |  | 2026-12-11 | API daily allowance is now points-based, not a fixed 2,000 calls |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | image | 100 credits for new accounts | Eligibility checked: 100 credits valid 7 days from registration, no card; not yet claimed | No | 7 days from registration | 2026-12-07 | Expires 7 days after registration; sign up when you need it |
-| **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; status remained 'In preparation' after applying with a real project site | No |  | 2026-12-13 | Needs a real project and review; Proxy/VPN/relay use explicitly banned |
+| **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; applied with a real project site, rejected 2026-12-16 ('Not selected') with no reason given | No |  | 2026-12-16 | Needs a real project and review; Application rejected 2026-12-16, no reason given; Proxy/VPN/relay use explicitly banned |
 
 ## ⌛ Expired / closed (4)
 

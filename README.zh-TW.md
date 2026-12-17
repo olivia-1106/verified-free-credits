@@ -4,7 +4,7 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫會持續更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。
 
-共 **42** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 4 · 更新於 2026-12-16
+共 **42** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 4 · 更新於 2026-12-17
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
@@ -61,7 +61,7 @@
 | **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | 雲端 | 最高 $150,000 額度 | 入門檔 $200（90 日），要 LinkedIn 驗證同綁卡驗證開 Azure；高檔位要企業驗證同大工作量 | 驗證扣款 |  | 2026-12-10 | 標題數字同入門檔差三個數量級 |
 | **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用戶 36 小時免費 GPU（A10 24GB） | 解鎖 GPU 要內地阿里雲帳戶實名驗證；國際帳戶綁唔到 | 唔使 |  | 2026-12-11 | API 每日次數已改點數制，唔係固定 2,000 次 |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 圖片 | 新帳戶 100 credits | 資格已查：100 credits，註冊起 7 日有效，唔使綁卡；未領 | 唔使 | 註冊起 7 日 | 2026-12-07 | 註冊起 7 日就過期，有需要先註冊 |
-| **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請之後，狀態一直係 In preparation | 唔使 |  | 2026-12-13 | 要真實項目申請審核；明文禁止 proxy/VPN/中繼用途 |
+| **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請，2026-12-16 被拒（Not selected），頁面冇畀原因 | 唔使 |  | 2026-12-16 | 要真實項目申請審核；2026-12-16 申請被拒，頁面冇畀原因；明文禁止 proxy/VPN/中繼用途 |
 
 ## ⌛ 已過期 / 已閂（4）
 

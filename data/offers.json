@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
   "offers": [
     {
@@ -803,17 +803,19 @@
       "id": "simafri",
       "name": "Simafri",
       "offer_claimed": "Free VPS for projects",
-      "offer_verified": "Application-based; status remained 'In preparation' after applying with a real project site",
+      "offer_verified": "Application-based; applied with a real project site, rejected 2026-12-16 ('Not selected') with no reason given",
       "pitfalls": [
         "要真实项目申请审核",
+        "2026-12-16 申请被拒，页面未给原因",
         "明文禁止 proxy/VPN/中继用途"
       ],
       "status": "gated",
       "verification_method": "account",
-      "verified_date": "2026-12-13",
+      "verified_date": "2026-12-16",
       "source_url": "https://www.simafri.com/",
       "pitfalls_en": [
         "Needs a real project and review",
+        "Application rejected 2026-12-16, no reason given",
         "Proxy/VPN/relay use explicitly banned"
       ]
     },
