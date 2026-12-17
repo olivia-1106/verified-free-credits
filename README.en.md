@@ -4,19 +4,18 @@
 
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.
 
-**42** entries · verified 25 · traps 3 · gated 10 · expired 4 · updated 2026-12-17
+**42** entries · verified 24 · traps 3 · gated 10 · expired 5 · updated 2026-12-17
 
 Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 
-## ✅ Verified claimable (25)
+## ✅ Verified claimable (24)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
 | **[AgentRouter](https://agentrouter.org)** | llm-api, checkin | Daily check-in credit | $25 per daily check-in (logout/login once); only 2 models available; idle accounts may have credit reclaimed | No | daily check-in | 2026-12-16 | Only 2 models; wrong model name returns 503; Idle credit may be reclaimed |
 | **[Articul8 Bivia](https://app.articul8.ai/plan)** | llm-api | 1B free tokens | 1.0B free tokens (not 10B), expires in 90 days; Bivia is a decision model returning typed decisions, not a chat model | No | 90 days from sign-up | 2026-12-06 | Decision model, not a chat model; Key shown only once |
-| **[Asari AI](https://asari.ai/pricing)** | llm-api | $100 free credit | $20.00 credited, expires 2026-12-31; one model only (DeepSeek V4.1 Flash) | No | 2026-12-31 | 2026-12-11 | Actual credit is one fifth of the claim |
 | **[Cloady](https://cloady.com/)** | cloud | Free app hosting | Free tier: 10GB traffic/month, 1M HTTP requests, 4 CPU-hours, 360 GB-hours RAM; long-term free regions only Germany EU1, US East, US West | No | monthly, resets 1st UTC | 2026-12-02 | Auto-pauses after 7 idle days, restart manually; Exceeding size caps turns the whole workspace paid; Only one free workspace; do not delete it |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | llm-api, cloud | Free tier neurons daily | Free daily neuron allowance on free plan | No | daily | 2026-12-02 |  |
 | **[Cohere](https://dashboard.cohere.com/api-keys)** | llm-api | Trial key | 1,000 API calls/month, chat 20 RPM per model, non-commercial only | No | monthly | 2026-12-05 | Non-commercial use only |
@@ -63,10 +62,11 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | image | 100 credits for new accounts | Eligibility checked: 100 credits valid 7 days from registration, no card; not yet claimed | No | 7 days from registration | 2026-12-07 | Expires 7 days after registration; sign up when you need it |
 | **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; applied with a real project site, rejected 2026-12-16 ('Not selected') with no reason given | No |  | 2026-12-16 | Needs a real project and review; Application rejected 2026-12-16, no reason given; Proxy/VPN/relay use explicitly banned |
 
-## ⌛ Expired / closed (4)
+## ⌛ Expired / closed (5)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
+| **[Asari AI](https://asari.ai/pricing)** | llm-api | $100 free credit | Was $20.00 credited on 2026-12-11 (expires 2026-12-31); offer has ended — new organizations now start at $0 and must top up at least $10 before the first request (official billing docs, checked 2026-12-17) | No | 2026-12-31 | 2026-12-17 | Actual credit was one fifth of the claim; Offer ended: new users start at $0, minimum $10 top-up before first request |
 | **[AI21](https://www.ai21.com/)** | llm-api | Free trial credits | Found closed at check time | No |  | 2026-12-11 |  |
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | llm-api | Free API access | New sign-ups closed at check time | No |  | 2026-12-02 | New sign-ups closed |
 | **[Lightning AI](https://lightning.ai/)** | gpu, cloud | Free GPU studios | New sign-ups closed at check time | No |  | 2026-12-02 | New sign-ups closed |

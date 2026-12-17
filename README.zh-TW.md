@@ -4,19 +4,18 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。
 
-共 **42** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 4 · 更新於 2026-12-17
+共 **42** 條 · 實測領到 24 · 陷阱 3 · 有門檻 10 · 已過期 5 · 更新於 2026-12-17
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（25）
+## ✅ 實測領到（24）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
 | **[AgentRouter](https://agentrouter.org)** | LLM API, 簽到 | 每日簽到額度 | 每日簽到 $25（登出再登入一次）；得 2 個模型；長期唔用額度可能被收回 | 唔使 | 每日簽到 | 2026-12-16 | 得 2 個模型，寫錯模型名會報 503；長期唔用，額度可能被收回 |
 | **[Articul8 Bivia](https://app.articul8.ai/plan)** | LLM API | 10 億免費 tokens | 到帳 10 億 tokens（唔係 100 億），90 日過期；Bivia 係俾帶信心分數嘅類型化決定嘅決策模型，唔係聊天模型 | 唔使 | 註冊起 90 日 | 2026-12-06 | 係決策模型，唔係聊天模型；key 只係建立嗰陣顯示一次 |
-| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免費額度 | 到帳 $20.00，2026-12-31 過期；得一個模型（DeepSeek V4.1 Flash） | 唔使 | 2026-12-31 | 2026-12-11 | 實際到帳得宣稱嘅五分之一 |
 | **[Cloady](https://cloady.com/)** | 雲端 | 免費應用託管 | 免費檔：每月 10GB 流量、100 萬次 HTTP 請求、4 CPU 小時、360 GB-hours 記憶體；長期免費地區得德國 EU1、美國東、美國西 | 唔使 | 每月 1 號 UTC 重置 | 2026-12-02 | 7 日冇流量會自動暫停，要手動重啟；超規格上限，成個 workspace 變收費；得一個免費 workspace，唔好刪 |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | LLM API, 雲端 | 每日免費 neurons | 免費計劃有每日 neuron 額度 | 唔使 | 每日刷新 | 2026-12-02 |  |
 | **[Cohere](https://dashboard.cohere.com/api-keys)** | LLM API | 試用 key | 每月 1,000 次 API 調用，Chat 每個模型 20 RPM，只限非商業用途 | 唔使 | 每月刷新 | 2026-12-05 | 只限非商業用途 |
@@ -63,10 +62,11 @@
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 圖片 | 新帳戶 100 credits | 資格已查：100 credits，註冊起 7 日有效，唔使綁卡；未領 | 唔使 | 註冊起 7 日 | 2026-12-07 | 註冊起 7 日就過期，有需要先註冊 |
 | **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請，2026-12-16 被拒（Not selected），頁面冇畀原因 | 唔使 |  | 2026-12-16 | 要真實項目申請審核；2026-12-16 申請被拒，頁面冇畀原因；明文禁止 proxy/VPN/中繼用途 |
 
-## ⌛ 已過期 / 已閂（4）
+## ⌛ 已過期 / 已閂（5）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
+| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免費額度 | 2026-12-11 實測到帳 $20.00（2026-12-31 過期）；活動已完，新用戶餘額 $0、第一個請求前最少要增值 $10（2026-12-17 官方計費文件核實） | 唔使 | 2026-12-31 | 2026-12-17 | 實際到帳得宣稱嘅五分之一；活動已完：新用戶 $0 起步，最少增值 $10 先用到 |
 | **[AI21](https://www.ai21.com/)** | LLM API | 免費試用額度 | 核查嗰陣已經閂咗 | 唔使 |  | 2026-12-11 |  |
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免費 API | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |
 | **[Lightning AI](https://lightning.ai/)** | GPU, 雲端 | 免費 GPU studios | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |

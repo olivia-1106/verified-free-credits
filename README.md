@@ -4,19 +4,18 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，变更见 CHANGELOG。
 
-共 **42** 条 · 实测可领 25 · 陷阱 3 · 有门槛 10 · 已过期 4 · 更新于 2026-12-17
+共 **42** 条 · 实测可领 24 · 陷阱 3 · 有门槛 10 · 已过期 5 · 更新于 2026-12-17
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（25）
+## ✅ 实测可领（24）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
 | **[AgentRouter](https://agentrouter.org)** | LLM API, 签到 | 每日签到额度 | 每天签到 $25（退出重登一次）；只有 2 个模型；长期闲置额度可能被回收 | 否 | 每日签到 | 2026-12-16 | 模型只有 2 个，写错模型名报 503；长期闲置额度可能被回收 |
 | **[Articul8 Bivia](https://app.articul8.ai/plan)** | LLM API | 10 亿免费 tokens | 到账 10 亿 tokens（不是 100 亿），90 天过期；Bivia 是返回带信心分数的类型化决定的决策模型，不是聊天模型 | 否 | 注册起 90 天 | 2026-12-06 | 是决策模型不是聊天模型；key 只显示一次 |
-| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免费额度 | 到账 $20.00，2026-12-31 过期；只有一个模型（DeepSeek V4.1 Flash） | 否 | 2026-12-31 | 2026-12-11 | 实际到账是宣称的五分之一 |
 | **[Cloady](https://cloady.com/)** | 云 | 免费应用托管 | 免费档：每月 10GB 流量、100 万次 HTTP 请求、4 CPU 小时、360 GB-hours 内存；长期免费区域只有德国 EU1、美国东、美国西 | 否 | 每月 1 日 UTC 重置 | 2026-12-02 | 7 天没流量自动暂停，要手动重启；超规格上限整个 workspace 变付费；只有一个免费 workspace，勿删 |
 | **[Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/)** | LLM API, 云 | 每日免费 neurons | 免费计划有每日 neuron 额度 | 否 | 每日刷新 | 2026-12-02 |  |
 | **[Cohere](https://dashboard.cohere.com/api-keys)** | LLM API | 试用 key | 每月 1,000 次 API 调用，Chat 每模型 20 RPM，仅非商业用途 | 否 | 每月刷新 | 2026-12-05 | 仅非商业用途 |
@@ -63,10 +62,11 @@
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 图片 | 新账号 100 credits | 资格已查：100 credits，注册起 7 天有效，免绑卡；尚未领取 | 否 | 注册起 7 天 | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
 | **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请，2026-12-16 被拒（Not selected），页面未给原因 | 否 |  | 2026-12-16 | 要真实项目申请审核；2026-12-16 申请被拒，页面未给原因；明文禁止 proxy/VPN/中继用途 |
 
-## ⌛ 已过期 / 已关闭（4）
+## ⌛ 已过期 / 已关闭（5）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
+| **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免费额度 | 2026-12-11 实测到账 $20.00（2026-12-31 过期）；活动已结束，新用户余额 $0、首个请求前至少充值 $10（2026-12-17 官方计费文档核实） | 否 | 2026-12-31 | 2026-12-17 | 实际到账是宣称的五分之一；活动已结束：新用户余额 $0，首个请求前至少充值 $10 |
 | **[AI21](https://www.ai21.com/)** | LLM API | 免费试用额度 | 核查时已关闭 | 否 |  | 2026-12-11 |  |
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免费 API | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
 | **[Lightning AI](https://lightning.ai/)** | GPU, 云 | 免费 GPU studios | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
