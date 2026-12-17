@@ -60,7 +60,7 @@
 | **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | 云 | 最高 $150,000 额度 | 入门档 $200（90 天），要 LinkedIn 验证和绑卡验证开 Azure；高档位要企业验证和大工作量 | 验证扣款 |  | 2026-12-10 | headline 数字与入门档差三个数量级 |
 | **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用户 36 小时免费 GPU（A10 24GB） | 解锁 GPU 要大陆阿里云账号实名验证；国际账号绑不了 | 否 |  | 2026-12-11 | API 每日次数已改点数制，不是固定 2,000 次 |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 图片 | 新账号 100 credits | 资格已查：100 credits，注册起 7 天有效，免绑卡；尚未领取 | 否 | 注册起 7 天 | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
-| **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请，2026-12-16 被拒（Not selected），页面未给原因 | 否 |  | 2026-12-16 | 要真实项目申请审核；2026-12-16 申请被拒，页面未给原因；明文禁止 proxy/VPN/中继用途 |
+| **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请，2026-12-16 被拒（Not selected）；2026-12-17 复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请 | 否 |  | 2026-12-17 | 要真实项目申请审核；2026-12-16 申请被拒；复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请；明文禁止 proxy/VPN/中继用途 |
 
 ## ⌛ 已过期 / 已关闭（5）
 
