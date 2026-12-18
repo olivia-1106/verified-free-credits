@@ -2,6 +2,8 @@
 
 ## 2026-12-18
 
+- 新增 Hive 与 Chunkify 条目（现 47 条：实测可领 28、陷阱 3、有门槛 11、已过期 5）：Hive 用 Google 登录后 Usage & billing 实测 $20.00 credits 全数到账、Free preview $0、未显示付款方式，本周免费 session 账号显示 10/10，与官网公告及计费文档写的每周 5 个冲突；只有 Google/GitHub 登录账号有这 $20，额度只跑 Gemini 3.8 Flash 与 Claude Haiku 5.5。Chunkify 用 Google 以个人开发者身份注册，Billing 实测 Pay as you go 无月费、余额 $10（Welcome bonus +$10）、无付款方式在档，onboarding 不用填公司信息；定价页与条款称 welcome credit 不过期，Billing 页未显示到期日。四种语言同步。
+
 - 新增 LightCanvas（实测可领）与 raven-1（有门槛）条目，Simafri 条目补开源计划说明（现 45 条：实测可领 26、陷阱 3、有门槛 11、已过期 5）：LightCanvas 邮箱注册后账号页实测每日 10 张免费标准 API 图（文生图与图生图共用、00:00 UTC 重置，网页端图生图另有 3/3），没绑卡，API key 需在账号页自建。raven-1 为 LangChain 轨迹评估模型，经 OpenRouter `langchain/raven-1:free` 限时免费至 2027-01-01 08:00 HKT，官方文档核实、未亲手注册实测，不标实测可领。Simafri 另有开源计划（托管 2 核/4GB/50GB、不要求域名、需认可的开源许可证+活跃项目+真实服务器需求），与 Free VPS 是两个计划。四种语言同步。
 
 - 新增 Google Vids 条目（现 43 条：实测可领 25、陷阱 3、有门槛 10、已过期 5）：官方宣称 2027-01-31 前个人与 Workspace 账号最多免费生成 25 条 AI 视频；账号实测生成前额度 250 秒、生成 1 条 3 秒 720p 视频后 247 秒，没要求绑卡/付款/升级。额度按秒扣，账号页面没写 25 条是每月额度还是活动期总量，未确认；实测账号带 Google AI Plus（官方限额表里与免费个人账号同为 60 秒/月），无套餐免费账号未单独实测。四种语言同步。

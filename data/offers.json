@@ -985,6 +985,62 @@
     "Download the PNG within 1 hour of completion",
     "Create the API key yourself on the account page; a new key replaces the old one"
    ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "id": "hive",
+   "name": "Hive (Friendly AI Labs)",
+   "offer_claimed": "$20 of free Hive credits for everyone who signs in, no card or GitHub account needed, plus up to 5 free goal sessions a week",
+   "offer_verified": "Signed in with Google 2026-12-18 and checked Usage & billing: Free preview at $0 during early access, Hive credits $20.00 left of $20.00, 10 of 10 free sessions left this week, sessions and tokens both 0, no payment method shown; the model picker lists Gemini 3.8 Flash and Claude Haiku 5.5 under Free with Hive credits",
+   "pitfalls": [
+    "只有 Google 或 GitHub 登录的账号有这 $20；邮箱密码、Apple、企业 SSO 登录拿不到，会提示改用 Google 登录",
+    "账号实际显示每周 10 个免费 session，与官网公告和计费文档写的 5 个冲突，以账号为准、可能被改回",
+    "额度只能在 Hive 里跑 Gemini 3.8 Flash 与 Claude Haiku 5.5，不是通用 API 额度；文档称永不过期、每日最多用 $5、周一 UTC 重置，账号页未显示这三点",
+    "早期访问免费，之后计划 $20/月、收费前提前通知；自己电脑上跑的 agent 保持免费"
+   ],
+   "renewal": "weekly quota",
+   "status": "verified",
+   "verification_method": "account",
+   "verified_date": "2026-12-18",
+   "source_url": "https://hive.codes/",
+   "pitfalls_en": [
+    "Only Google or GitHub sign-in accounts get the $20; email/password, Apple and enterprise SSO accounts do not and are prompted to sign in with Google",
+    "The account showed 10 free sessions a week, conflicting with the 5 in the announcement and billing docs; trust the account, and it may be changed back",
+    "Credits only run Gemini 3.8 Flash and Claude Haiku 5.5 inside Hive, not a general API credit; docs say they never expire with a $5/day cap and Monday UTC reset, none of which the account page showed",
+    "Free during early access, then a planned $20/month with advance notice before billing; agents on your own computer stay free"
+   ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "video",
+    "devtool"
+   ],
+   "expiry": "no expiry (claimed)",
+   "id": "chunkify",
+   "name": "Chunkify",
+   "offer_claimed": "$10 welcome credit for new Pay as you go accounts after onboarding, no card required, no expiry",
+   "offer_verified": "Signed up with Google 2026-12-18 as an individual developer and checked Billing: Pay as you go with no monthly fee, balance $10 from a Welcome bonus +$10 transaction, no payment method on file; onboarding asked only project questions and an optional website, no company details required",
+   "pitfalls": [
+    "个人邮箱每账号一次，工作邮箱每个公司域名一次；一次性邮箱不支持注册",
+    "Billing 页未显示到期日；定价页与条款称 welcome credit 不过期，未在账号页核实",
+    "视频处理 API 不是生成视频：HD 流媒体准备 $0.03/输入分钟，$10 约 333 分钟；存储与 CDN 自备，临时输出只保留 24 小时，源文件最大 10 GiB，1 席位、2 项目、每月 50 GiB 输出传输",
+    "处理前要先有足够额度覆盖费用，用完先充值才能继续；官网一篇旧指南写过要验证卡，现行定价页、注册页与账号 Billing 均无绑卡"
+   ],
+   "status": "verified",
+   "verification_method": "account",
+   "verified_date": "2026-12-18",
+   "source_url": "https://chunkify.dev/pricing",
+   "pitfalls_en": [
+    "Once per account for a personal email, once per company domain for a work email; disposable email addresses are not supported",
+    "The Billing page showed no expiry date; pricing and terms say welcome credit does not expire, not confirmed in the account",
+    "Video processing API, not video generation: HD streaming preparation is $0.03 per input minute, so $10 is about 333 minutes; bring your own storage and CDN, temporary outputs last 24 hours, source files up to 10 GiB, 1 seat, 2 projects, 50 GiB output transfer a month",
+    "Requests need enough credit to cover the cost before processing starts, so top up to continue once it runs out; an older official guide mentioned card verification, but current pricing, signup and account Billing show no card"
+   ]
   }
  ]
 }

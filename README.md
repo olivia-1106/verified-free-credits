@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，变更见 CHANGELOG。
 
-共 **45** 条 · 实测可领 26 · 陷阱 3 · 有门槛 11 · 已过期 5 · 更新于 2026-12-18
+共 **47** 条 · 实测可领 28 · 陷阱 3 · 有门槛 11 · 已过期 5 · 更新于 2026-12-18
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（26）
+## ✅ 实测可领（28）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -40,6 +40,8 @@
 | **[Veida](https://veida.ai/)** | 图片, 签到 | 免费图片生成额度 | Image v1 免 credits 无限用；其他模型耗 credits；每日签到加额度带连续奖励 | 否 | 每日签到 | 2026-12-16 | 宣称的 172 是首月累计上限，不是注册即到账 |
 | **[VoidAI](https://voidai.app/dashboard/keys)** | LLM API | 每天 125,000 免费 credits | 每天 125,000 到账，免费计划永不过期，未用额度可手动滚入 Vault（上限 250,000） | 否 | 每日刷新 | 2026-12-12 | Claude 访问要付费订阅等条件，免费档够不着 |
 | **[LightCanvas](https://lightcanvasai.com/en/account/?intent=api#api)** | 图片 | 每日 10 张免费标准 API 图 | 2026-12-18 邮箱注册后在账号页实测：Daily free API images remaining 10/10，没绑卡，HD 余额 0；文生图与图生图共用每日 10 张，00:00 UTC 重置；网页端图生图另有 3/3 | 否 | 每日刷新 | 2026-12-18 | 文生图与图生图共用每日 10 张，00:00 UTC 重置（香港时间早上 8 点）；网页端图生图另有 3/3；省略 quality 也按 standard 免费；达上限停请求、不扣 HD；PNG 完成 1 小时内下载；API key 需在账号页自建，新 key 会取代旧 key |
+| **[Hive (Friendly AI Labs)](https://hive.codes/)** | 云, 开发者工具 | 登录送 $20 Hive credits，免绑卡、不用 GitHub，每周最多 5 个免费 goal session | 2026-12-18 用 Google 登录后在 Usage & billing 实测：Free preview，早期访问 $0，Hive credits $20.00/$20.00 全数未用，本周免费 session 10/10，session 与 token 均为 0，未显示付款方式；模型选择器 Free 分页把额度对应到 Gemini 3.8 Flash 与 Claude Haiku 5.5 | 否 | 每周配额 | 2026-12-18 | 只有 Google 或 GitHub 登录的账号有这 $20；邮箱密码、Apple、企业 SSO 登录拿不到，会提示改用 Google 登录；账号实际显示每周 10 个免费 session，与官网公告和计费文档写的 5 个冲突，以账号为准、可能被改回；额度只能在 Hive 里跑 Gemini 3.8 Flash 与 Claude Haiku 5.5，不是通用 API 额度；文档称永不过期、每日最多用 $5、周一 UTC 重置，账号页未显示这三点；早期访问免费，之后计划 $20/月、收费前提前通知；自己电脑上跑的 agent 保持免费 |
+| **[Chunkify](https://chunkify.dev/pricing)** | 视频, 开发者工具 | Pay as you go 新账号完成 onboarding 送 $10 welcome credit，免绑卡、不过期 | 2026-12-18 用 Google 以个人开发者身份注册后在 Billing 实测：Pay as you go 无月费，余额 $10，交易记录 Welcome bonus +$10，无付款方式在档；onboarding 只问项目问题和选填网站，不用填公司信息 | 否 | 不过期（官方宣称） | 2026-12-18 | 个人邮箱每账号一次，工作邮箱每个公司域名一次；一次性邮箱不支持注册；Billing 页未显示到期日；定价页与条款称 welcome credit 不过期，未在账号页核实；视频处理 API 不是生成视频：HD 流媒体准备 $0.03/输入分钟，$10 约 333 分钟；存储与 CDN 自备，临时输出只保留 24 小时，源文件最大 10 GiB，1 席位、2 项目、每月 50 GiB 输出传输；处理前要先有足够额度覆盖费用，用完先充值才能继续；官网一篇旧指南写过要验证卡，现行定价页、注册页与账号 Billing 均无绑卡 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（3）
 
