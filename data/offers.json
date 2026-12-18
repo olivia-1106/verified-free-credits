@@ -836,16 +836,18 @@
    "pitfalls": [
     "要真实项目申请审核",
     "2026-12-16 申请被拒；复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请",
-    "明文禁止 proxy/VPN/中继用途"
+    "明文禁止 proxy/VPN/中继用途",
+    "另有开源计划（托管 2 核/4GB/50GB、不要求域名、需认可的开源许可证+活跃项目+真实服务器需求），与 Free VPS 是两个计划"
    ],
    "status": "gated",
    "verification_method": "account",
-   "verified_date": "2026-12-17",
+   "verified_date": "2026-12-18",
    "source_url": "https://www.simafri.com/",
    "pitfalls_en": [
     "Needs a real project and review",
     "Application rejected 2026-12-16; review said the project itself fits the program and rejection was solely due to a purely numeric application domain that is hard to remember or share — reapplying with a readable domain was invited",
-    "Proxy/VPN/relay use explicitly banned"
+    "Proxy/VPN/relay use explicitly banned",
+    "Separate open-source program (managed 2 vCPU/4GB/50GB, no domain required, needs a recognized open-source licence, an active project and a real server need) — a different program from the Free VPS"
    ]
   },
   {
@@ -928,6 +930,60 @@
    "source_url": "https://packet.ai/token-factory",
    "pitfalls_en": [
     "Per-token wallet billing after the free period; Reserved models bill per minute, do not open by mistake"
+   ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "expiry": "2027-01-01 08:00 HKT (beta free period end, official)",
+   "id": "raven-1",
+   "name": "raven-1 (LangChain via OpenRouter)",
+   "offer_claimed": "Free during beta until 2027-01-01 00:00 UTC via OpenRouter model langchain/raven-1:free",
+   "offer_verified": "Official docs checked 2026-12-18, not account-tested: trajectory-evaluation model (not a chat model) answering 1-10 typed questions over an agent trajectory with cited evidence; OpenRouter account and API key required, no LangSmith account needed; official docs say the :free variant does not require buying credits, limited to 20 requests/min and 50/day",
+   "pitfalls": [
+    "官方口径核实、未亲手注册实测，不能当实测可领",
+    "限时免费至 2027-01-01 08:00 HKT，之后收费；用 langchain/raven-1:free 变体，避免误走付费路由",
+    "是轨迹评估模型不是聊天模型，走 Decisions API，不是 OpenAI 兼容的 chat completions，普通聊天客户端接不上",
+    "免费变体限 20 次/分钟、50 次/日；轨迹上限 500 万 token / 40MB，每请求 1–10 个问题"
+   ],
+   "status": "gated",
+   "verification_method": "official_docs",
+   "verified_date": "2026-12-18",
+   "source_url": "https://docs.langchain.com/langsmith/trajectory-model-openrouter",
+   "pitfalls_en": [
+    "Checked against official docs only, not account-tested — do not read as verified claimable",
+    "Free only until 2027-01-01 08:00 HKT, paid after; use the langchain/raven-1:free variant to avoid the paid route",
+    "Trajectory-evaluation model, not a chat model; uses the Decisions API, not OpenAI-compatible chat completions, so ordinary chat clients cannot connect",
+    "Free variant limited to 20 requests/min and 50/day; trajectory cap 5M tokens / 40MB, 1-10 questions per request"
+   ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "image"
+   ],
+   "id": "lightcanvas",
+   "name": "LightCanvas",
+   "offer_claimed": "10 free standard API images per day",
+   "offer_verified": "Registered by email 2026-12-18 and checked on the account page: Daily free API images remaining 10/10, no card bound, HD balance 0; text-to-image and image-to-image share the daily 10, resetting 00:00 UTC; web image-to-image has a separate 3/3 allowance",
+   "pitfalls": [
+    "文生图与图生图共用每日 10 张，00:00 UTC 重置（香港时间早上 8 点）；网页端图生图另有 3/3",
+    "省略 quality 也按 standard 免费；达上限停请求、不扣 HD",
+    "PNG 完成 1 小时内下载",
+    "API key 需在账号页自建，新 key 会取代旧 key"
+   ],
+   "renewal": "daily",
+   "status": "verified",
+   "verification_method": "account",
+   "verified_date": "2026-12-18",
+   "source_url": "https://lightcanvasai.com/en/account/?intent=api#api",
+   "pitfalls_en": [
+    "Text-to-image and image-to-image share the daily 10, resetting 00:00 UTC; web image-to-image has a separate 3/3 allowance",
+    "Omitting quality still counts as free standard; at the cap requests stop and no HD is charged",
+    "Download the PNG within 1 hour of completion",
+    "Create the API key yourself on the account page; a new key replaces the old one"
    ]
   }
  ]

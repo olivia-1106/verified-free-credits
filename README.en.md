@@ -4,13 +4,13 @@
 
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.
 
-**43** entries · verified 25 · traps 3 · gated 10 · expired 5 · updated 2026-12-18
+**45** entries · verified 26 · traps 3 · gated 11 · expired 5 · updated 2026-12-18
 
 Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 
-## ✅ Verified claimable (25)
+## ✅ Verified claimable (26)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[TestMu Embody](https://www.testmuai.com/)** | devtool | 5,000 free credits (docs) | 1,000 complementary credits, expires 2027-01-01; free plan 1 parallel session, 30 min max | No | 2027-01-01 | 2026-12-16 | Actual credit 1,000, not the documented 5,000; Another 500 credits unlock after connecting a first agent; unverified |
 | **[Veida](https://veida.ai/)** | image, checkin | Free image generation credits | Image v1 unlimited at 0 credits; other models cost credits; daily check-in adds credits with streak bonuses | No | daily check-in | 2026-12-16 | The claimed 172 is a first-month cumulative cap, not an instant grant |
 | **[VoidAI](https://voidai.app/dashboard/keys)** | llm-api | 125,000 free credits daily | 125,000 credits/day credited, free plan never expires, unused credits can roll into Vault (cap 250,000) | No | daily | 2026-12-12 | Claude access needs a paid plan and more; free tier cannot qualify |
+| **[LightCanvas](https://lightcanvasai.com/en/account/?intent=api#api)** | image | 10 free standard API images per day | Registered by email 2026-12-18 and checked on the account page: Daily free API images remaining 10/10, no card bound, HD balance 0; text-to-image and image-to-image share the daily 10, resetting 00:00 UTC; web image-to-image has a separate 3/3 allowance | No | daily | 2026-12-18 | Text-to-image and image-to-image share the daily 10, resetting 00:00 UTC; web image-to-image has a separate 3/3 allowance; Omitting quality still counts as free standard; at the cap requests stop and no HD is charged; Download the PNG within 1 hour of completion; Create the API key yourself on the account page; a new key replaces the old one |
 
 ## 🪤 Traps (claim vs reality) (3)
 
@@ -48,7 +49,7 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[HPC-AI](https://hpc-ai.com/)** | llm-api | $2 free credit on sign-up | Balance stayed $0.00 across repeated checks; transaction history empty | No |  | 2026-12-11 | Success page claims $2 sent; never arrived; Invite-code quota already full |
 | **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | llm-api | Two Flash models at $0 per 1M tokens | Models are $0, but billing docs require a card on file and purchased API credits before any API access | Yes |  | 2026-12-15 | Free models sit behind a paid gate |
 
-## 🚧 Gated (card / phone / identity / review) (10)
+## 🚧 Gated (card / phone / identity / review) (11)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
@@ -61,7 +62,8 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | cloud | Up to $150,000 credits | Entry tier is $200 (90 days) with LinkedIn verification and card verification to open Azure; top tiers need business verification and large workloads | Verification hold |  | 2026-12-10 | Headline figure is three orders of magnitude above the entry tier |
 | **[ModelScope GPU](https://modelscope.cn/)** | gpu | 36 free GPU hours (A10 24GB) for new users | Unlocking GPU requires a mainland China Alibaba Cloud account with real-name verification; international accounts cannot bind | No |  | 2026-12-11 | API daily allowance is now points-based, not a fixed 2,000 calls |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | image | 100 credits for new accounts | Eligibility checked: 100 credits valid 7 days from registration, no card; not yet claimed | No | 7 days from registration | 2026-12-07 | Expires 7 days after registration; sign up when you need it |
-| **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; applied with a real project site, rejected 2026-12-16 ('Not selected'); on review (2026-12-17) the project itself was said to fit the program — rejection was solely because the application domain was purely numeric and hard to remember or share; reapplying with a readable domain was invited | No |  | 2026-12-17 | Needs a real project and review; Application rejected 2026-12-16; review said the project itself fits the program and rejection was solely due to a purely numeric application domain that is hard to remember or share — reapplying with a readable domain was invited; Proxy/VPN/relay use explicitly banned |
+| **[Simafri](https://www.simafri.com/)** | cloud | Free VPS for projects | Application-based; applied with a real project site, rejected 2026-12-16 ('Not selected'); on review (2026-12-17) the project itself was said to fit the program — rejection was solely because the application domain was purely numeric and hard to remember or share; reapplying with a readable domain was invited | No |  | 2026-12-18 | Needs a real project and review; Application rejected 2026-12-16; review said the project itself fits the program and rejection was solely due to a purely numeric application domain that is hard to remember or share — reapplying with a readable domain was invited; Proxy/VPN/relay use explicitly banned; Separate open-source program (managed 2 vCPU/4GB/50GB, no domain required, needs a recognized open-source licence, an active project and a real server need) — a different program from the Free VPS |
+| **[raven-1 (LangChain via OpenRouter)](https://docs.langchain.com/langsmith/trajectory-model-openrouter)** | llm-api | Free during beta until 2027-01-01 00:00 UTC via OpenRouter model langchain/raven-1:free | Official docs checked 2026-12-18, not account-tested: trajectory-evaluation model (not a chat model) answering 1-10 typed questions over an agent trajectory with cited evidence; OpenRouter account and API key required, no LangSmith account needed; official docs say the :free variant does not require buying credits, limited to 20 requests/min and 50/day | No | 2027-01-01 08:00 HKT (beta free period end, official) | 2026-12-18 | Checked against official docs only, not account-tested — do not read as verified claimable; Free only until 2027-01-01 08:00 HKT, paid after; use the langchain/raven-1:free variant to avoid the paid route; Trajectory-evaluation model, not a chat model; uses the Decisions API, not OpenAI-compatible chat completions, so ordinary chat clients cannot connect; Free variant limited to 20 requests/min and 50/day; trajectory cap 5M tokens / 40MB, 1-10 questions per request |
 
 ## ⌛ Expired / closed (5)
 

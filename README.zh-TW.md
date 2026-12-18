@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。
 
-共 **43** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 5 · 更新於 2026-12-18
+共 **45** 條 · 實測領到 26 · 陷阱 3 · 有門檻 11 · 已過期 5 · 更新於 2026-12-18
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（25）
+## ✅ 實測領到（26）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -39,6 +39,7 @@
 | **[TestMu Embody](https://www.testmuai.com/)** | 開發者工具 | 5,000 免費 credits（文件） | 到帳 1,000 complementary credits，2027-01-01 過期；免費檔 1 個並行 session、單次最長 30 分鐘 | 唔使 | 2027-01-01 | 2026-12-16 | 實際到帳 1,000，唔係文件寫嘅 5,000；另有 500 credits 要連接第一個 agent 先解鎖，未核實 |
 | **[Veida](https://veida.ai/)** | 圖片, 簽到 | 免費圖片生成額度 | Image v1 唔使 credits 無限用；其他模型要耗 credits；每日簽到加額度，有連續獎勵 | 唔使 | 每日簽到 | 2026-12-16 | 宣稱嘅 172 係首月累計上限，唔係註冊即到帳 |
 | **[VoidAI](https://voidai.app/dashboard/keys)** | LLM API | 每日 125,000 免費 credits | 每日 125,000 到帳，免費計劃永不過期，未用額度可以手動撥入 Vault（上限 250,000） | 唔使 | 每日刷新 | 2026-12-12 | Claude 存取要付費訂閱等條件，免費檔去唔到 |
+| **[LightCanvas](https://lightcanvasai.com/en/account/?intent=api#api)** | 圖片 | 每日 10 張免費標準 API 圖 | 2026-12-18 電郵註冊後喺帳戶頁實測：Daily free API images remaining 10/10，冇綁卡，HD 餘額 0；文生圖同圖生圖共用每日 10 張，00:00 UTC 重置；網頁端圖生圖另外有 3/3 | 唔使 | 每日刷新 | 2026-12-18 | 文生圖同圖生圖共用每日 10 張，00:00 UTC 重置（香港時間朝早 8 點）；網頁端圖生圖另外有 3/3；省略 quality 都按 standard 免費；到上限就停請求、唔扣 HD；PNG 完成 1 小時內下載；API key 要喺帳戶頁自己建，新 key 會取代舊 key |
 
 ## 🪤 陷阱避伏（講一套做一套）（3）
 
@@ -48,7 +49,7 @@
 | **[HPC-AI](https://hpc-ai.com/)** | LLM API | 註冊送 $2 | 查咗幾次餘額都係 $0.00，交易記錄係空嘅 | 唔使 |  | 2026-12-11 | 註冊成功頁話已送 $2，實際冇到帳；邀請碼額度名額已滿 |
 | **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | LLM API | 兩個 Flash 模型 $0/1M tokens | 模型真係 $0，但帳單文件要求先綁卡同買 API credits 先調用到 | 要 |  | 2026-12-15 | 免費模型喺付費門檻後面 |
 
-## 🚧 有門檻（綁卡/電話/實名/審核）（10）
+## 🚧 有門檻（綁卡/電話/實名/審核）（11）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -61,7 +62,8 @@
 | **[Microsoft for Startups](https://www.microsoft.com/en-us/startups)** | 雲端 | 最高 $150,000 額度 | 入門檔 $200（90 日），要 LinkedIn 驗證同綁卡驗證開 Azure；高檔位要企業驗證同大工作量 | 驗證扣款 |  | 2026-12-10 | 標題數字同入門檔差三個數量級 |
 | **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用戶 36 小時免費 GPU（A10 24GB） | 解鎖 GPU 要內地阿里雲帳戶實名驗證；國際帳戶綁唔到 | 唔使 |  | 2026-12-11 | API 每日次數已改點數制，唔係固定 2,000 次 |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 圖片 | 新帳戶 100 credits | 資格已查：100 credits，註冊起 7 日有效，唔使綁卡；未領 | 唔使 | 註冊起 7 日 | 2026-12-07 | 註冊起 7 日就過期，有需要先註冊 |
-| **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請，2026-12-16 被拒（Not selected）；2026-12-17 覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請 | 唔使 |  | 2026-12-17 | 要真實項目申請審核；2026-12-16 申請被拒；覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請；明文禁止 proxy/VPN/中繼用途 |
+| **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請，2026-12-16 被拒（Not selected）；2026-12-17 覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請 | 唔使 |  | 2026-12-18 | 要真實項目申請審核；2026-12-16 申請被拒；覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請；明文禁止 proxy/VPN/中繼用途；另外有開源計劃（託管 2 核/4GB/50GB、唔要求域名、需要認可嘅開源許可證＋活躍項目＋真實伺服器需求），同 Free VPS 係兩個計劃 |
+| **[raven-1 (LangChain via OpenRouter)](https://docs.langchain.com/langsmith/trajectory-model-openrouter)** | LLM API | beta 期免費至 2027-01-01 00:00 UTC，經 OpenRouter 模型 langchain/raven-1:free 調用 | 2026-12-18 官方文件核實、未親手註冊實測：軌跡評估模型（唔係聊天模型），對 agent 軌跡按 1–10 個類型化問題作答並引用證據；需要 OpenRouter 帳戶同 API key，唔需要 LangSmith 帳戶；官方話 :free 變體唔要求買 credits，限 20 次/分鐘、50 次/日 | 唔使 | 2027-01-01 08:00 HKT（beta 免費期截止，官方口徑） | 2026-12-18 | 官方口徑核實、未親手註冊實測，唔好當實測領到；限時免費至 2027-01-01 08:00 HKT，之後收費；用 langchain/raven-1:free 變體，避免誤行付費路由；係軌跡評估模型唔係聊天模型，行 Decisions API，唔係 OpenAI 相容嘅 chat completions，普通聊天客戶端接唔上；免費變體限 20 次/分鐘、50 次/日；軌跡上限 500 萬 token / 40MB，每個請求 1–10 個問題 |
 
 ## ⌛ 已過期 / 已閂（5）
 
