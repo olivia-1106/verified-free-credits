@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -288,6 +288,33 @@
    "source_url": "https://colab.research.google.com/",
    "pitfalls_en": [
     "GPU type and hours vary with load"
+   ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "video"
+   ],
+   "expiry": "2027-01-31 (offer end, claimed)",
+   "id": "google-vids",
+   "name": "Google Vids",
+   "offer_claimed": "Up to 25 free AI videos through 2027-01-31 for personal Google and Workspace accounts, up from 4 generations/month",
+   "offer_verified": "Account showed 250 seconds of AI video quota before generation and 247 seconds after one 3-second 720p clip; no card, payment or upgrade prompt. The test account had Google AI Plus, whose normal Vids limit is the same 60 seconds/month as a free personal account on the official limits page, so 250 seconds is above the normal plan limit; a no-plan free account was not separately tested",
+   "pitfalls": [
+    "额度按秒扣，不是按条：250 秒按默认 10 秒一条正好 25 条，选短一点能多生成几条、选长一点就少几条",
+    "账号页面没写到期/重置日期，也没写 25 条是每月额度还是活动期总量，未确认，不要当每月 25 条",
+    "1080p 和编辑视频要升级；实测 720p 生成成功，预览未见可见水印（不可见水印未验证）",
+    "实测账号带 Google AI Plus；官方限额表里 AI Plus 与免费个人账号同为 60 秒/月，无套餐免费账号未单独实测"
+   ],
+   "status": "verified",
+   "verification_method": "account",
+   "verified_date": "2026-12-18",
+   "source_url": "https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/",
+   "pitfalls_en": [
+    "Quota is metered in seconds, not clips: 250 seconds equals 25 clips only at the 10-second default; shorter clips stretch it, longer clips shrink it",
+    "The account page shows no expiry or reset date and does not say whether 25 is a monthly allowance or the total for the offer window — unconfirmed, do not read it as 25/month",
+    "1080p and video editing are upgrade-gated; the 720p test clip generated with no visible watermark (invisible watermark not verified)",
+    "Test account had Google AI Plus; the official limits table gives AI Plus the same 60 seconds/month as a free personal account, and a no-plan free account was not separately tested"
    ]
   },
   {

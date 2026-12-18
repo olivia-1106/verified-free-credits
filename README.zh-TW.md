@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。
 
-共 **42** 條 · 實測領到 24 · 陷阱 3 · 有門檻 10 · 已過期 5 · 更新於 2026-12-17
+共 **43** 條 · 實測領到 25 · 陷阱 3 · 有門檻 10 · 已過期 5 · 更新於 2026-12-18
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（24）
+## ✅ 實測領到（25）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | **[GitHub Copilot Free](https://github.com/features/copilot)** | 開發者工具 | Copilot 免費檔 | Copilot Free 用得；Copilot Student 要學生身份 | 唔使 |  | 2026-12-07 | 學生版要核實學生身份 |
 | **[Gladia](https://www.gladia.io/)** | 語音 | €50 免費額度 | €50 到帳，唔使綁卡（Solaria-3 非同步轉寫約 312 小時） | 唔使 |  | 2026-12-07 |  |
 | **[Google Colab](https://colab.research.google.com/)** | GPU, 雲端 | 免費 GPU 筆記本 | 免費檔有每週 GPU 配額（實測約 30 小時/週）同 TPU 配額；只有部分比賽/TPU 要身份驗證 | 唔使 | 每週配額 | 2026-11-22 | GPU 型號同時間會跟負載浮動 |
+| **[Google Vids](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/)** | 影片 | 2027-01-31 前最多免費生成 25 條 AI 影片 | 帳戶生成前顯示 AI 影片額度仲剩 250 秒，生成 1 條 3 秒 720p 影片之後剩 247 秒；全程冇要求綁卡、付款或者升級。實測帳戶有 Google AI Plus，官方限額表入面 AI Plus 同免費個人帳戶都係 60 秒/月，250 秒高過常規套餐限額；冇套餐嘅免費帳戶未有另外實測 | 唔使 | 2027-01-31（活動截止，官方宣稱） | 2026-12-18 | 額度按秒扣，唔係按條：250 秒用預設 10 秒一條啱啱好 25 條，揀短啲可以生成多幾條、揀長啲就少幾條；帳戶頁面冇寫到期／重置日期，亦冇寫 25 條係每月額度定活動期總量，未確認，唔好當每月 25 條；1080p 同編輯影片要升級；實測 720p 生成成功，預覽冇見到可見水印（不可見水印未驗證）；實測帳戶有 Google AI Plus；官方限額表入面 AI Plus 同免費個人帳戶都係 60 秒/月，冇套餐嘅免費帳戶未有另外實測 |
 | **[Groq](https://console.groq.com/keys)** | LLM API | 免費計劃 | 永久免費，唔使綁卡；按模型限額，例如 Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | 唔使 |  | 2026-12-11 | 電郵魔法連結好易過期，用 Google 登入穩陣啲 |
 | **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | GPU | Spaces 免費 GPU | 免費帳戶有 ZeroGPU 配額 | 唔使 |  | 2026-12-02 | 配額按日計，旺季要排隊 |
 | **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | 搜尋, LLM API | 10,000,000 免費 tokens | 1000 萬 tokens 已核實；100 RPM / 100K TPM；只限非商業用途 | 唔使 |  | 2026-12-05 | 只限非商業用途；完整 key 只係建立嗰陣顯示 |

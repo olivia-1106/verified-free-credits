@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，变更见 CHANGELOG。
 
-共 **42** 条 · 实测可领 24 · 陷阱 3 · 有门槛 10 · 已过期 5 · 更新于 2026-12-17
+共 **43** 条 · 实测可领 25 · 陷阱 3 · 有门槛 10 · 已过期 5 · 更新于 2026-12-18
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（24）
+## ✅ 实测可领（25）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@
 | **[GitHub Copilot Free](https://github.com/features/copilot)** | 开发者工具 | Copilot 免费档 | Copilot Free 可用；Copilot Student 要学生身份 | 否 |  | 2026-12-07 | 学生版要学生身份核验 |
 | **[Gladia](https://www.gladia.io/)** | 语音 | €50 免费额度 | €50 到账，免绑卡（Solaria-3 异步转写约 312 小时） | 否 |  | 2026-12-07 |  |
 | **[Google Colab](https://colab.research.google.com/)** | GPU, 云 | 免费 GPU 笔记本 | 免费档有每周 GPU 配额（实测约 30 小时/周）和 TPU 配额；只有部分比赛/TPU 要身份验证 | 否 | 每周配额 | 2026-11-22 | GPU 型号和时长随负载浮动 |
+| **[Google Vids](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/)** | 视频 | 2027-01-31 前最多免费生成 25 条 AI 视频 | 账号生成前显示 AI 视频额度还剩 250 秒，生成 1 条 3 秒 720p 视频后剩 247 秒；全程没要求绑卡、付款或升级。实测账号带 Google AI Plus，官方限额表里 AI Plus 与免费个人账号同为 60 秒/月，250 秒高于常规套餐限额；无套餐免费账号未单独实测 | 否 | 2027-01-31（活动截止，官方宣称） | 2026-12-18 | 额度按秒扣，不是按条：250 秒按默认 10 秒一条正好 25 条，选短一点能多生成几条、选长一点就少几条；账号页面没写到期/重置日期，也没写 25 条是每月额度还是活动期总量，未确认，不要当每月 25 条；1080p 和编辑视频要升级；实测 720p 生成成功，预览未见可见水印（不可见水印未验证）；实测账号带 Google AI Plus；官方限额表里 AI Plus 与免费个人账号同为 60 秒/月，无套餐免费账号未单独实测 |
 | **[Groq](https://console.groq.com/keys)** | LLM API | 免费计划 | 永久免费，免绑卡；按模型限额，如 Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | 否 |  | 2026-12-11 | 邮箱魔法链接易过期，Google 登录更稳 |
 | **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | GPU | Spaces 免费 GPU | 免费账号有 ZeroGPU 配额 | 否 |  | 2026-12-02 | 配额按日计，热门时段排队 |
 | **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | 搜索, LLM API | 10,000,000 免费 tokens | 1000 万 tokens 已核实；100 RPM / 100K TPM；仅非商业用途 | 否 |  | 2026-12-05 | 仅非商业用途；完整 key 只在创建时显示 |

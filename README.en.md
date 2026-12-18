@@ -4,13 +4,13 @@
 
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.
 
-**42** entries · verified 24 · traps 3 · gated 10 · expired 5 · updated 2026-12-17
+**43** entries · verified 25 · traps 3 · gated 10 · expired 5 · updated 2026-12-18
 
 Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 
-## ✅ Verified claimable (24)
+## ✅ Verified claimable (25)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
@@ -26,6 +26,7 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[GitHub Copilot Free](https://github.com/features/copilot)** | devtool | Free Copilot tier | Copilot Free available; Copilot Student requires student status | No |  | 2026-12-07 | Student plan requires student verification |
 | **[Gladia](https://www.gladia.io/)** | voice | €50 free credit | €50 credited, no card (async transcription roughly 312 hours on Solaria-3) | No |  | 2026-12-07 |  |
 | **[Google Colab](https://colab.research.google.com/)** | gpu, cloud | Free GPU notebooks | Free tier with weekly GPU quota (about 30h/week observed) and TPU quota; identity verification only needed for some competitions/TPU | No | weekly quota | 2026-11-22 | GPU type and hours vary with load |
+| **[Google Vids](https://blog.google/products-and-platforms/products/workspace/vids-25-videos-offer/)** | video | Up to 25 free AI videos through 2027-01-31 for personal Google and Workspace accounts, up from 4 generations/month | Account showed 250 seconds of AI video quota before generation and 247 seconds after one 3-second 720p clip; no card, payment or upgrade prompt. The test account had Google AI Plus, whose normal Vids limit is the same 60 seconds/month as a free personal account on the official limits page, so 250 seconds is above the normal plan limit; a no-plan free account was not separately tested | No | 2027-01-31 (offer end, claimed) | 2026-12-18 | Quota is metered in seconds, not clips: 250 seconds equals 25 clips only at the 10-second default; shorter clips stretch it, longer clips shrink it; The account page shows no expiry or reset date and does not say whether 25 is a monthly allowance or the total for the offer window — unconfirmed, do not read it as 25/month; 1080p and video editing are upgrade-gated; the 720p test clip generated with no visible watermark (invisible watermark not verified); Test account had Google AI Plus; the official limits table gives AI Plus the same 60 seconds/month as a free personal account, and a no-plan free account was not separately tested |
 | **[Groq](https://console.groq.com/keys)** | llm-api | Free plan | Free forever, no card; per-model limits e.g. Qwen3.8-27B 30 RPM / 1,000 RPD / 8K TPM / 200K TPD | No |  | 2026-12-11 | Email magic links expire easily; Google sign-in is steadier |
 | **[Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu)** | gpu | Free GPU for Spaces | Free ZeroGPU quota for Spaces on free account | No |  | 2026-12-02 | Daily quota; queues at peak times |
 | **[Jina AI](https://jina.ai/api-dashboard/key-manager/)** | search, llm-api | 10,000,000 free tokens | 10M tokens verified; 100 RPM / 100K TPM; non-commercial only | No |  | 2026-12-05 | Non-commercial use only; Full key shown only at creation |
