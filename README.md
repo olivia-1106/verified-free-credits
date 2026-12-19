@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **48** 条 · 实测可领 29 · 陷阱 3 · 有门槛 11 · 已过期 5 · 更新于 2026-12-19
+共 **49** 条 · 实测可领 30 · 陷阱 3 · 有门槛 11 · 已过期 5 · 更新于 2026-12-20
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（29）
+## ✅ 实测可领（30）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -43,6 +43,7 @@
 | **[Hive (Friendly AI Labs)](https://hive.codes/)** | 云, 开发者工具 | 登录送 $20 Hive credits，免绑卡、不用 GitHub，每周最多 5 个免费 goal session | 2026-12-18 用 Google 登录后在 Usage & billing 实测：Free preview，早期访问 $0，Hive credits $20.00/$20.00 全数未用，本周免费 session 10/10，session 与 token 均为 0，未显示付款方式；模型选择器 Free 分页把额度对应到 Gemini 3.8 Flash 与 Claude Haiku 5.5 | 否 | 每周配额 | 2026-12-18 | 只有 Google 或 GitHub 登录的账号有这 $20；邮箱密码、Apple、企业 SSO 登录拿不到，会提示改用 Google 登录；账号实际显示每周 10 个免费 session，与官网公告和计费文档写的 5 个冲突，以账号为准、可能被改回；额度只能在 Hive 里跑 Gemini 3.8 Flash 与 Claude Haiku 5.5，不是通用 API 额度；文档称永不过期、每日最多用 $5、周一 UTC 重置，账号页未显示这三点；早期访问免费，之后计划 $20/月、收费前提前通知；自己电脑上跑的 agent 保持免费 |
 | **[Chunkify](https://chunkify.dev/pricing)** | 视频, 开发者工具 | Pay as you go 新账号完成 onboarding 送 $10 welcome credit，免绑卡、不过期 | 2026-12-18 用 Google 以个人开发者身份注册后在 Billing 实测：Pay as you go 无月费，余额 $10，交易记录 Welcome bonus +$10，无付款方式在档；onboarding 只问项目问题和选填网站，不用填公司信息 | 否 | 不过期（官方宣称） | 2026-12-18 | 个人邮箱每账号一次，工作邮箱每个公司域名一次；一次性邮箱不支持注册；Billing 页未显示到期日；定价页与条款称 welcome credit 不过期，未在账号页核实；视频处理 API 不是生成视频：HD 流媒体准备 $0.03/输入分钟，$10 约 333 分钟；存储与 CDN 自备，临时输出只保留 24 小时，源文件最大 10 GiB，1 席位、2 项目、每月 50 GiB 输出传输；处理前要先有足够额度覆盖费用，用完先充值才能继续；官网一篇旧指南写过要验证卡，现行定价页、注册页与账号 Billing 均无绑卡 |
 | **[Arena](https://arena.ai/)** | 开发者工具 | Chat 里免费直选 GPT-6.3 Astra（Medium），不用订阅 | 2026-12-19 用邮箱注册，没绑卡、没开付费计划；Chat 模型选择器能选 gpt-6.3-astra-medium，测试消息得到正常回复。账号页没显示用量上限或上下文长度。免费额度不是无限：官方额度说明称每日 usage credits 从首条 prompt 起算 24 小时窗口，具体总量未公布 | 否 | 2026-12-22 02:00 HKT（Direct 指定模型，公告口径；账号页未显示） · 每日 usage credits（总量未公布） | 2026-12-19 | 只是网页 Chat/Code 使用，不是 API 额度；指定 GPT-6.3 只能选 Medium 一档；Direct 指定模型限时至香港时间 2026-12-22 02:00 为公告口径，账号页未显示截止时间；免费额度非无限：每日 usage credits、首条 prompt 起算 24 小时窗口，具体总量和单条扣除未公布；Chat 里不能连 GitHub、不能联网读仓库链接；GitHub 连接只在 Agent Mode，且 Agent Mode 不能选模型、不保证是 GPT-6.3；Code 模式可生成并预览前端页面，但不能把修改写回仓库 |
+| **[BlockRun](https://blockrun.ai/free)** | LLM API | 9 个免费开源聊天模型，免注册、免 API key、免钱包 | 2026-12-20 无鉴权头实测 OpenAI 兼容接口（https://blockrun.ai/api/v1）：目录 124 个模型，其中 9 个免费（输入/输出均 $0），但只有 2 个标可用。poolside/laguna-xs-2.1 两次调用都成功；nvidia/nemotron-3.5-lightning 虽标可用，两次都返回 429 容量耗尽。官方文档限额为每 IP 10 次/分钟、100 次/小时，未打满实测 | 否 | none stated (standing free tier, not one-time credit) · 10 req/min, 100 req/hour per IP (official docs) | 2026-12-20 | 容量不稳：9 个免费模型当时只有 2 个标可用，其中 1 个实测两次都 429 容量耗尽；可能被网关 fallback 到其他免费模型作答，以响应 model 字段为准；实测有一次正文混入 reasoning 片段；隐私：BlockRun 保留每通调用的 prompt 与回复副本，上游免费档条款可能允许用 prompt 改进服务，不要发敏感内容；限额按 IP 计算，共享出口 IP 会互相挤占；官方文档为 10 次/分钟、100 次/小时，未打满实测；失败响应会推荐付费模型与 USDC 充值；付费模型与免费档是两回事，别误开 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（3）
 

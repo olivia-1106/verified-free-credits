@@ -5,7 +5,8 @@
 
 ## 收录标准
 
-1. **实测优先**：进账号控制台看到额度到账，才可标 `verified`；
+1. **实测优先**：进账号控制台看到额度到账（`verification_method: account`），
+   或免注册服务实际调用成功（`live_api_test`），才可标 `verified`；
    只看官网的标 `unverified` 或在 `verification_method` 写 `official_docs`。
 2. **宣称与实测分开写**：`offer_claimed` 是官网口径，
    `offer_verified` 是账号里实际看到的；两者不符的标 `trap` 并写清坑。
