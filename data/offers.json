@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1040,6 +1040,36 @@
     "The Billing page showed no expiry date; pricing and terms say welcome credit does not expire, not confirmed in the account",
     "Video processing API, not video generation: HD streaming preparation is $0.03 per input minute, so $10 is about 333 minutes; bring your own storage and CDN, temporary outputs last 24 hours, source files up to 10 GiB, 1 seat, 2 projects, 50 GiB output transfer a month",
     "Requests need enough credit to cover the cost before processing starts, so top up to continue once it runs out; an older official guide mentioned card verification, but current pricing, signup and account Billing show no card"
+   ]
+  },
+  {
+   "card_required": "no",
+   "category": [
+    "devtool"
+   ],
+   "expiry": "2026-12-22 02:00 HKT (Direct model selection, announced; not shown in account)",
+   "id": "arena",
+   "name": "Arena",
+   "offer_claimed": "Free direct access to GPT-6.3 Astra (Medium) in Chat, no subscription",
+   "offer_verified": "Registered by email 2026-12-19 with no card bound and no paid plan; Chat model picker allowed selecting gpt-6.3-astra-medium and a test message got a normal reply. The account page showed no usage cap or context length. Free usage is not unlimited: official quota description says a daily usage-credit allowance runs in a 24-hour window from the first prompt, with the amount undisclosed.",
+   "pitfalls": [
+    "只是网页 Chat/Code 使用，不是 API 额度；指定 GPT-6.3 只能选 Medium 一档",
+    "Direct 指定模型限时至香港时间 2026-12-22 02:00 为公告口径，账号页未显示截止时间",
+    "免费额度非无限：每日 usage credits、首条 prompt 起算 24 小时窗口，具体总量和单条扣除未公布",
+    "Chat 里不能连 GitHub、不能联网读仓库链接；GitHub 连接只在 Agent Mode，且 Agent Mode 不能选模型、不保证是 GPT-6.3",
+    "Code 模式可生成并预览前端页面，但不能把修改写回仓库"
+   ],
+   "renewal": "daily usage credits (amount undisclosed)",
+   "status": "verified",
+   "verification_method": "account",
+   "verified_date": "2026-12-19",
+   "source_url": "https://arena.ai/",
+   "pitfalls_en": [
+    "Web Chat/Code only, not API credit; GPT-6.3 is selectable only as Medium",
+    "Direct model selection until 2026-12-22 02:00 HKT is the announced window; the account page shows no deadline",
+    "Free usage is not unlimited: daily usage credits in a 24-hour window from the first prompt, amounts undisclosed",
+    "Chat cannot connect GitHub or read repository links; the GitHub connector is Agent Mode only, where the model cannot be selected and GPT-6.3 is not guaranteed",
+    "Code mode can generate and preview front-end pages but cannot write changes back to a repository"
    ]
   }
  ]

@@ -1,5 +1,11 @@
 # 变更日志
 
+## 2026-12-19
+
+- 新增 Arena 条目（现 48 条：实测可领 29、陷阱 3、有门槛 11、已过期 5）：2026-12-19 用邮箱注册、没绑卡、没开付费计划，Chat 模型选择器能选 gpt-6.3-astra-medium 且测试消息得到正常回复，账号页没显示用量上限或上下文长度；只是网页 Chat/Code 使用、不是 API 额度，指定 GPT-6.3 只能选 Medium 一档，Direct 指定模型窗口至 2026-12-22 02:00 HKT 为公告口径、账号页未显示；免费额度非无限，每日 usage credits 从首条 prompt 起算 24 小时窗口、具体总量未公布。四种语言同步。
+
+- README 四种语言各加每日检查的限定说明：本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更、不猜测中间步骤；同时把「every change lands in the changelog」这类说满的措辞改成「实际看到的变更记入 CHANGELOG」口径，四语一致。
+
 ## 2026-12-18
 
 - 新增 Hive 与 Chunkify 条目（现 47 条：实测可领 28、陷阱 3、有门槛 11、已过期 5）：Hive 用 Google 登录后 Usage & billing 实测 $20.00 credits 全数到账、Free preview $0、未显示付款方式，本周免费 session 账号显示 10/10，与官网公告及计费文档写的每周 5 个冲突；只有 Google/GitHub 登录账号有这 $20，额度只跑 Gemini 3.8 Flash 与 Claude Haiku 5.5。Chunkify 用 Google 以个人开发者身份注册，Billing 实测 Pay as you go 无月费、余额 $10（Welcome bonus +$10）、无付款方式在档，onboarding 不用填公司信息；定价页与条款称 welcome credit 不过期，Billing 页未显示到期日。四种语言同步。

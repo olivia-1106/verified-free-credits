@@ -24,7 +24,7 @@ LANGS = {
     "zh": {
         "file": "README.md", "label": "简体中文",
         "title": "免费额度实测数据库",
-        "intro": "免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，变更见 CHANGELOG。",
+        "intro": "免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。",
         "stats": "共 **{n}** 条 · 实测可领 {v} · 陷阱 {t} · 有门槛 {g} · 已过期 {e} · 更新于 {u}",
         "site": "筛选站", "data": "结构化数据", "changelog": "变更日志",
         "note": "只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。",
@@ -40,14 +40,16 @@ LANGS = {
                  "monthly, resets 1st UTC": "每月 1 日 UTC 重置", "weekly quota": "每周配额",
                  "2027-01-31 (offer end, claimed)": "2027-01-31（活动截止，官方宣称）",
                  "2027-01-01 08:00 HKT (beta free period end, official)": "2027-01-01 08:00 HKT（beta 免费期截止，官方口径）",
-                 "no expiry (claimed)": "不过期（官方宣称）"},
+                 "no expiry (claimed)": "不过期（官方宣称）",
+                 "2026-12-22 02:00 HKT (Direct model selection, announced; not shown in account)": "2026-12-22 02:00 HKT（Direct 指定模型，公告口径；账号页未显示）",
+                 "daily usage credits (amount undisclosed)": "每日 usage credits（总量未公布）"},
         "license": "## 许可\n\n代码 MIT；数据与文档 CC BY 4.0（转载请署名回链）。详见 [LICENSE](LICENSE)。\n",
         "sep": "；",
     },
     "en": {
         "file": "README.en.md", "label": "English",
         "title": "Verified Free Credits",
-        "intro": "Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.",
+        "intro": "Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and changes actually seen are recorded in the changelog. This database is checked once a day, so amount or rule changes that happen between checks may be missed; the changelog records only changes actually seen and does not guess at intermediate steps.",
         "stats": "**{n}** entries · verified {v} · traps {t} · gated {g} · expired {e} · updated {u}",
         "site": "Filterable site", "data": "structured data", "changelog": "changelog",
         "note": "Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.",
@@ -65,7 +67,7 @@ LANGS = {
     "zht": {
         "file": "README.zh-TW.md", "label": "繁體中文（粵語）",
         "title": "免費額度實測資料庫",
-        "intro": "免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。",
+        "intro": "免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。",
         "stats": "共 **{n}** 條 · 實測領到 {v} · 陷阱 {t} · 有門檻 {g} · 已過期 {e} · 更新於 {u}",
         "site": "篩選站", "data": "結構化數據", "changelog": "變更記錄",
         "note": "只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。",
@@ -81,14 +83,16 @@ LANGS = {
                  "monthly, resets 1st UTC": "每月 1 號 UTC 重置", "weekly quota": "每週配額",
                  "2027-01-31 (offer end, claimed)": "2027-01-31（活動截止，官方宣稱）",
                  "2027-01-01 08:00 HKT (beta free period end, official)": "2027-01-01 08:00 HKT（beta 免費期截止，官方口徑）",
-                 "no expiry (claimed)": "唔過期（官方宣稱）"},
+                 "no expiry (claimed)": "唔過期（官方宣稱）",
+                 "2026-12-22 02:00 HKT (Direct model selection, announced; not shown in account)": "2026-12-22 02:00 HKT（Direct 指定模型，公告口徑；帳戶頁冇顯示）",
+                 "daily usage credits (amount undisclosed)": "每日 usage credits（總量未公布）"},
         "license": "## 授權\n\n程式碼 MIT；數據同文件 CC BY 4.0（轉載請署名回鏈）。詳見 [LICENSE](LICENSE)。\n",
         "sep": "；",
     },
     "ja": {
         "file": "README.ja.md", "label": "日本語",
         "title": "無料クレジット実測データベース",
-        "intro": "無料のクラウド / GPU / AI API / 開発者ツール向けクレジットを、公式サイトの宣伝文句と、実際にアカウントへ付与された内容に分けて記録しています。カード登録の罠、地域制限、電話・本人確認の壁、有効期限とチェックインのルールまで含みます。**毎日更新しています**：新しい特典は確認でき次第追加し、終了したものも印を付けて残します。変更は CHANGELOG に記録します。",
+        "intro": "無料のクラウド / GPU / AI API / 開発者ツール向けクレジットを、公式サイトの宣伝文句と、実際にアカウントへ付与された内容に分けて記録しています。カード登録の罠、地域制限、電話・本人確認の壁、有効期限とチェックインのルールまで含みます。**毎日更新しています**：新しい特典は確認でき次第追加し、終了したものも印を付けて残します。実際に確認した変更を CHANGELOG に記録します。このデータベースは1日1回確認するため、確認と確認の間に起きた金額やルールの変更を見逃す場合があります。CHANGELOG には実際に確認した変更のみを記録し、途中の経緯は推測しません。",
         "stats": "全 **{n}** 件 · 取得確認済み {v} · 罠 {t} · 条件あり {g} · 終了 {e} · 更新 {u}",
         "site": "絞り込みサイト", "data": "構造化データ", "changelog": "変更履歴",
         "note": "公開されている条件と実測結果のみを記録しています。キーの共有、大量登録、複数アカウント、リスク管理の回避は扱いません。特典は予告なく変わるため、取得前に公式ページをご確認ください。",
@@ -105,7 +109,9 @@ LANGS = {
                  "monthly, resets 1st UTC": "毎月1日 UTC にリセット", "weekly quota": "週次枠",
                  "2027-01-31 (offer end, claimed)": "2027-01-31（特典終了、公式発表）",
                  "2027-01-01 08:00 HKT (beta free period end, official)": "2027-01-01 08:00 HKT（beta無料期間の終了、公式発表）",
-                 "no expiry (claimed)": "無期限（公式発表）"},
+                 "no expiry (claimed)": "無期限（公式発表）",
+                 "2026-12-22 02:00 HKT (Direct model selection, announced; not shown in account)": "2026-12-22 02:00 HKT（Directでのモデル指定、公式発表。アカウント画面に表示なし）",
+                 "daily usage credits (amount undisclosed)": "毎日のusage credits（総量は未公表）"},
         "license": "## ライセンス\n\nコードは MIT、データとドキュメントは CC BY 4.0（出典リンク付きで再利用可）。詳細は [LICENSE](LICENSE) をご覧ください。\n",
         "sep": "；",
     },
@@ -190,11 +196,11 @@ def index_html():
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Verified Free Credits — claimed vs actually credited</title>
-<meta name="description" content="{len(OFFERS)} free cloud, GPU, AI API and dev-tool offers checked by signing up: landing-page claims vs what actually lands in the account, card traps, region limits, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.">
+<meta name="description" content="{len(OFFERS)} free cloud, GPU, AI API and dev-tool offers checked by signing up: landing-page claims vs what actually lands in the account, card traps, region limits, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and changes actually seen are recorded in the changelog.">
 <link rel="canonical" href="https://olivia-1106.github.io/verified-free-credits/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Verified Free Credits — claimed vs actually credited">
-<meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and every change lands in the changelog.">
+<meta property="og:description" content="Claimed vs verified free cloud, GPU and AI credits — card traps, region limits, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and changes actually seen are recorded in the changelog.">
 <meta property="og:url" content="https://olivia-1106.github.io/verified-free-credits/">
 <meta name="twitter:card" content="summary">
 <style>

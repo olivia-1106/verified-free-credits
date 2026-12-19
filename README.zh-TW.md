@@ -2,15 +2,15 @@
 
 [简体中文](README.md) · [English](README.en.md) · **繁體中文（粵語）** · [日本語](README.ja.md)
 
-免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，變更寫喺 CHANGELOG。
+免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。
 
-共 **47** 條 · 實測領到 28 · 陷阱 3 · 有門檻 11 · 已過期 5 · 更新於 2026-12-18
+共 **48** 條 · 實測領到 29 · 陷阱 3 · 有門檻 11 · 已過期 5 · 更新於 2026-12-19
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（28）
+## ✅ 實測領到（29）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -42,6 +42,7 @@
 | **[LightCanvas](https://lightcanvasai.com/en/account/?intent=api#api)** | 圖片 | 每日 10 張免費標準 API 圖 | 2026-12-18 電郵註冊後喺帳戶頁實測：Daily free API images remaining 10/10，冇綁卡，HD 餘額 0；文生圖同圖生圖共用每日 10 張，00:00 UTC 重置；網頁端圖生圖另外有 3/3 | 唔使 | 每日刷新 | 2026-12-18 | 文生圖同圖生圖共用每日 10 張，00:00 UTC 重置（香港時間朝早 8 點）；網頁端圖生圖另外有 3/3；省略 quality 都按 standard 免費；到上限就停請求、唔扣 HD；PNG 完成 1 小時內下載；API key 要喺帳戶頁自己建，新 key 會取代舊 key |
 | **[Hive (Friendly AI Labs)](https://hive.codes/)** | 雲端, 開發者工具 | 登入送 $20 Hive credits，唔使綁卡、唔使 GitHub，每週最多 5 個免費 goal session | 2026-12-18 用 Google 登入後喺 Usage & billing 實測：Free preview，早期存取 $0，Hive credits $20.00/$20.00 全數未用，今個星期免費 session 10/10，session 同 token 都係 0，冇顯示付款方式；模型選擇器 Free 分頁將額度對應到 Gemini 3.8 Flash 同 Claude Haiku 5.5 | 唔使 | 每週配額 | 2026-12-18 | 只有 Google 或者 GitHub 登入嘅帳戶先有呢 $20；電郵密碼、Apple、企業 SSO 登入拎唔到，會提示改用 Google 登入；帳戶實際顯示每週 10 個免費 session，同官網公告同計費文件寫嘅 5 個衝突，以帳戶為準、可能被改返；額度只可以喺 Hive 入面跑 Gemini 3.8 Flash 同 Claude Haiku 5.5，唔係通用 API 額度；文件話永不過期、每日最多用 $5、星期一 UTC 重置，帳戶頁冇顯示呢三點；早期存取免費，之後計劃 $20/月、收費前提前通知；自己電腦上面跑嘅 agent 保持免費 |
 | **[Chunkify](https://chunkify.dev/pricing)** | 影片, 開發者工具 | Pay as you go 新帳戶完成 onboarding 送 $10 welcome credit，唔使綁卡、唔過期 | 2026-12-18 用 Google 以個人開發者身分註冊後喺 Billing 實測：Pay as you go 冇月費，餘額 $10，交易記錄 Welcome bonus +$10，冇付款方式在檔；onboarding 只問項目問題同選填網站，唔使填公司資料 | 唔使 | 唔過期（官方宣稱） | 2026-12-18 | 個人電郵每帳戶一次，工作電郵每個公司域名一次；一次性電郵唔支援註冊；Billing 頁冇顯示到期日；定價頁同條款話 welcome credit 唔過期，未喺帳戶頁核實；影片處理 API 唔係生成影片：HD 串流準備 $0.03/輸入分鐘，$10 約 333 分鐘；儲存同 CDN 自備，臨時輸出只保留 24 小時，源檔案最大 10 GiB，1 席位、2 項目、每月 50 GiB 輸出傳輸；處理前要先有足夠額度覆蓋費用，用完先充值先可以繼續；官網一篇舊指南寫過要驗證卡，現行定價頁、註冊頁同帳戶 Billing 都冇綁卡 |
+| **[Arena](https://arena.ai/)** | 開發者工具 | Chat 入面免費直選 GPT-6.3 Astra（Medium），唔使訂閱 | 2026-12-19 用電郵註冊，冇綁卡、冇開付費計劃；Chat 模型選擇器揀到 gpt-6.3-astra-medium，測試訊息得到正常回覆。帳戶頁冇顯示用量上限或者上下文長度。免費額度唔係無限：官方額度說明話每日 usage credits 由第一條 prompt 起計 24 小時窗口，具體總量未公布 | 唔使 | 2026-12-22 02:00 HKT（Direct 指定模型，公告口徑；帳戶頁冇顯示） · 每日 usage credits（總量未公布） | 2026-12-19 | 只係網頁 Chat/Code 使用，唔係 API 額度；指定 GPT-6.3 只可以揀 Medium 一檔；Direct 指定模型限時至香港時間 2026-12-22 02:00 係公告口徑，帳戶頁冇顯示截止時間；免費額度唔係無限：每日 usage credits、第一條 prompt 起計 24 小時窗口，具體總量同每條扣幾多未公布；Chat 入面連唔到 GitHub、亦都上唔到網讀倉庫連結；GitHub 連接只喺 Agent Mode，而 Agent Mode 揀唔到模型、唔保證係 GPT-6.3；Code 模式可以生成同預覽前端頁面，但唔可以將修改寫返入倉庫 |
 
 ## 🪤 陷阱避伏（講一套做一套）（3）
 
