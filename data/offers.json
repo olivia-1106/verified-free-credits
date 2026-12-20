@@ -1101,6 +1101,394 @@
     "Limits are per IP, so a shared egress IP shares the budget; official docs say 10 req/min and 100 req/hour, not load-tested",
     "Failure responses push paid models and USDC top-ups; paid models are separate from the free tier"
    ]
+  },
+  {
+   "id": "grexlabs",
+   "name": "GrexLabs",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "live_api_test",
+   "offer_claimed": "Truly unlimited free :free models, no key, no quota",
+   "offer_verified": "No-auth live test on 2026-12-20: the catalog listed 304 models with 21 :free ids including auto:free (20 named free models), and auto:free replied cleanly. Its own chat-api page caps keyless use at 100 requests/day per IP (60/min, 20/10s), so 'unlimited' does not hold. One named-model call dropped, a retry returned an unfinished reasoning fragment, and response headers showed requests relayed through other free gateways.",
+   "expiry": "none stated (standing free tier)",
+   "renewal": "100 req/day per IP keyless (official chat-api page, not load-tested)",
+   "source_url": "https://www.grexlabs.in/chat-api",
+   "pitfalls_en": [
+    "'Unlimited' claim conflicts with its own 100 req/day per-IP keyless cap; go by the specific limits page",
+    "It relays other free gateways, so a named model is not guaranteed to be the model that answers",
+    "Dropped connections and a truncated reasoning fragment occurred in testing",
+    "Free-model count does not add up: claimed 21 :free ids plus auto:free, catalog has 21 including auto",
+    "Prompts pass through third-party upstreams; the privacy promise covers GrexLabs itself only"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "「无限」宣称与自家每 IP 100 次/天限额冲突，以具体限额页为准",
+    "relay 转手其他免费网关，指定模型不保证由该模型作答",
+    "实测出现连接断开与 reasoning 截断",
+    "免费模型数宣称与目录对不上：宣称 21 个 :free 加 auto:free，目录含 auto 共 21 个",
+    "prompt 经第三方上游，隐私承诺只覆盖 GrexLabs 本身"
+   ]
+  },
+  {
+   "id": "marly-studio",
+   "name": "Marly Studio",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "video"
+   ],
+   "verification_method": "live_api_test",
+   "offer_claimed": "Free AI video clipping: guest 1h/week, Google sign-in 3h/week",
+   "offer_verified": "Guest test on 2026-12-20 with no sign-up, login or card: the upload page showed 1h processing and 3 jobs left for the week; a 2m41s test video processed automatically, quota dropped to 58m and 2 jobs, and a 23s captioned vertical clip with a visible watermark downloaded fine. The Google tier (3h/week, 10 jobs/week) is the site's stated figure, not hand-tested.",
+   "expiry": "none stated (standing free tier)",
+   "renewal": "weekly reset, no rollover",
+   "source_url": "https://marly.studio",
+   "pitfalls_en": [
+    "Free exports carry a 'made with marly.studio' watermark on both guest and Google free tiers",
+    "Guests share a weekly network cap; once exhausted, uploads are disabled until login or a different network",
+    "YouTube link import is paused; upload files or use Twitch/Kick/TikTok links",
+    "The free allowance was cut and split from an earlier 4h/week claim into guest 1h + Google 3h",
+    "Generated clips are kept only about 7 days"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "免费导出带「made with marly.studio」水印，游客与 Google 免费档都有",
+    "游客共享每周网络上限，耗尽后上传入口禁用，须登录或换网络",
+    "YouTube 链接导入暂停，可上传文件或贴 Twitch/Kick/TikTok 链接",
+    "免费额度曾从 4 小时/周拆分下调为游客 1 小时 + Google 3 小时",
+    "生成 clip 只保留约 7 天"
+   ]
+  },
+  {
+   "id": "100milionseek",
+   "name": "100milionseek",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "100 million free tokens at sign-up",
+   "offer_verified": "Registered by email on 2026-12-20 with no card: the account shows a one-time 100,000,000 tokens that does not refill or reset, not the older 100M-per-day claim. Free API use requires binding a GitHub account at least 30 days old or Telegram. The API call itself was not hand-tested, and the key is shown only once.",
+   "expiry": "none stated for the one-time balance",
+   "renewal": "none (one-time 100M tokens, no refill)",
+   "source_url": "https://100milionseek.top/",
+   "pitfalls_en": [
+    "Older '100M per day' claim is now a one-time 100M total; the status field still says daily_tokens, trust the account page",
+    "Must bind GitHub (account at least 30 days old) or Telegram before free API use",
+    "The key's full value is shown only once; save it immediately or rotate",
+    "Free slots are released in hourly batches, one account per person, disposable emails rejected",
+    "Third-party relay, not DeepSeek's official API; the API call was not hand-tested"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "旧宣称「1 亿/天」现改为一次性共 1 亿；状态字段仍写 daily_tokens，以账户页为准",
+    "须绑 GitHub（注册满 30 天）或 Telegram 才能用免费 API",
+    "key 完整值只显示一次，要即时保存或轮换",
+    "免费名额按小时分批，一人一号，拒一次性邮箱",
+    "第三方 relay、非 DeepSeek 官方；API 调用未亲手实测"
+   ]
+  },
+  {
+   "id": "bazaarlink",
+   "name": "BazaarLink",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free models through an agent-registered key, no email needed",
+   "offer_verified": "Registered through the agent endpoint (proof-of-work plus questionnaire, no email or password) on 2026-12-20 with no card: 5 free models, account shows a daily points cap of 925 and 20 requests/minute. Two chat calls both returned 429 because the site-wide shared free capacity was full, so a successful chat was not verified.",
+   "expiry": "key disabled after 7 days unused",
+   "renewal": "daily points reset 00:00 UTC",
+   "source_url": "https://bazaarlink.ai",
+   "pitfalls_en": [
+    "Site-wide shared free capacity fills up: both test chats returned 429 even with personal quota untouched",
+    "Quota figures conflict: site says 60 weighted units/day and 10 RPM without balance, account shows 925 points/day and 20 RPM, conversion undisclosed",
+    "Agent registration is once per IP per 24 hours, and the key is disabled after 7 days unused",
+    "The free-model list rotates; check the current catalog before relying on a model"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "全站共享免费容量会满：个人额度没动，两次测试 chat 都 429",
+    "额度口径冲突：官网称无余额 60 加权单位/天、10 RPM，账户显示 925 points/天、20 RPM，换算未公布",
+    "agent 注册每 IP 24 小时一次，key 7 天不用禁用",
+    "免费模型名单会轮换，依赖某模型前先看当前目录"
+   ]
+  },
+  {
+   "id": "freeinference",
+   "name": "FreeInference",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free OpenAI/Anthropic-compatible API for research and education, no card",
+   "offer_verified": "Sign-up submitted on 2026-12-20 and email verified, but the account is still pending admin approval: no dashboard, no key, no quota or call tested. It is a Harvard SEAS research service; non-Harvard emails need manual review, and registration requires consenting to research data collection and possible sharing/publication of de-identified data. Quota is not published.",
+   "expiry": "not published",
+   "renewal": "quota not published",
+   "source_url": "https://freeinference.org/",
+   "pitfalls_en": [
+    "Manual approval gate: email verification is not approval, and the verification page's 'activated' wording is misleading",
+    "All prompts and responses are recorded for research; de-identified data may be shared or published and may not be retractable",
+    "Quota is officially undisclosed ('generous' only); third-party figures conflict",
+    "Not yet approved or tested; do not count on it until the approval email arrives"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "人工审核门槛：邮箱验证不等于批准，验证页「已激活」文案误导",
+    "全部 prompt 与回复记录用于研究，去标识化数据可共享发表且可能无法撤回",
+    "额度官方不公布（只称 generous），第三方说法互相冲突",
+    "尚未获批未实测，批准邮件到之前不要当可用"
+   ]
+  },
+  {
+   "id": "merkium",
+   "name": "Merkium",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Charon and Neptune models free, no card required",
+   "offer_verified": "Registered by email on 2026-12-20, Free plan, no card or payment method: the account shows a $5.00 balance and an in-site Charon 1.2 chat test replied normally. The API call itself was not hand-tested. The dashboard prices Charon 1.2 at $0.10/$0.30 per 1M tokens, conflicting with docs calling Charon/Neptune free, and usage is shown only as percentages.",
+   "expiry": "API key expires after 90 days",
+   "renewal": "usage shown as daily/monthly percentages, amounts undisclosed",
+   "source_url": "https://www.merkium.nl/",
+   "pitfalls_en": [
+    "Docs say Charon/Neptune are free, but the dashboard prices Charon 1.2 and shows a $5 balance; how usage is charged was not tested",
+    "Quota is shown only as percentages, absolute limits are not published",
+    "Key expires after 90 days and its full value is shown only once",
+    "Charon 1.2 context is 262,144 in the dashboard, not the advertised 1M",
+    "API call not hand-tested; only the in-site chat was verified"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "文档称 Charon/Neptune 免费，但 dashboard 标价且显示 $5 余额，扣费方式未实测",
+    "配额只给百分比，绝对上限不公布",
+    "key 90 天到期，完整值只显示一次",
+    "Charon 1.2 上下文 dashboard 显示 262,144，不是宣传的 1M",
+    "API 调用未亲手实测，只核实了站内聊天"
+   ]
+  },
+  {
+   "id": "novai",
+   "name": "NovAI",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "$2 welcome credit plus 5 free models, 10 calls/day, no card",
+   "offer_verified": "Registered via Google sign-in on 2026-12-20 (email sign-up rejected the username format), no card: $2.00 welcome credit landed, stated valid about 14 days with no exact expiry shown. Daily quotas show 10 free text/image calls and 5 free video calls. An in-site test returned 503 upstream busy, so a successful call was not verified.",
+   "expiry": "$2 welcome credit about 14 days (exact date not shown)",
+   "renewal": "daily free calls reset at midnight UTC+8",
+   "source_url": "https://aiapi-pro.com/",
+   "pitfalls_en": [
+    "Email sign-up may reject the username format; Google sign-in worked",
+    "$2 welcome credit lasts about 14 days and the dashboard shows no exact expiry date",
+    "Free allowance is small: 10 text/image calls and 5 video calls per day across the free models",
+    "Generated images carry an upstream AI-generated mark that paying does not remove",
+    "In-site test returned 503 upstream busy; operator identity is opaque, do not prepay large amounts or send sensitive data"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "邮箱注册可能因用户名格式被拒，Google 登录可通",
+    "$2 欢迎金约 14 天，dashboard 不显示确切到期日",
+    "免费量小：免费模型每天共文字/图片 10 次、视频 5 次",
+    "图片输出带上游 AI 生成标识，付费也不去",
+    "站内测试 503 供应商流量过高；运营主体不透明，别预存大额、别发敏感数据"
+   ]
+  },
+  {
+   "id": "opper",
+   "name": "Opper",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free Gemma models in playground and API, no card required",
+   "offer_verified": "Registered by email on 2026-12-20 with no card and $0 prepaid balance. The playground's free Gemma 4 model returned 'not available in Hong Kong', so the free tier could not be used from Hong Kong and no API call was hand-tested. Two free Gemma 4 models are listed; rate limits are not published, and premium models require a card.",
+   "expiry": "none stated",
+   "renewal": "rate limits not published",
+   "source_url": "https://opper.ai/",
+   "pitfalls_en": [
+    "Free Gemma models are region-gated: the playground reported them unavailable in Hong Kong",
+    "Free-tier rate limits are not published",
+    "Premium models, embeddings, realtime and images require a card (402 without one)",
+    "Balance is $0, so anything beyond the free models needs payment setup"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "免费 Gemma 模型有地区限制：playground 报香港不可用",
+    "免费档限额未公布",
+    "premium、embeddings、realtime、图片需绑卡，无卡返回 402",
+    "余额 $0，免费模型之外都要先设付款"
+   ]
+  },
+  {
+   "id": "bolt-new",
+   "name": "Bolt.new",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free app builder with 1M tokens/month",
+   "offer_verified": "Registered via Google sign-in on 2026-12-20 with no card: Free plan shows 1M monthly tokens and a 300K daily limit, untouched, refilling 2027-01-01 with unused tokens expiring the same day. No generation was run during verification; this is web usage, not API credit.",
+   "expiry": "unused tokens expire at monthly refill",
+   "renewal": "1M tokens/month, 300K/day cap",
+   "source_url": "https://bolt.new",
+   "pitfalls_en": [
+    "300K tokens/day is roughly 3 prompts a day; the monthly 1M does not roll over",
+    "Published sites carry a Made in Bolt mark and cannot use a custom domain on Free",
+    "Web app-builder usage only, not API credit",
+    "Free allowance is shared between the personal workspace and unpaid teams"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "每日 300K 约等于每天 3 次 prompt，每月 1M 不结转",
+    "发布站带 Made in Bolt 标记，Free 不能用自定义域名",
+    "只是网页建站用量，不是 API 额度",
+    "免费额度个人工作区与未付费团队共用"
+   ]
+  },
+  {
+   "id": "photoroom-api",
+   "name": "Photoroom API",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "image"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "1,000 free sandbox image calls/month, watermarked",
+   "offer_verified": "Registered by email code on 2026-12-20 with no card and no call made: the API keys page states the sandbox key processes up to 1,000 watermarked images/month free and the Live key can test 10 images free. The Overview widget instead showed 0 of 0 images, which does not match the Live allowance.",
+   "expiry": "none stated",
+   "renewal": "1,000 sandbox images/month",
+   "source_url": "https://www.photoroom.com/",
+   "pitfalls_en": [
+    "Sandbox output is watermarked; only the 10 Live test images are unwatermarked",
+    "Overview showed 0 of 0 images, conflicting with the stated 10 free Live tests; no call was made to settle it",
+    "Terms say free accounts must provide a payment method while the pricing page says no card; registration in fact required no card",
+    "Free account is personal, non-commercial use under the terms"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "sandbox 输出带水印，只有 10 张 Live 测试图无水印",
+    "Overview 显示 0 of 0，与宣称 Live 免费 10 张冲突，未实测调用定案",
+    "条款称免费账号须提供付款方式、定价页称免绑卡；实测注册未要求绑卡",
+    "免费账号按条款限个人非商业使用"
+   ]
+  },
+  {
+   "id": "runway",
+   "name": "Runway",
+   "status": "trap",
+   "card_required": "no",
+   "category": [
+    "video"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "One-time 125 free credits, no expiry, no card",
+   "offer_verified": "Registered and email-verified on 2026-12-20, Free subscription, no card: credits showed 0 workspace credits and 0 one-time Free plan credits with no usage. The claimed one-time 125 credits did not arrive; the reason (possibly anti-fraud withholding) is unconfirmed.",
+   "expiry": "claimed no expiry",
+   "renewal": "none (one-time, claimed)",
+   "source_url": "https://runwayml.com",
+   "pitfalls_en": [
+    "Claimed one-time 125 credits, account showed 0 on a fresh sign-up",
+    "Free exports are watermarked and flagship models are paid, per official terms",
+    "Do not plan a project around the 125 credits until they actually appear in the account"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "宣称一次性 125 credits，新注册账号实测 0",
+    "免费导出带水印、旗舰模型付费（官方口径）",
+    "125 credits 真正出现在账号前，不要按它排项目"
+   ]
+  },
+  {
+   "id": "apify",
+   "name": "Apify",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "$5 of usage every month on the Free plan, no card",
+   "offer_verified": "Registered via Google sign-in on 2026-12-20 with no card: Free plan shows $0/$5 free usage for the 2026-12-20 to 2027-01-19 cycle with a $5 hard limit and no payment method. No Actor was run and no token created during verification.",
+   "expiry": "monthly cycle",
+   "renewal": "$5/month, no rollover",
+   "source_url": "https://apify.com/",
+   "pitfalls_en": [
+    "Monthly $5 does not roll over; once used up, usage waits for the next cycle",
+    "The $5 is a hard limit on the Free plan, so long Actor runs can stop at the cap"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "每月 $5 不结转，用完要等下个周期",
+    "Free 计划 $5 是硬上限，长 Actor 运行可能在上限处停"
+   ]
+  },
+  {
+   "id": "exa",
+   "name": "Exa",
+   "status": "trap",
+   "card_required": "at_redemption",
+   "category": [
+    "search"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "$10 credits/month plus a bonus on the free Starter plan, no card",
+   "offer_verified": "Registered by email code on 2026-12-20 with no card: Free tier balance showed $0.00 under a banner saying 'To unlock your free credits, add a card'. No API key was created and nothing was tested; the card was not added.",
+   "expiry": "locked until a card is added",
+   "renewal": "claimed monthly (locked behind card)",
+   "source_url": "https://exa.ai/",
+   "pitfalls_en": [
+    "Advertised as no-card free credits, but the account requires adding a card to unlock them",
+    "Balance is $0.00 until a card is added; do not count the $10/month as claimable without one"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "宣称免绑卡免费 credits，账号却要求绑卡才解锁",
+    "绑卡前余额 $0.00；不绑卡就不要把每月 $10 当可领"
+   ]
+  },
+  {
+   "id": "tavily",
+   "name": "Tavily",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "search"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "1,000 API credits/month on the free Researcher plan, no card",
+   "offer_verified": "Registered and email-verified on 2026-12-20 with no card (the onboarding card page can be skipped to stay free) and pay-as-you-go off: Researcher plan shows 1,000 credits/month, and a basic playground search deducted 1 credit.",
+   "expiry": "monthly cycle",
+   "renewal": "1,000 credits/month",
+   "source_url": "https://tavily.com/",
+   "pitfalls_en": [
+    "Onboarding shows a card page; choose to continue free instead of binding a card",
+    "Keep pay-as-you-go off if you do not want charges beyond the free credits"
+   ],
+   "verified_date": "2026-12-20",
+   "pitfalls": [
+    "onboarding 有绑卡页，选继续免费跳过，不要绑卡",
+    "不想超额收费就保持 pay as you go 关闭"
+   ]
   }
  ]
 }

@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **49** 条 · 实测可领 30 · 陷阱 3 · 有门槛 11 · 已过期 5 · 更新于 2026-12-20
+共 **63** 条 · 实测可领 40 · 陷阱 5 · 有门槛 13 · 已过期 5 · 更新于 2026-12-20
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（30）
+## ✅ 实测可领（40）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -44,16 +44,28 @@
 | **[Chunkify](https://chunkify.dev/pricing)** | 视频, 开发者工具 | Pay as you go 新账号完成 onboarding 送 $10 welcome credit，免绑卡、不过期 | 2026-12-18 用 Google 以个人开发者身份注册后在 Billing 实测：Pay as you go 无月费，余额 $10，交易记录 Welcome bonus +$10，无付款方式在档；onboarding 只问项目问题和选填网站，不用填公司信息 | 否 | 不过期（官方宣称） | 2026-12-18 | 个人邮箱每账号一次，工作邮箱每个公司域名一次；一次性邮箱不支持注册；Billing 页未显示到期日；定价页与条款称 welcome credit 不过期，未在账号页核实；视频处理 API 不是生成视频：HD 流媒体准备 $0.03/输入分钟，$10 约 333 分钟；存储与 CDN 自备，临时输出只保留 24 小时，源文件最大 10 GiB，1 席位、2 项目、每月 50 GiB 输出传输；处理前要先有足够额度覆盖费用，用完先充值才能继续；官网一篇旧指南写过要验证卡，现行定价页、注册页与账号 Billing 均无绑卡 |
 | **[Arena](https://arena.ai/)** | 开发者工具 | Chat 里免费直选 GPT-6.3 Astra（Medium），不用订阅 | 2026-12-19 用邮箱注册，没绑卡、没开付费计划；Chat 模型选择器能选 gpt-6.3-astra-medium，测试消息得到正常回复。账号页没显示用量上限或上下文长度。免费额度不是无限：官方额度说明称每日 usage credits 从首条 prompt 起算 24 小时窗口，具体总量未公布 | 否 | 2026-12-22 02:00 HKT（Direct 指定模型，公告口径；账号页未显示） · 每日 usage credits（总量未公布） | 2026-12-19 | 只是网页 Chat/Code 使用，不是 API 额度；指定 GPT-6.3 只能选 Medium 一档；Direct 指定模型限时至香港时间 2026-12-22 02:00 为公告口径，账号页未显示截止时间；免费额度非无限：每日 usage credits、首条 prompt 起算 24 小时窗口，具体总量和单条扣除未公布；Chat 里不能连 GitHub、不能联网读仓库链接；GitHub 连接只在 Agent Mode，且 Agent Mode 不能选模型、不保证是 GPT-6.3；Code 模式可生成并预览前端页面，但不能把修改写回仓库 |
 | **[BlockRun](https://blockrun.ai/free)** | LLM API | 9 个免费开源聊天模型，免注册、免 API key、免钱包 | 2026-12-20 无鉴权头实测 OpenAI 兼容接口（https://blockrun.ai/api/v1）：目录 124 个模型，其中 9 个免费（输入/输出均 $0），但只有 2 个标可用。poolside/laguna-xs-2.1 两次调用都成功；nvidia/nemotron-3.5-lightning 虽标可用，两次都返回 429 容量耗尽。官方文档限额为每 IP 10 次/分钟、100 次/小时，未打满实测 | 否 | none stated (standing free tier, not one-time credit) · 10 req/min, 100 req/hour per IP (official docs) | 2026-12-20 | 容量不稳：9 个免费模型当时只有 2 个标可用，其中 1 个实测两次都 429 容量耗尽；可能被网关 fallback 到其他免费模型作答，以响应 model 字段为准；实测有一次正文混入 reasoning 片段；隐私：BlockRun 保留每通调用的 prompt 与回复副本，上游免费档条款可能允许用 prompt 改进服务，不要发敏感内容；限额按 IP 计算，共享出口 IP 会互相挤占；官方文档为 10 次/分钟、100 次/小时，未打满实测；失败响应会推荐付费模型与 USDC 充值；付费模型与免费档是两回事，别误开 |
+| **[GrexLabs](https://www.grexlabs.in/chat-api)** | LLM API | 真正无限的免费 :free 模型，免 key、免配额 | 2026-12-20 无鉴权实测：目录 304 个模型，:free id 共 21 个（含 auto:free，即具名免费模型 20 个），auto:free 回复干净。自家 chat-api 页明写免 key 每 IP 100 次/天（60 次/分钟、20 次/10 秒），「无限」不成立。指定模型调用有一次连接断开，重试返回未完成的 reasoning 片段，响应头显示请求被转手其他免费网关 | 否 | none stated (standing free tier) · 100 req/day per IP keyless (official chat-api page, not load-tested) | 2026-12-20 | 「无限」宣称与自家每 IP 100 次/天限额冲突，以具体限额页为准；relay 转手其他免费网关，指定模型不保证由该模型作答；实测出现连接断开与 reasoning 截断；免费模型数宣称与目录对不上：宣称 21 个 :free 加 auto:free，目录含 auto 共 21 个；prompt 经第三方上游，隐私承诺只覆盖 GrexLabs 本身 |
+| **[Marly Studio](https://marly.studio)** | 视频 | 免费 AI 视频切片：游客 1 小时/周，Google 登录 3 小时/周 | 2026-12-20 游客实测，免注册免登录免绑卡：上传页显示本周剩 1 小时处理量、3 个 jobs；上传 2 分 41 秒测试视频自动处理，额度扣为剩 58 分钟、2 个 jobs，产出 23 秒带字幕竖屏 clip、水印清晰可见，下载成功。Google 登录档（3 小时/周、10 jobs/周）为官网口径，未亲手实测 | 否 | none stated (standing free tier) · weekly reset, no rollover | 2026-12-20 | 免费导出带「made with marly.studio」水印，游客与 Google 免费档都有；游客共享每周网络上限，耗尽后上传入口禁用，须登录或换网络；YouTube 链接导入暂停，可上传文件或贴 Twitch/Kick/TikTok 链接；免费额度曾从 4 小时/周拆分下调为游客 1 小时 + Google 3 小时；生成 clip 只保留约 7 天 |
+| **[100milionseek](https://100milionseek.top/)** | LLM API | 注册送 1 亿免费 tokens | 2026-12-20 邮箱注册、没绑卡：账户显示一次性 100,000,000 tokens，不刷新不重置，不是旧宣称的 1 亿/天。使用免费 API 须绑定注册满 30 天的 GitHub 或 Telegram。API 调用未亲手实测，key 只显示一次 | 否 | none stated for the one-time balance · none (one-time 100M tokens, no refill) | 2026-12-20 | 旧宣称「1 亿/天」现改为一次性共 1 亿；状态字段仍写 daily_tokens，以账户页为准；须绑 GitHub（注册满 30 天）或 Telegram 才能用免费 API；key 完整值只显示一次，要即时保存或轮换；免费名额按小时分批，一人一号，拒一次性邮箱；第三方 relay、非 DeepSeek 官方；API 调用未亲手实测 |
+| **[BazaarLink](https://bazaarlink.ai)** | LLM API | agent 接口注册领 key 用免费模型，免邮箱 | 2026-12-20 经 agent 接口注册（PoW 加问卷，无邮箱无密码）、没绑卡：5 个免费模型，账户显示每日 points 上限 925、20 请求/分钟。两次 chat 调用均因全站共享免费容量满返回 429，成功调用未调通 | 否 | key disabled after 7 days unused · daily points reset 00:00 UTC | 2026-12-20 | 全站共享免费容量会满：个人额度没动，两次测试 chat 都 429；额度口径冲突：官网称无余额 60 加权单位/天、10 RPM，账户显示 925 points/天、20 RPM，换算未公布；agent 注册每 IP 24 小时一次，key 7 天不用禁用；免费模型名单会轮换，依赖某模型前先看当前目录 |
+| **[Merkium](https://www.merkium.nl/)** | LLM API | Charon 与 Neptune 模型免费，免绑卡 | 2026-12-20 邮箱注册、Free 计划、没绑卡无付款方式：账户显示 $5.00 余额，站内 Charon 1.2 聊天测试回复正常。API 调用未亲手实测。dashboard 给 Charon 1.2 标价输入 $0.10/输出 $0.30 每 1M tokens，与文档称 Charon/Neptune 免费冲突，用量只显示百分比 | 否 | API key expires after 90 days · usage shown as daily/monthly percentages, amounts undisclosed | 2026-12-20 | 文档称 Charon/Neptune 免费，但 dashboard 标价且显示 $5 余额，扣费方式未实测；配额只给百分比，绝对上限不公布；key 90 天到期，完整值只显示一次；Charon 1.2 上下文 dashboard 显示 262,144，不是宣传的 1M；API 调用未亲手实测，只核实了站内聊天 |
+| **[NovAI](https://aiapi-pro.com/)** | LLM API | $2 欢迎金加 5 个免费模型，每天 10 次，免绑卡 | 2026-12-20 用 Google 登录注册（邮箱注册被拒，用户名格式不接受）、没绑卡：$2.00 欢迎金已到账，称约 14 天有效、确切到期未显示。每日配额为免费文字/图片 10 次、免费视频 5 次。站内测试返回 503 供应商流量过高，成功调用未调通 | 否 | $2 welcome credit about 14 days (exact date not shown) · daily free calls reset at midnight UTC+8 | 2026-12-20 | 邮箱注册可能因用户名格式被拒，Google 登录可通；$2 欢迎金约 14 天，dashboard 不显示确切到期日；免费量小：免费模型每天共文字/图片 10 次、视频 5 次；图片输出带上游 AI 生成标识，付费也不去；站内测试 503 供应商流量过高；运营主体不透明，别预存大额、别发敏感数据 |
+| **[Bolt.new](https://bolt.new)** | 开发者工具 | 免费建站工具，每月 1M tokens | 2026-12-20 Google 登录注册、没绑卡：Free 计划显示每月 1M tokens、每日上限 300K，未消耗，2027-01-01 补充、未用 tokens 同日到期。核实当时未发起生成；这是网页用量，不是 API 额度 | 否 | unused tokens expire at monthly refill · 1M tokens/month, 300K/day cap | 2026-12-20 | 每日 300K 约等于每天 3 次 prompt，每月 1M 不结转；发布站带 Made in Bolt 标记，Free 不能用自定义域名；只是网页建站用量，不是 API 额度；免费额度个人工作区与未付费团队共用 |
+| **[Photoroom API](https://www.photoroom.com/)** | 图片 | 每月 1,000 次免费 sandbox 图片调用，带水印 | 2026-12-20 邮箱验证码注册、没绑卡，未发起调用：API keys 页写明 sandbox key 每月免费处理至多 1,000 张带水印图片，Live key 可免费测试 10 张。Overview 小工具却显示 0 of 0 images，与 Live 免费 10 张口径不一致 | 否 | none stated · 1,000 sandbox images/month | 2026-12-20 | sandbox 输出带水印，只有 10 张 Live 测试图无水印；Overview 显示 0 of 0，与宣称 Live 免费 10 张冲突，未实测调用定案；条款称免费账号须提供付款方式、定价页称免绑卡；实测注册未要求绑卡；免费账号按条款限个人非商业使用 |
+| **[Apify](https://apify.com/)** | 开发者工具 | Free 计划每月 $5 用量，免绑卡 | 2026-12-20 Google 登录注册、没绑卡：Free 计划显示 2026-12-20 至 2027-01-19 周期免费用量 $0/$5，hard limit $5，无付款方式。核实当时未运行 Actor、未建 token | 否 | monthly cycle · $5/month, no rollover | 2026-12-20 | 每月 $5 不结转，用完要等下个周期；Free 计划 $5 是硬上限，长 Actor 运行可能在上限处停 |
+| **[Tavily](https://tavily.com/)** | 搜索 | 免费 Researcher 计划每月 1,000 API credits，免绑卡 | 2026-12-20 邮箱注册并验证、没绑卡（onboarding 绑卡页可跳过继续免费），pay as you go 关闭：Researcher 计划每月 1,000 credits，playground 基础搜索实测扣 1 credit | 否 | monthly cycle · 1,000 credits/month | 2026-12-20 | onboarding 有绑卡页，选继续免费跳过，不要绑卡；不想超额收费就保持 pay as you go 关闭 |
 
-## 🪤 陷阱避坑（宣称与实测不符）（3）
+## 🪤 陷阱避坑（宣称与实测不符）（5）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
 | **[Archil](https://archil.com/holiday-hackathon)** | 云 | 参加 Holiday Hackathon，GitHub/Google 登录送 $100，免绑卡 | 兑换页强制绑卡开 Developer 计划（今日 $0，首月后 $10/月，额度用完按量收费） | 兑换时强制 |  | 2026-12-15 | 官网称免绑卡，兑换页强制绑卡开付费计划；官网称额度一个月，兑换页写永不过期，口径冲突 |
 | **[HPC-AI](https://hpc-ai.com/)** | LLM API | 注册送 $2 | 多次核查余额一直 $0.00，交易记录为空 | 否 |  | 2026-12-11 | 注册成功页称已送 $2，实际未到账；邀请码额度名额已满 |
 | **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | LLM API | 两个 Flash 模型 $0/1M tokens | 模型确实 $0，但账单文档要求先绑卡并购买 API credits 才能调用 | 是 |  | 2026-12-15 | 免费模型在付费门槛后面 |
+| **[Runway](https://runwayml.com)** | 视频 | 一次性 125 免费 credits，不过期，免绑卡 | 2026-12-20 注册并邮箱验证、Free 订阅、没绑卡：credits 显示 0 workspace credits、0 one-time Free plan credits，无用量。宣称的一次性 125 credits 没有到账，原因（可能与反欺诈扣发有关）未证实 | 否 | claimed no expiry · none (one-time, claimed) | 2026-12-20 | 宣称一次性 125 credits，新注册账号实测 0；免费导出带水印、旗舰模型付费（官方口径）；125 credits 真正出现在账号前，不要按它排项目 |
+| **[Exa](https://exa.ai/)** | 搜索 | 免费 Starter 计划每月 $10 credits 加 bonus，免绑卡 | 2026-12-20 邮箱验证码注册、没绑卡：Free tier 余额 $0.00，横幅写「To unlock your free credits, add a card」。未建 API key、未测试，也没有绑卡 | 兑换时强制 | locked until a card is added · claimed monthly (locked behind card) | 2026-12-20 | 宣称免绑卡免费 credits，账号却要求绑卡才解锁；绑卡前余额 $0.00；不绑卡就不要把每月 $10 当可领 |
 
-## 🚧 有门槛（绑卡/电话/实名/审核）（11）
+## 🚧 有门槛（绑卡/电话/实名/审核）（13）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -68,6 +80,8 @@
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 图片 | 新账号 100 credits | 资格已查：100 credits，注册起 7 天有效，免绑卡；尚未领取 | 否 | 注册起 7 天 | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
 | **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请，2026-12-16 被拒（Not selected）；2026-12-17 复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请 | 否 |  | 2026-12-18 | 要真实项目申请审核；2026-12-16 申请被拒；复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请；明文禁止 proxy/VPN/中继用途；另有开源计划（托管 2 核/4GB/50GB、不要求域名、需认可的开源许可证+活跃项目+真实服务器需求），与 Free VPS 是两个计划 |
 | **[raven-1 (LangChain via OpenRouter)](https://docs.langchain.com/langsmith/trajectory-model-openrouter)** | LLM API | beta 期免费至 2027-01-01 00:00 UTC，经 OpenRouter 模型 langchain/raven-1:free 调用 | 2026-12-18 官方文档核实、未亲手注册实测：轨迹评估模型（不是聊天模型），对 agent 轨迹按 1–10 个类型化问题作答并引用证据；需 OpenRouter 账号和 API key，不需要 LangSmith 账号；官方称 :free 变体不要求购买 credits，限 20 次/分钟、50 次/日 | 否 | 2027-01-01 08:00 HKT（beta 免费期截止，官方口径） | 2026-12-18 | 官方口径核实、未亲手注册实测，不能当实测可领；限时免费至 2027-01-01 08:00 HKT，之后收费；用 langchain/raven-1:free 变体，避免误走付费路由；是轨迹评估模型不是聊天模型，走 Decisions API，不是 OpenAI 兼容的 chat completions，普通聊天客户端接不上；免费变体限 20 次/分钟、50 次/日；轨迹上限 500 万 token / 40MB，每请求 1–10 个问题 |
+| **[FreeInference](https://freeinference.org/)** | LLM API | 面向研究与教育的免费 OpenAI/Anthropic 兼容 API，免绑卡 | 2026-12-20 提交注册、邮箱已验证，但账号仍待管理员批准：进不了 dashboard、没建 key、额度与调用均未实测。这是哈佛 SEAS 研究服务，非哈佛邮箱须人工审核，注册须同意研究数据收集与去标识化数据可共享发表。额度官方不公布 | 否 | not published · quota not published | 2026-12-20 | 人工审核门槛：邮箱验证不等于批准，验证页「已激活」文案误导；全部 prompt 与回复记录用于研究，去标识化数据可共享发表且可能无法撤回；额度官方不公布（只称 generous），第三方说法互相冲突；尚未获批未实测，批准邮件到之前不要当可用 |
+| **[Opper](https://opper.ai/)** | LLM API | playground 与 API 免费 Gemma 模型，免绑卡 | 2026-12-20 邮箱注册、没绑卡，预付余额 $0。playground 选免费 Gemma 4 模型返回「在 Hong Kong 不可用」，免费档在香港用不了，API 调用未亲手实测。目录有 2 个免费 Gemma 4 模型，限额未公布，premium 模型需绑卡 | 否 | none stated · rate limits not published | 2026-12-20 | 免费 Gemma 模型有地区限制：playground 报香港不可用；免费档限额未公布；premium、embeddings、realtime、图片需绑卡，无卡返回 402；余额 $0，免费模型之外都要先设付款 |
 
 ## ⌛ 已过期 / 已关闭（5）
 
