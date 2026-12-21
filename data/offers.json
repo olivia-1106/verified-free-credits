@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1488,6 +1488,34 @@
    "pitfalls": [
     "onboarding 有绑卡页，选继续免费跳过，不要绑卡",
     "不想超额收费就保持 pay as you go 关闭"
+   ]
+  },
+  {
+   "id": "pc-place",
+   "name": "PC Place",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "cloud"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free Linux VM with 100 running hours/month via GitHub sign-in, no card",
+   "offer_verified": "Registered via GitHub sign-in on 2026-12-21 with no card and no waitlist: account activated instantly with a running 1GB RAM VM with desktop (Chrome) and SSH, showing 100 free running hours for the month (resets on the 1st). Only running time counts; the VM sleeps after 15 idle minutes and can be woken from the desktop, SSH or API. 10GB disk and deletion after 30 unused days are public-page claims not verified in the account.",
+   "expiry": "monthly cycle",
+   "renewal": "100 running hours/month, resets on the 1st",
+   "source_url": "https://pc.place/free",
+   "pitfalls_en": [
+    "Only running hours count, but a VM left running keeps draining them; it sleeps after 15 idle minutes",
+    "10GB disk and deletion after 30 unused days are public claims, not verified in the account",
+    "The API token is shown only once at sign-up; regenerating it invalidates the old one",
+    "Optional upgrade: adding a card switches the same VM to per-minute billing capped at $2/month, so do not enable it by accident"
+   ],
+   "verified_date": "2026-12-21",
+   "pitfalls": [
+    "只计运行小时，但 VM 开着就一直扣；闲置 15 分钟休眠",
+    "10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实",
+    "API token 注册时只显示一次，重新生成后旧 token 失效",
+    "可选升级：加卡后同一台 VM 转按分钟计费、每月最多 $2，小心误开"
    ]
   }
  ]

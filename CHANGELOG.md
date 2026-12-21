@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-21
+
+- 新增 PC Place 条目（现 64 条：实测可领 41、陷阱 5、有门槛 13、已过期 5）：2026-12-21 GitHub 登录注册、没绑卡、没进等候名单，账号即时开通，1GB RAM VM 已运行、带桌面（Chrome）与 SSH，当月免费 100 运行小时（每月 1 日重置），只计运行时间、闲置 15 分钟休眠、可桌面/SSH/API 唤醒。10GB 磁盘与 30 天未用删除仅公开宣称、未在账号内核实；API token 注册时只显示一次，重新生成后旧 token 失效；可选升级加卡后同一台 VM 转按分钟计费、每月最多 $2。四种语言同步。
+
 ## 2026-12-20
 
 - 批量新增 14 条（现 63 条：实测可领 40、陷阱 5、有门槛 13、已过期 5），均为 2026-12-20 白天逐家核实、晚上一次入库，四种语言同步。实测可领：GrexLabs（免 key 实测可调，但「无限」宣称与自家每 IP 100 次/天限额冲突，且 relay 转手其他免费网关）、Marly Studio（游客免注册 1 小时源视频/周、3 jobs/周，免费导出带水印）、100milionseek（一次性 100M tokens 不刷新，须绑 GitHub 满 30 天或 Telegram，API 未亲手实测）、BazaarLink（agent 接口免邮箱领 key、每日 points 上限 925，两次 chat 因全站共享容量满 429 未调通）、Merkium（账户 $5 余额，文档称免费与 dashboard 标价冲突）、NovAI（Google 登录、$2 欢迎金约 14 天、免费每天 10 次，站内测试 503）、Bolt.new（Free 每月 1M/每日 300K tokens）、Photoroom API（sandbox 每月 1,000 张带水印、Live 免费测 10 张，overview 显示不一致）、Apify（每月 $5 不结转）、Tavily（每月 1,000 credits，基础搜索扣 1）。有门槛：FreeInference（哈佛 SEAS 研究服务，邮箱验证后仍待管理员批准，须同意研究数据收集）、Opper（免费 Gemma 在香港不可用）。陷阱：Runway（宣称一次性 125 credits，实测 0）、Exa（宣称免绑卡每月 $10，实测须绑卡解锁、余额 $0）。

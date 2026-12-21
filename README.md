@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **63** 条 · 实测可领 40 · 陷阱 5 · 有门槛 13 · 已过期 5 · 更新于 2026-12-20
+共 **64** 条 · 实测可领 41 · 陷阱 5 · 有门槛 13 · 已过期 5 · 更新于 2026-12-21
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（40）
+## ✅ 实测可领（41）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@
 | **[Photoroom API](https://www.photoroom.com/)** | 图片 | 每月 1,000 次免费 sandbox 图片调用，带水印 | 2026-12-20 邮箱验证码注册、没绑卡，未发起调用：API keys 页写明 sandbox key 每月免费处理至多 1,000 张带水印图片，Live key 可免费测试 10 张。Overview 小工具却显示 0 of 0 images，与 Live 免费 10 张口径不一致 | 否 | none stated · 1,000 sandbox images/month | 2026-12-20 | sandbox 输出带水印，只有 10 张 Live 测试图无水印；Overview 显示 0 of 0，与宣称 Live 免费 10 张冲突，未实测调用定案；条款称免费账号须提供付款方式、定价页称免绑卡；实测注册未要求绑卡；免费账号按条款限个人非商业使用 |
 | **[Apify](https://apify.com/)** | 开发者工具 | Free 计划每月 $5 用量，免绑卡 | 2026-12-20 Google 登录注册、没绑卡：Free 计划显示 2026-12-20 至 2027-01-19 周期免费用量 $0/$5，hard limit $5，无付款方式。核实当时未运行 Actor、未建 token | 否 | monthly cycle · $5/month, no rollover | 2026-12-20 | 每月 $5 不结转，用完要等下个周期；Free 计划 $5 是硬上限，长 Actor 运行可能在上限处停 |
 | **[Tavily](https://tavily.com/)** | 搜索 | 免费 Researcher 计划每月 1,000 API credits，免绑卡 | 2026-12-20 邮箱注册并验证、没绑卡（onboarding 绑卡页可跳过继续免费），pay as you go 关闭：Researcher 计划每月 1,000 credits，playground 基础搜索实测扣 1 credit | 否 | monthly cycle · 1,000 credits/month | 2026-12-20 | onboarding 有绑卡页，选继续免费跳过，不要绑卡；不想超额收费就保持 pay as you go 关闭 |
+| **[PC Place](https://pc.place/free)** | 云 | GitHub 登录免绑卡，每月 100 运行小时的免费 Linux VM | 2026-12-21 GitHub 登录注册、没绑卡、没进等候名单，账号即时开通：1GB RAM VM 已运行，带桌面（Chrome）与 SSH，当月免费 100 运行小时（每月 1 日重置）。只计运行时间，闲置 15 分钟休眠，可用桌面/SSH/API 唤醒。10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实 | 否 | monthly cycle · 100 running hours/month, resets on the 1st | 2026-12-21 | 只计运行小时，但 VM 开着就一直扣；闲置 15 分钟休眠；10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实；API token 注册时只显示一次，重新生成后旧 token 失效；可选升级：加卡后同一台 VM 转按分钟计费、每月最多 $2，小心误开 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（5）
 

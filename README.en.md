@@ -4,13 +4,13 @@
 
 Free cloud, GPU, AI API and dev-tool credits — every entry separates the landing-page claim from what actually lands in the account, with card traps, region limits, phone/identity gates, expiry and check-in rules. **Updated daily**: new offers are added as they are verified, expired ones stay listed and marked, and changes actually seen are recorded in the changelog. This database is checked once a day, so amount or rule changes that happen between checks may be missed; the changelog records only changes actually seen and does not guess at intermediate steps.
 
-**63** entries · verified 40 · traps 5 · gated 13 · expired 5 · updated 2026-12-20
+**64** entries · verified 41 · traps 5 · gated 13 · expired 5 · updated 2026-12-21
 
 Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · structured data: [`data/offers.json`](data/offers.json) · changelog: [`CHANGELOG.md`](CHANGELOG.md)
 
 > Public terms and first-hand verification only. No shared keys, bulk sign-ups, multi-accounting or risk-control bypasses. Offers change anytime; check the official page before claiming.
 
-## ✅ Verified claimable (40)
+## ✅ Verified claimable (41)
 
 | Name | Category | Claimed | Verified reality | Card | Expiry / renewal | Checked | Pitfalls |
 |---|---|---|---|---|---|---|---|
@@ -54,6 +54,7 @@ Filterable site: [olivia-1106.github.io/verified-free-credits](https://olivia-11
 | **[Photoroom API](https://www.photoroom.com/)** | image | 1,000 free sandbox image calls/month, watermarked | Registered by email code on 2026-12-20 with no card and no call made: the API keys page states the sandbox key processes up to 1,000 watermarked images/month free and the Live key can test 10 images free. The Overview widget instead showed 0 of 0 images, which does not match the Live allowance. | No | none stated · 1,000 sandbox images/month | 2026-12-20 | Sandbox output is watermarked; only the 10 Live test images are unwatermarked; Overview showed 0 of 0 images, conflicting with the stated 10 free Live tests; no call was made to settle it; Terms say free accounts must provide a payment method while the pricing page says no card; registration in fact required no card; Free account is personal, non-commercial use under the terms |
 | **[Apify](https://apify.com/)** | devtool | $5 of usage every month on the Free plan, no card | Registered via Google sign-in on 2026-12-20 with no card: Free plan shows $0/$5 free usage for the 2026-12-20 to 2027-01-19 cycle with a $5 hard limit and no payment method. No Actor was run and no token created during verification. | No | monthly cycle · $5/month, no rollover | 2026-12-20 | Monthly $5 does not roll over; once used up, usage waits for the next cycle; The $5 is a hard limit on the Free plan, so long Actor runs can stop at the cap |
 | **[Tavily](https://tavily.com/)** | search | 1,000 API credits/month on the free Researcher plan, no card | Registered and email-verified on 2026-12-20 with no card (the onboarding card page can be skipped to stay free) and pay-as-you-go off: Researcher plan shows 1,000 credits/month, and a basic playground search deducted 1 credit. | No | monthly cycle · 1,000 credits/month | 2026-12-20 | Onboarding shows a card page; choose to continue free instead of binding a card; Keep pay-as-you-go off if you do not want charges beyond the free credits |
+| **[PC Place](https://pc.place/free)** | cloud | Free Linux VM with 100 running hours/month via GitHub sign-in, no card | Registered via GitHub sign-in on 2026-12-21 with no card and no waitlist: account activated instantly with a running 1GB RAM VM with desktop (Chrome) and SSH, showing 100 free running hours for the month (resets on the 1st). Only running time counts; the VM sleeps after 15 idle minutes and can be woken from the desktop, SSH or API. 10GB disk and deletion after 30 unused days are public-page claims not verified in the account. | No | monthly cycle · 100 running hours/month, resets on the 1st | 2026-12-21 | Only running hours count, but a VM left running keeps draining them; it sleeps after 15 idle minutes; 10GB disk and deletion after 30 unused days are public claims, not verified in the account; The API token is shown only once at sign-up; regenerating it invalidates the old one; Optional upgrade: adding a card switches the same VM to per-minute billing capped at $2/month, so do not enable it by accident |
 
 ## 🪤 Traps (claim vs reality) (5)
 
