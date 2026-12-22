@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -887,24 +887,30 @@
    ]
   },
   {
-   "card_required": "no",
+   "card_required": "verification_hold",
    "category": [
     "gpu",
     "cloud"
    ],
    "id": "lightning-ai",
    "name": "Lightning AI",
-   "offer_claimed": "Free GPU studios",
-   "offer_verified": "New sign-ups closed at check time",
+   "offer_claimed": "Free plan with up to 30 free credits monthly and a free CPU Studio",
+   "offer_verified": "Sign-ups have reopened: registered via GitHub on 2026-12-21 with no phone verification and no card. Free plan credits measured 0; the 25 free credits require adding a payment method first. A free Default CPU Studio (4 cores, GCP, auto-sleep after 10 idle minutes) was created but stayed stuck allocating a machine for over 15 minutes and never became usable; RAM/storage were not shown. Rechecks on 2026-12-22 were blocked at login, so Studio usability remains unverified.",
    "pitfalls": [
-    "新注册关闭"
+    "25 free credits 须先加付款方式才能领，未绑卡实测 credits 为 0",
+    "免费 CPU Studio 创建后卡在分配机器逾 15 分钟未可用，2026-12-22 复查卡在登录、可用状态未核实",
+    "Studio 闲置 10 分钟自动休眠",
+    "RAM/存储界面未显示数字，未核实"
    ],
-   "status": "expired",
+   "status": "gated",
    "verification_method": "account",
-   "verified_date": "2026-12-02",
+   "verified_date": "2026-12-21",
    "source_url": "https://lightning.ai/",
    "pitfalls_en": [
-    "New sign-ups closed"
+    "The 25 free credits require adding a payment method first; without a card, measured credits were 0",
+    "The free CPU Studio stayed stuck allocating a machine for over 15 minutes and never became usable; 2026-12-22 rechecks were blocked at login, so usability is unverified",
+    "The Studio auto-sleeps after 10 idle minutes",
+    "RAM/storage were not shown in the UI and are unverified"
    ]
   },
   {
@@ -1516,6 +1522,31 @@
     "10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实",
     "API token 注册时只显示一次，重新生成后旧 token 失效",
     "可选升级：加卡后同一台 VM 转按分钟计费、每月最多 $2，小心误开"
+   ]
+  },
+  {
+   "id": "pixai",
+   "name": "PixAI",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "image"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free credits for AI image generation, with public redeem codes circulating on social posts",
+   "offer_verified": "Registered by email on 2026-12-21 with no card, no payment and no phone/ID verification. Welcome reward measured 25,000 credits (Daily Claim 10,000 + Bonus 15,000). Of 19 public redeem codes tested once each, 11 succeeded for +141,500 credits and 8 failed (1 at its usage cap, 7 expired), for a final balance of 166,500 free credits (Paid 0). The circulating claim of 300,000+ credits, including three codes of 50,000 each, did not hold: those three codes were already expired. Credit expiry was not shown on the account page and is unverified.",
+   "expiry": "not shown in account (unverified)",
+   "source_url": "https://pixai.art/",
+   "pitfalls_en": [
+    "Public redeem codes are mostly capped or expired; circulating totals (300,000+) are unreliable, the welcome reward and daily claim are the stable part",
+    "Credit expiry is not shown on the account page and is unverified",
+    "Whether free credits cover API use was not tested"
+   ],
+   "verified_date": "2026-12-21",
+   "pitfalls": [
+    "公开兑换码多为限量或已过期，流传的 30 万+ 总额不可靠，迎新与每日领取才是稳定部分",
+    "积分到期日账号页未显示，未核实",
+    "免费积分是否包含 API 使用未实测"
    ]
   }
  ]

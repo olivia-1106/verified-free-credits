@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **64** 条 · 实测可领 41 · 陷阱 5 · 有门槛 13 · 已过期 5 · 更新于 2026-12-21
+共 **65** 条 · 实测可领 42 · 陷阱 5 · 有门槛 14 · 已过期 4 · 更新于 2026-12-22
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（41）
+## ✅ 实测可领（42）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | **[Apify](https://apify.com/)** | 开发者工具 | Free 计划每月 $5 用量，免绑卡 | 2026-12-20 Google 登录注册、没绑卡：Free 计划显示 2026-12-20 至 2027-01-19 周期免费用量 $0/$5，hard limit $5，无付款方式。核实当时未运行 Actor、未建 token | 否 | monthly cycle · $5/month, no rollover | 2026-12-20 | 每月 $5 不结转，用完要等下个周期；Free 计划 $5 是硬上限，长 Actor 运行可能在上限处停 |
 | **[Tavily](https://tavily.com/)** | 搜索 | 免费 Researcher 计划每月 1,000 API credits，免绑卡 | 2026-12-20 邮箱注册并验证、没绑卡（onboarding 绑卡页可跳过继续免费），pay as you go 关闭：Researcher 计划每月 1,000 credits，playground 基础搜索实测扣 1 credit | 否 | monthly cycle · 1,000 credits/month | 2026-12-20 | onboarding 有绑卡页，选继续免费跳过，不要绑卡；不想超额收费就保持 pay as you go 关闭 |
 | **[PC Place](https://pc.place/free)** | 云 | GitHub 登录免绑卡，每月 100 运行小时的免费 Linux VM | 2026-12-21 GitHub 登录注册、没绑卡、没进等候名单，账号即时开通：1GB RAM VM 已运行，带桌面（Chrome）与 SSH，当月免费 100 运行小时（每月 1 日重置）。只计运行时间，闲置 15 分钟休眠，可用桌面/SSH/API 唤醒。10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实 | 否 | monthly cycle · 100 running hours/month, resets on the 1st | 2026-12-21 | 只计运行小时，但 VM 开着就一直扣；闲置 15 分钟休眠；10GB 磁盘与 30 天未用删除仅公开宣称，未在账号内核实；API token 注册时只显示一次，重新生成后旧 token 失效；可选升级：加卡后同一台 VM 转按分钟计费、每月最多 $2，小心误开 |
+| **[PixAI](https://pixai.art/)** | 图片 | AI 生图免费 credits，社交帖流传公开兑换码 | 2026-12-21 邮箱注册成功，未绑卡、未付费、无手机号/身份验证。迎新实测 25,000 credits（Daily Claim 10,000 + Bonus 15,000）。19 个公开兑换码逐一实测，11 个成功共 +141,500，8 个失败（1 个达使用上限、7 个已过期），最终余额 166,500 免费 credits（Paid 0）。流传的 30 万+ 及三码各 50,000 说法不成立，该三码实测均已过期。积分到期日账号页未显示，未核实 | 否 | not shown in account (unverified) | 2026-12-21 | 公开兑换码多为限量或已过期，流传的 30 万+ 总额不可靠，迎新与每日领取才是稳定部分；积分到期日账号页未显示，未核实；免费积分是否包含 API 使用未实测 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（5）
 
@@ -66,7 +67,7 @@
 | **[Runway](https://runwayml.com)** | 视频 | 一次性 125 免费 credits，不过期，免绑卡 | 2026-12-20 注册并邮箱验证、Free 订阅、没绑卡：credits 显示 0 workspace credits、0 one-time Free plan credits，无用量。宣称的一次性 125 credits 没有到账，原因（可能与反欺诈扣发有关）未证实 | 否 | claimed no expiry · none (one-time, claimed) | 2026-12-20 | 宣称一次性 125 credits，新注册账号实测 0；免费导出带水印、旗舰模型付费（官方口径）；125 credits 真正出现在账号前，不要按它排项目 |
 | **[Exa](https://exa.ai/)** | 搜索 | 免费 Starter 计划每月 $10 credits 加 bonus，免绑卡 | 2026-12-20 邮箱验证码注册、没绑卡：Free tier 余额 $0.00，横幅写「To unlock your free credits, add a card」。未建 API key、未测试，也没有绑卡 | 兑换时强制 | locked until a card is added · claimed monthly (locked behind card) | 2026-12-20 | 宣称免绑卡免费 credits，账号却要求绑卡才解锁；绑卡前余额 $0.00；不绑卡就不要把每月 $10 当可领 |
 
-## 🚧 有门槛（绑卡/电话/实名/审核）（13）
+## 🚧 有门槛（绑卡/电话/实名/审核）（14）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -80,18 +81,18 @@
 | **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用户 36 小时免费 GPU（A10 24GB） | 解锁 GPU 要大陆阿里云账号实名验证；国际账号绑不了 | 否 |  | 2026-12-11 | API 每日次数已改点数制，不是固定 2,000 次 |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 图片 | 新账号 100 credits | 资格已查：100 credits，注册起 7 天有效，免绑卡；尚未领取 | 否 | 注册起 7 天 | 2026-12-07 | 注册起 7 天过期，有需求再注册 |
 | **[Simafri](https://www.simafri.com/)** | 云 | 项目免费 VPS | 申请制；用真实项目站申请，2026-12-16 被拒（Not selected）；2026-12-17 复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请 | 否 |  | 2026-12-18 | 要真实项目申请审核；2026-12-16 申请被拒；复核说明项目本身符合计划，只因申请域名为纯数字、难记难分享，可换可读域名重新申请；明文禁止 proxy/VPN/中继用途；另有开源计划（托管 2 核/4GB/50GB、不要求域名、需认可的开源许可证+活跃项目+真实服务器需求），与 Free VPS 是两个计划 |
+| **[Lightning AI](https://lightning.ai/)** | GPU, 云 | Free 计划每月最多 30 free credits，另有免费 CPU Studio | 新注册已重开：2026-12-21 GitHub 登录注册成功、无手机号验证、未绑卡。Free 计划 credits 实测 0，25 free credits 须先加付款方式才能领。免费 Default CPU Studio（4 核、GCP、闲置 10 分钟自动休眠）已创建，但卡在分配机器逾 15 分钟未进入可用状态，RAM/存储未显示。2026-12-22 两次复查卡在登录，Studio 可用状态未核实 | 验证扣款 |  | 2026-12-21 | 25 free credits 须先加付款方式才能领，未绑卡实测 credits 为 0；免费 CPU Studio 创建后卡在分配机器逾 15 分钟未可用，2026-12-22 复查卡在登录、可用状态未核实；Studio 闲置 10 分钟自动休眠；RAM/存储界面未显示数字，未核实 |
 | **[raven-1 (LangChain via OpenRouter)](https://docs.langchain.com/langsmith/trajectory-model-openrouter)** | LLM API | beta 期免费至 2027-01-01 00:00 UTC，经 OpenRouter 模型 langchain/raven-1:free 调用 | 2026-12-18 官方文档核实、未亲手注册实测：轨迹评估模型（不是聊天模型），对 agent 轨迹按 1–10 个类型化问题作答并引用证据；需 OpenRouter 账号和 API key，不需要 LangSmith 账号；官方称 :free 变体不要求购买 credits，限 20 次/分钟、50 次/日 | 否 | 2027-01-01 08:00 HKT（beta 免费期截止，官方口径） | 2026-12-18 | 官方口径核实、未亲手注册实测，不能当实测可领；限时免费至 2027-01-01 08:00 HKT，之后收费；用 langchain/raven-1:free 变体，避免误走付费路由；是轨迹评估模型不是聊天模型，走 Decisions API，不是 OpenAI 兼容的 chat completions，普通聊天客户端接不上；免费变体限 20 次/分钟、50 次/日；轨迹上限 500 万 token / 40MB，每请求 1–10 个问题 |
 | **[FreeInference](https://freeinference.org/)** | LLM API | 面向研究与教育的免费 OpenAI/Anthropic 兼容 API，免绑卡 | 2026-12-20 提交注册、邮箱已验证，但账号仍待管理员批准：进不了 dashboard、没建 key、额度与调用均未实测。这是哈佛 SEAS 研究服务，非哈佛邮箱须人工审核，注册须同意研究数据收集与去标识化数据可共享发表。额度官方不公布 | 否 | not published · quota not published | 2026-12-20 | 人工审核门槛：邮箱验证不等于批准，验证页「已激活」文案误导；全部 prompt 与回复记录用于研究，去标识化数据可共享发表且可能无法撤回；额度官方不公布（只称 generous），第三方说法互相冲突；尚未获批未实测，批准邮件到之前不要当可用 |
 | **[Opper](https://opper.ai/)** | LLM API | playground 与 API 免费 Gemma 模型，免绑卡 | 2026-12-20 邮箱注册、没绑卡，预付余额 $0。playground 选免费 Gemma 4 模型返回「在 Hong Kong 不可用」，免费档在香港用不了，API 调用未亲手实测。目录有 2 个免费 Gemma 4 模型，限额未公布，premium 模型需绑卡 | 否 | none stated · rate limits not published | 2026-12-20 | 免费 Gemma 模型有地区限制：playground 报香港不可用；免费档限额未公布；premium、embeddings、realtime、图片需绑卡，无卡返回 402；余额 $0，免费模型之外都要先设付款 |
 
-## ⌛ 已过期 / 已关闭（5）
+## ⌛ 已过期 / 已关闭（4）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
 | **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免费额度 | 2026-12-11 实测到账 $20.00（2026-12-31 过期）；活动已结束，新用户余额 $0、首个请求前至少充值 $10（2026-12-17 官方计费文档核实） | 否 | 2026-12-31 | 2026-12-17 | 实际到账是宣称的五分之一；活动已结束：新用户余额 $0，首个请求前至少充值 $10 |
 | **[AI21](https://www.ai21.com/)** | LLM API | 免费试用额度 | 核查时已关闭 | 否 |  | 2026-12-11 |  |
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免费 API | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
-| **[Lightning AI](https://lightning.ai/)** | GPU, 云 | 免费 GPU studios | 核查时新注册已关闭 | 否 |  | 2026-12-02 | 新注册关闭 |
 | **[Packet.ai](https://packet.ai/token-factory)** | LLM API | 免费推理期 | 免费期 2026-12-16 08:00 HKT 结束；条款把香港列为受限地区 | 否 | 2026-12-16 | 2026-12-16 | 免费期后按 token 扣钱包，Reserved 模型按分钟收费勿误开 |
 
 ## 许可

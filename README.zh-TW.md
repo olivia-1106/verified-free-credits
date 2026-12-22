@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。
 
-共 **64** 條 · 實測領到 41 · 陷阱 5 · 有門檻 13 · 已過期 5 · 更新於 2026-12-21
+共 **65** 條 · 實測領到 42 · 陷阱 5 · 有門檻 14 · 已過期 4 · 更新於 2026-12-22
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（41）
+## ✅ 實測領到（42）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | **[Apify](https://apify.com/)** | 開發者工具 | Free 計劃每月 $5 用量，免綁卡 | 2026-12-20 Google 登入註冊、冇綁卡：Free 計劃顯示 2026-12-20 至 2027-01-19 週期免費用量 $0/$5，hard limit $5，冇付款方式。核實當時未運行 Actor、未建 token | 唔使 | monthly cycle · $5/month, no rollover | 2026-12-20 | 每月 $5 唔結轉，用完要等下個週期；Free 計劃 $5 係硬上限，長 Actor 運行可能喺上限處停 |
 | **[Tavily](https://tavily.com/)** | 搜尋 | 免費 Researcher 計劃每月 1,000 API credits，免綁卡 | 2026-12-20 電郵註冊並驗證、冇綁卡（onboarding 綁卡頁可以跳過繼續免費），pay as you go 關閉：Researcher 計劃每月 1,000 credits，playground 基本搜尋實測扣 1 credit | 唔使 | monthly cycle · 1,000 credits/month | 2026-12-20 | onboarding 有綁卡頁，揀繼續免費跳過，唔好綁卡；唔想超額收費就保持 pay as you go 關閉 |
 | **[PC Place](https://pc.place/free)** | 雲端 | GitHub 登入免綁卡，每月 100 運行小時嘅免費 Linux VM | 2026-12-21 GitHub 登入註冊、冇綁卡、冇入等候名單，帳號即時開通：1GB RAM VM 已運行，帶桌面（Chrome）同 SSH，當月免費 100 運行小時（每月 1 日重置）。只計運行時間，閒置 15 分鐘休眠，可以用桌面/SSH/API 喚醒。10GB 磁碟同 30 日冇用刪除只係公開宣稱，未喺帳號入面核實 | 唔使 | monthly cycle · 100 running hours/month, resets on the 1st | 2026-12-21 | 只計運行小時，但 VM 開住就一直扣；閒置 15 分鐘休眠；10GB 磁碟同 30 日冇用刪除只係公開宣稱，未喺帳號入面核實；API token 註冊嗰陣只顯示一次，重新生成之後舊 token 失效；可選升級：加卡之後同一台 VM 轉按分鐘計費、每月最多 $2，小心誤開 |
+| **[PixAI](https://pixai.art/)** | 圖片 | AI 生圖免費 credits，社交帖流傳公開兌換碼 | 2026-12-21 電郵註冊成功，冇綁卡、冇付費、冇手機號/身份驗證。迎新實測 25,000 credits（Daily Claim 10,000 + Bonus 15,000）。19 個公開兌換碼逐一實測，11 個成功共 +141,500，8 個失敗（1 個達使用上限、7 個已過期），最終餘額 166,500 免費 credits（Paid 0）。流傳嘅 30 萬+ 同三碼各 50,000 講法唔成立，嗰三碼實測全部已過期。積分到期日帳號頁冇顯示，未核實 | 唔使 | not shown in account (unverified) | 2026-12-21 | 公開兌換碼多數係限量或者已過期，流傳嘅 30 萬+ 總額唔可靠，迎新同每日領取先係穩定部分；積分到期日帳號頁冇顯示，未核實；免費積分包唔包 API 使用未實測 |
 
 ## 🪤 陷阱避伏（講一套做一套）（5）
 
@@ -66,7 +67,7 @@
 | **[Runway](https://runwayml.com)** | 影片 | 一次性 125 免費 credits，唔過期，免綁卡 | 2026-12-20 註冊並電郵驗證、Free 訂閱、冇綁卡：credits 顯示 0 workspace credits、0 one-time Free plan credits，無用量。宣稱嘅一次性 125 credits 冇到帳，原因（可能同反欺詐扣發有關）未證實 | 唔使 | claimed no expiry · none (one-time, claimed) | 2026-12-20 | 宣稱一次性 125 credits，新註冊帳號實測 0；免費匯出帶水印、旗艦模型付費（官方口徑）；125 credits 真正出現喺帳號之前，唔好按佢排項目 |
 | **[Exa](https://exa.ai/)** | 搜尋 | 免費 Starter 計劃每月 $10 credits 加 bonus，免綁卡 | 2026-12-20 電郵驗證碼註冊、冇綁卡：Free tier 餘額 $0.00，橫幅寫「To unlock your free credits, add a card」。未建 API key、未測試，亦冇綁卡 | 兌換時強制 | locked until a card is added · claimed monthly (locked behind card) | 2026-12-20 | 宣稱免綁卡免費 credits，帳號卻要求綁卡先解鎖；綁卡前餘額 $0.00；唔綁卡就唔好將每月 $10 當可領 |
 
-## 🚧 有門檻（綁卡/電話/實名/審核）（13）
+## 🚧 有門檻（綁卡/電話/實名/審核）（14）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -80,18 +81,18 @@
 | **[ModelScope GPU](https://modelscope.cn/)** | GPU | 新用戶 36 小時免費 GPU（A10 24GB） | 解鎖 GPU 要內地阿里雲帳戶實名驗證；國際帳戶綁唔到 | 唔使 |  | 2026-12-11 | API 每日次數已改點數制，唔係固定 2,000 次 |
 | **[Realastic AI](https://realasticai.com/api/free-image-generation-api)** | 圖片 | 新帳戶 100 credits | 資格已查：100 credits，註冊起 7 日有效，唔使綁卡；未領 | 唔使 | 註冊起 7 日 | 2026-12-07 | 註冊起 7 日就過期，有需要先註冊 |
 | **[Simafri](https://www.simafri.com/)** | 雲端 | 項目免費 VPS | 申請制；用真實項目站申請，2026-12-16 被拒（Not selected）；2026-12-17 覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請 | 唔使 |  | 2026-12-18 | 要真實項目申請審核；2026-12-16 申請被拒；覆核說明項目本身符合計劃，只因申請域名係純數字、難記難分享，可以換可讀域名重新申請；明文禁止 proxy/VPN/中繼用途；另外有開源計劃（託管 2 核/4GB/50GB、唔要求域名、需要認可嘅開源許可證＋活躍項目＋真實伺服器需求），同 Free VPS 係兩個計劃 |
+| **[Lightning AI](https://lightning.ai/)** | GPU, 雲端 | Free 計劃每月最多 30 free credits，另有免費 CPU Studio | 新註冊已經重開：2026-12-21 GitHub 登入註冊成功、冇手機號驗證、冇綁卡。Free 計劃 credits 實測 0，25 free credits 要加咗付款方式先領到。免費 Default CPU Studio（4 核、GCP、閒置 10 分鐘自動休眠）已經建立，但卡喺分配機器超過 15 分鐘都未入到可用狀態，RAM/儲存冇顯示。2026-12-22 兩次復查卡喺登入，Studio 可用狀態未核實 | 驗證扣款 |  | 2026-12-21 | 25 free credits 要加咗付款方式先領到，冇綁卡實測 credits 係 0；免費 CPU Studio 建立之後卡喺分配機器超過 15 分鐘未可用，2026-12-22 復查卡喺登入、可用狀態未核實；Studio 閒置 10 分鐘自動休眠；RAM/儲存介面冇顯示數字，未核實 |
 | **[raven-1 (LangChain via OpenRouter)](https://docs.langchain.com/langsmith/trajectory-model-openrouter)** | LLM API | beta 期免費至 2027-01-01 00:00 UTC，經 OpenRouter 模型 langchain/raven-1:free 調用 | 2026-12-18 官方文件核實、未親手註冊實測：軌跡評估模型（唔係聊天模型），對 agent 軌跡按 1–10 個類型化問題作答並引用證據；需要 OpenRouter 帳戶同 API key，唔需要 LangSmith 帳戶；官方話 :free 變體唔要求買 credits，限 20 次/分鐘、50 次/日 | 唔使 | 2027-01-01 08:00 HKT（beta 免費期截止，官方口徑） | 2026-12-18 | 官方口徑核實、未親手註冊實測，唔好當實測領到；限時免費至 2027-01-01 08:00 HKT，之後收費；用 langchain/raven-1:free 變體，避免誤行付費路由；係軌跡評估模型唔係聊天模型，行 Decisions API，唔係 OpenAI 相容嘅 chat completions，普通聊天客戶端接唔上；免費變體限 20 次/分鐘、50 次/日；軌跡上限 500 萬 token / 40MB，每個請求 1–10 個問題 |
 | **[FreeInference](https://freeinference.org/)** | LLM API | 面向研究同教育嘅免費 OpenAI/Anthropic 兼容 API，免綁卡 | 2026-12-20 提交註冊、電郵已驗證，但帳號仲等管理員批准：入唔到 dashboard、冇建 key、額度同調用都未實測。呢個係哈佛 SEAS 研究服務，非哈佛電郵要人工審核，註冊要同意研究數據收集同去識別化數據可共享發表。額度官方唔公布 | 唔使 | not published · quota not published | 2026-12-20 | 人工審核門檻：電郵驗證唔等於批准，驗證頁「已激活」文案誤導；全部 prompt 同回覆記錄用於研究，去識別化數據可共享發表而且可能無法撤回；額度官方唔公布（只稱 generous），第三方講法互相衝突；仲未獲批未實測，批准電郵到之前唔好當可用 |
 | **[Opper](https://opper.ai/)** | LLM API | playground 同 API 免費 Gemma 模型，免綁卡 | 2026-12-20 電郵註冊、冇綁卡，預付餘額 $0。playground 揀免費 Gemma 4 模型回「喺 Hong Kong 唔可用」，免費檔喺香港用唔到，API 調用未親手實測。目錄有 2 個免費 Gemma 4 模型，限額未公布，premium 模型要綁卡 | 唔使 | none stated · rate limits not published | 2026-12-20 | 免費 Gemma 模型有地區限制：playground 報香港唔可用；免費檔限額未公布；premium、embeddings、realtime、圖片要綁卡，無卡回 402；餘額 $0，免費模型之外都要先設付款 |
 
-## ⌛ 已過期 / 已閂（5）
+## ⌛ 已過期 / 已閂（4）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
 | **[Asari AI](https://asari.ai/pricing)** | LLM API | $100 免費額度 | 2026-12-11 實測到帳 $20.00（2026-12-31 過期）；活動已完，新用戶餘額 $0、第一個請求前最少要增值 $10（2026-12-17 官方計費文件核實） | 唔使 | 2026-12-31 | 2026-12-17 | 實際到帳得宣稱嘅五分之一；活動已完：新用戶 $0 起步，最少增值 $10 先用到 |
 | **[AI21](https://www.ai21.com/)** | LLM API | 免費試用額度 | 核查嗰陣已經閂咗 | 唔使 |  | 2026-12-11 |  |
 | **[Inception Labs](https://www.inceptionlabs.ai/)** | LLM API | 免費 API | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |
-| **[Lightning AI](https://lightning.ai/)** | GPU, 雲端 | 免費 GPU studios | 核查嗰陣新註冊已經閂咗 | 唔使 |  | 2026-12-02 | 新註冊已閂 |
 | **[Packet.ai](https://packet.ai/token-factory)** | LLM API | 免費推理期 | 免費期 2026-12-16 朝早 8 點（HKT）完咗；條款將香港列為受限地區 | 唔使 | 2026-12-16 | 2026-12-16 | 免費期後按 token 扣銀包，Reserved 模型按分鐘收費，唔好誤開 |
 
 ## 授權
