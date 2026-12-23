@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。
 
-共 **65** 條 · 實測領到 42 · 陷阱 5 · 有門檻 14 · 已過期 4 · 更新於 2026-12-22
+共 **68** 條 · 實測領到 44 · 陷阱 6 · 有門檻 14 · 已過期 4 · 更新於 2026-12-23
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（42）
+## ✅ 實測領到（44）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -56,8 +56,10 @@
 | **[Tavily](https://tavily.com/)** | 搜尋 | 免費 Researcher 計劃每月 1,000 API credits，免綁卡 | 2026-12-20 電郵註冊並驗證、冇綁卡（onboarding 綁卡頁可以跳過繼續免費），pay as you go 關閉：Researcher 計劃每月 1,000 credits，playground 基本搜尋實測扣 1 credit | 唔使 | monthly cycle · 1,000 credits/month | 2026-12-20 | onboarding 有綁卡頁，揀繼續免費跳過，唔好綁卡；唔想超額收費就保持 pay as you go 關閉 |
 | **[PC Place](https://pc.place/free)** | 雲端 | GitHub 登入免綁卡，每月 100 運行小時嘅免費 Linux VM | 2026-12-21 GitHub 登入註冊、冇綁卡、冇入等候名單，帳號即時開通：1GB RAM VM 已運行，帶桌面（Chrome）同 SSH，當月免費 100 運行小時（每月 1 日重置）。只計運行時間，閒置 15 分鐘休眠，可以用桌面/SSH/API 喚醒。10GB 磁碟同 30 日冇用刪除只係公開宣稱，未喺帳號入面核實 | 唔使 | monthly cycle · 100 running hours/month, resets on the 1st | 2026-12-21 | 只計運行小時，但 VM 開住就一直扣；閒置 15 分鐘休眠；10GB 磁碟同 30 日冇用刪除只係公開宣稱，未喺帳號入面核實；API token 註冊嗰陣只顯示一次，重新生成之後舊 token 失效；可選升級：加卡之後同一台 VM 轉按分鐘計費、每月最多 $2，小心誤開 |
 | **[PixAI](https://pixai.art/)** | 圖片 | AI 生圖免費 credits，社交帖流傳公開兌換碼 | 2026-12-21 電郵註冊成功，冇綁卡、冇付費、冇手機號/身份驗證。迎新實測 25,000 credits（Daily Claim 10,000 + Bonus 15,000）。19 個公開兌換碼逐一實測，11 個成功共 +141,500，8 個失敗（1 個達使用上限、7 個已過期），最終餘額 166,500 免費 credits（Paid 0）。流傳嘅 30 萬+ 同三碼各 50,000 講法唔成立，嗰三碼實測全部已過期。積分到期日帳號頁冇顯示，未核實 | 唔使 | not shown in account (unverified) | 2026-12-21 | 公開兌換碼多數係限量或者已過期，流傳嘅 30 萬+ 總額唔可靠，迎新同每日領取先係穩定部分；積分到期日帳號頁冇顯示，未核實；免費積分包唔包 API 使用未實測 |
+| **[MegaSeek](https://megaseek.dev/)** | LLM API | 每帳號每日 1 億免費 deepseek-v4.1-flash token，電郵註冊免綁卡 | 2026-12-23 電郵註冊成功，冇綁卡/付款/手機或證件驗證。控制台 Free 計劃每日額度全額到賬：100,000,000 token/日（輸入+輸出合併、00:00 UTC 重置、200K 上下文、10 RPM、3 並發），剩 100M/100M，冇付款方式/訂閱。API key 未新建，實際調用同模型係咪原廠未實測 | 唔使 | none stated; free tier may change or stop at any time per terms · 100M tokens/day, resets 00:00 UTC | 2026-12-23 | 運營主體不明、同 DeepSeek 冇隸屬，第三方網關唔好餵私人代碼同敏感內容；10 RPM 先係真瓶頸，每日 1 億 token 日常交互用唔完；條款寫明免費層冇可用性保證、可隨時變更或停止；付費只收加密貨幣而且唔退款；註冊 IP 保留至帳號註銷，每 key 每日 IP 保留 30 日；API key 未新建，實際調用未實測 |
+| **[Gainflow](https://gainflow.ai/pricing)** | 搜尋, 開發者工具 | Free 每月 1,000 credits 免綁卡，20 請求/分鐘、4 並發 | 2026-12-23 電郵註冊成功，冇手機號/綁卡/證件驗證。帳號 Credits left 1,000、已用 0、Free Current $0、冇付款方式冇訂閱、API key 未新建。呢 1,000 喺帳號入面標為 welcome credits 而且冇刷新/到期顯示，定價頁宣稱嘅每月刷新唔結轉（含 100 Stealth pages 同 3 個監控）帳號入面未核實 | 唔使 | not shown in account (unverified) · claimed 1,000 credits/month refresh, not verified in account | 2026-12-23 | 首月 1,000 喺帳號入面標為 welcome credits，月度刷新係定價頁宣稱、帳號入面冇刷新/到期顯示，未核實；扣費口徑文件首頁同 credits 頁衝突（搜尋 2 vs 1、品牌/KYB 5 vs 1/10），未實測調用；100 複雜/Stealth 頁面上限係每月定帳號總上限未講明，監控配額帳號入面冇顯示 |
 
-## 🪤 陷阱避伏（講一套做一套）（5）
+## 🪤 陷阱避伏（講一套做一套）（6）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -66,6 +68,7 @@
 | **[Perplexity Orchestrator API (Flash models)](https://www.perplexity.ai/)** | LLM API | 兩個 Flash 模型 $0/1M tokens | 模型真係 $0，但帳單文件要求先綁卡同買 API credits 先調用到 | 要 |  | 2026-12-15 | 免費模型喺付費門檻後面 |
 | **[Runway](https://runwayml.com)** | 影片 | 一次性 125 免費 credits，唔過期，免綁卡 | 2026-12-20 註冊並電郵驗證、Free 訂閱、冇綁卡：credits 顯示 0 workspace credits、0 one-time Free plan credits，無用量。宣稱嘅一次性 125 credits 冇到帳，原因（可能同反欺詐扣發有關）未證實 | 唔使 | claimed no expiry · none (one-time, claimed) | 2026-12-20 | 宣稱一次性 125 credits，新註冊帳號實測 0；免費匯出帶水印、旗艦模型付費（官方口徑）；125 credits 真正出現喺帳號之前，唔好按佢排項目 |
 | **[Exa](https://exa.ai/)** | 搜尋 | 免費 Starter 計劃每月 $10 credits 加 bonus，免綁卡 | 2026-12-20 電郵驗證碼註冊、冇綁卡：Free tier 餘額 $0.00，橫幅寫「To unlock your free credits, add a card」。未建 API key、未測試，亦冇綁卡 | 兌換時強制 | locked until a card is added · claimed monthly (locked behind card) | 2026-12-20 | 宣稱免綁卡免費 credits，帳號卻要求綁卡先解鎖；綁卡前餘額 $0.00；唔綁卡就唔好將每月 $10 當可領 |
+| **[Inferaft](https://inferaft.com/pricing)** | LLM API | 每日 5M 免費 DeepSeek V4.1 Flash tokens，冇套餐免綁卡，至 2027-03-30 | 定價頁宣稱每日 5M tokens（輸入+輸出合併、00:00 UTC 重置、任意 5 小時上限 2M、並發 2），冇套餐免綁卡至 2027-03-30。2026-12-23 Google 註冊成功（新註冊只接受 Google，冇手機號/綁卡/證件驗證），但控制台明示免費名額已經俾先註冊帳號佔滿：Current plan No plan、餘額 $0.00、帳號入面冇免費額度顯示。冇綁卡冇訂閱、key 未新建。名額會唔會釋放未說明、未核實 | 唔使 | claimed until 2027-03-30; free slots full at check time | 2026-12-23 | 定價頁仲宣稱每日 5M 免綁卡，新註冊帳號實測名額已滿、No plan、餘額 $0；名額日後會唔會釋放、有冇排隊機制未說明，未核實；第三方網關，私人代碼唔好餵 |
 
 ## 🚧 有門檻（綁卡/電話/實名/審核）（14）
 

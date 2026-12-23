@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1547,6 +1547,88 @@
     "公开兑换码多为限量或已过期，流传的 30 万+ 总额不可靠，迎新与每日领取才是稳定部分",
     "积分到期日账号页未显示，未核实",
     "免费积分是否包含 API 使用未实测"
+   ]
+  },
+  {
+   "id": "inferaft",
+   "name": "Inferaft",
+   "status": "trap",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "5M free DeepSeek V4.1 Flash tokens daily, no plan and no card, until 2027-03-30",
+   "offer_verified": "Pricing page claims 5M tokens/day (input+output combined, resets 00:00 UTC, 2M per rolling 5 hours, 2 concurrent) with no plan and no card until 2027-03-30. Registered via Google on 2026-12-23 (new sign-ups are Google-only; no phone, card or ID verification), but the console states all free token slots are already taken by earlier accounts: Current plan No plan, credit balance $0.00, and no free quota shown in the account. No card, subscription or API key created. Whether slots reopen is unstated and unverified.",
+   "expiry": "claimed until 2027-03-30; free slots full at check time",
+   "source_url": "https://inferaft.com/pricing",
+   "pitfalls_en": [
+    "The pricing page still advertises 5M free tokens daily, but a new account measured No plan and $0 balance because free slots are full",
+    "Whether free slots reopen, or any waitlist exists, is unstated and unverified",
+    "Third-party gateway; do not send private code"
+   ],
+   "verified_date": "2026-12-23",
+   "pitfalls": [
+    "定价页仍宣称每日 5M 免绑卡，新注册账号实测名额已满、No plan、余额 $0",
+    "名额日后是否释放、有无排队机制未说明，未核实",
+    "第三方网关，私人代码勿喂"
+   ]
+  },
+  {
+   "id": "megaseek",
+   "name": "MegaSeek",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "llm-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "100M free deepseek-v4.1-flash tokens per account daily, email sign-up, no card",
+   "offer_verified": "Registered by email on 2026-12-23 with no card, payment, phone or ID verification. Console shows the Free plan with the full daily quota in the account: 100,000,000 deepseek-v4.1-flash tokens/day (input+output combined, resets 00:00 UTC, 200K context, 10 RPM, 3 concurrent), 100M/100M remaining, no payment method or subscription. No API key created yet, so whether the key actually serves requests, and whether the model is the original, are untested.",
+   "expiry": "none stated; free tier may change or stop at any time per terms",
+   "renewal": "100M tokens/day, resets 00:00 UTC",
+   "source_url": "https://megaseek.dev/",
+   "pitfalls_en": [
+    "Operator is undisclosed and unaffiliated with DeepSeek; third-party gateway, do not send private code or sensitive content",
+    "10 RPM is the real bottleneck; the 100M daily quota is hard to use up interactively",
+    "Terms say the free tier has no availability guarantee and may change or stop at any time; paid plans are crypto-only and non-refundable",
+    "Registration IP is retained for the life of the account, per-key daily IPs for 30 days",
+    "API key not created; live call untested"
+   ],
+   "verified_date": "2026-12-23",
+   "pitfalls": [
+    "运营主体不明、与 DeepSeek 无隶属，第三方网关勿喂私人代码和敏感内容",
+    "10 RPM 是真瓶颈，每日 1 亿 token 日常交互用不完",
+    "条款写明免费层无可用性保证、可随时变更或停止；付费只收加密货币且不退款",
+    "注册 IP 保留至账号注销，每 key 每日 IP 保留 30 天",
+    "API key 未新建，实际调用未实测"
+   ]
+  },
+  {
+   "id": "gainflow",
+   "name": "Gainflow",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "search",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan with 1,000 credits/month, no card, 20 requests/min, 4 concurrent",
+   "offer_verified": "Registered by email on 2026-12-23 with no phone, card or ID verification. Account shows Credits left 1,000, used 0, Free Current $0, no payment method or subscription, and no API key created. The 1,000 credits are labelled welcome credits in the account with no refresh or expiry date shown, so the pricing-page claim of monthly refresh with no rollover (plus up to 100 Stealth pages and 3 monitors) is not verified in the account.",
+   "expiry": "not shown in account (unverified)",
+   "renewal": "claimed 1,000 credits/month refresh, not verified in account",
+   "source_url": "https://gainflow.ai/pricing",
+   "pitfalls_en": [
+    "The first 1,000 credits are labelled welcome credits; monthly refresh is a pricing-page claim with no refresh/expiry shown in the account",
+    "Per-call credit costs conflict between the docs home page and the credits page (search 2 vs 1, brand/KYB 5 vs 1/10); no live call tested",
+    "Whether the 100 complex/Stealth pages cap is monthly or lifetime is unstated; monitor quota not shown in the account"
+   ],
+   "verified_date": "2026-12-23",
+   "pitfalls": [
+    "首月 1,000 在账号内标为 welcome credits，月度刷新是定价页宣称、账号内无刷新/到期显示，未核实",
+    "扣费口径文档首页与 credits 页冲突（搜索 2 vs 1、品牌/KYB 5 vs 1/10），未实测调用",
+    "100 复杂/Stealth 页面上限是每月还是账号总上限未讲明，监控配额账号内未显示"
    ]
   }
  ]
