@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。
 
-共 **68** 條 · 實測領到 44 · 陷阱 6 · 有門檻 14 · 已過期 4 · 更新於 2026-12-23
+共 **69** 條 · 實測領到 45 · 陷阱 6 · 有門檻 14 · 已過期 4 · 更新於 2026-12-26
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（44）
+## ✅ 實測領到（45）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -58,6 +58,7 @@
 | **[PixAI](https://pixai.art/)** | 圖片 | AI 生圖免費 credits，社交帖流傳公開兌換碼 | 2026-12-21 電郵註冊成功，冇綁卡、冇付費、冇手機號/身份驗證。迎新實測 25,000 credits（Daily Claim 10,000 + Bonus 15,000）。19 個公開兌換碼逐一實測，11 個成功共 +141,500，8 個失敗（1 個達使用上限、7 個已過期），最終餘額 166,500 免費 credits（Paid 0）。流傳嘅 30 萬+ 同三碼各 50,000 講法唔成立，嗰三碼實測全部已過期。積分到期日帳號頁冇顯示，未核實 | 唔使 | not shown in account (unverified) | 2026-12-21 | 公開兌換碼多數係限量或者已過期，流傳嘅 30 萬+ 總額唔可靠，迎新同每日領取先係穩定部分；積分到期日帳號頁冇顯示，未核實；免費積分包唔包 API 使用未實測 |
 | **[MegaSeek](https://megaseek.dev/)** | LLM API | 每帳號每日 1 億免費 deepseek-v4.1-flash token，電郵註冊免綁卡 | 2026-12-23 電郵註冊成功，冇綁卡/付款/手機或證件驗證。控制台 Free 計劃每日額度全額到賬：100,000,000 token/日（輸入+輸出合併、00:00 UTC 重置、200K 上下文、10 RPM、3 並發），剩 100M/100M，冇付款方式/訂閱。API key 未新建，實際調用同模型係咪原廠未實測 | 唔使 | none stated; free tier may change or stop at any time per terms · 100M tokens/day, resets 00:00 UTC | 2026-12-23 | 運營主體不明、同 DeepSeek 冇隸屬，第三方網關唔好餵私人代碼同敏感內容；10 RPM 先係真瓶頸，每日 1 億 token 日常交互用唔完；條款寫明免費層冇可用性保證、可隨時變更或停止；付費只收加密貨幣而且唔退款；註冊 IP 保留至帳號註銷，每 key 每日 IP 保留 30 日；API key 未新建，實際調用未實測 |
 | **[Gainflow](https://gainflow.ai/pricing)** | 搜尋, 開發者工具 | Free 每月 1,000 credits 免綁卡，20 請求/分鐘、4 並發 | 2026-12-23 電郵註冊成功，冇手機號/綁卡/證件驗證。帳號 Credits left 1,000、已用 0、Free Current $0、冇付款方式冇訂閱、API key 未新建。呢 1,000 喺帳號入面標為 welcome credits 而且冇刷新/到期顯示，定價頁宣稱嘅每月刷新唔結轉（含 100 Stealth pages 同 3 個監控）帳號入面未核實 | 唔使 | not shown in account (unverified) · claimed 1,000 credits/month refresh, not verified in account | 2026-12-23 | 首月 1,000 喺帳號入面標為 welcome credits，月度刷新係定價頁宣稱、帳號入面冇刷新/到期顯示，未核實；扣費口徑文件首頁同 credits 頁衝突（搜尋 2 vs 1、品牌/KYB 5 vs 1/10），未實測調用；100 複雜/Stealth 頁面上限係每月定帳號總上限未講明，監控配額帳號入面冇顯示 |
+| **[Crawl4AI Cloud](https://crawl4ai.com/pricing/)** | 搜尋, 開發者工具 | Free $0 免綁卡，每月 1,000 credits，10 請求/分鐘、2 並發；文件稱普通頁 0.1 credit、真瀏覽器頁 0.8、失敗唔收費 | 2026-12-26 電郵註冊成功，冇手機號/綁卡/實名。控制台 Free $0/mo，餘額 1,020 credits（每月計劃額度 1,000 + welcome bonus 20），2027-01-01 重置，冇付款方式，10 請求/分鐘、2 並發。正式 API key 已生成；未實測抓取調用，每頁扣費係文件宣稱 | 唔使 | monthly cycle, resets on the 1st; welcome bonus treated as one-off · 1,000 credits/month, resets on the 1st, no rollover per docs | 2026-12-26 | soft launch，官方明講價格同免費額度可變；每頁扣費口徑（普通頁 0.1 / 真瀏覽器頁 0.8）係文件宣稱，未實測調用；API key 完整值只喺建立嗰陣顯示一次，要自己保存；welcome bonus 20 按一次性理解，係咪每月都有未核實 |
 
 ## 🪤 陷阱避伏（講一套做一套）（6）
 

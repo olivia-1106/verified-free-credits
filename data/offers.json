@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-23",
+ "updated": "2026-12-26",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1629,6 +1629,35 @@
     "首月 1,000 在账号内标为 welcome credits，月度刷新是定价页宣称、账号内无刷新/到期显示，未核实",
     "扣费口径文档首页与 credits 页冲突（搜索 2 vs 1、品牌/KYB 5 vs 1/10），未实测调用",
     "100 复杂/Stealth 页面上限是每月还是账号总上限未讲明，监控配额账号内未显示"
+   ]
+  },
+  {
+   "id": "crawl4ai",
+   "name": "Crawl4AI Cloud",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "search",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free $0 plan, no card, 1,000 credits/month, 10 requests/min, 2 concurrent; docs claim 0.1 credit per plain page, 0.8 per real-browser page, failed calls free",
+   "offer_verified": "Registered by email on 2026-12-26 with no phone, card or ID verification. Console shows the Free plan at $0/mo with 1,020 credits (1,000 monthly plan allowance + 20 welcome bonus), resetting 2027-01-01, no payment method on file, 10 requests/min and 2 concurrent. A primary API key was generated; live crawl calls were not tested, so the per-page credit costs are documentation claims.",
+   "expiry": "monthly cycle, resets on the 1st; welcome bonus treated as one-off",
+   "renewal": "1,000 credits/month, resets on the 1st, no rollover per docs",
+   "source_url": "https://crawl4ai.com/pricing/",
+   "pitfalls_en": [
+    "Soft launch: the vendor says pricing and free credits may change",
+    "Per-page credit costs (0.1 plain / 0.8 real-browser) are documentation claims; no live call was tested",
+    "The API key's full value is shown only once at creation; save it yourself",
+    "The 20-credit welcome bonus is treated as one-off; whether it repeats monthly is unverified"
+   ],
+   "verified_date": "2026-12-26",
+   "pitfalls": [
+    "soft launch，官方明说价格与免费额度可变",
+    "每页扣费口径（普通页 0.1 / 真浏览器页 0.8）为文档宣称，未实测调用",
+    "API key 完整值只在创建时显示一次，须自行保存",
+    "welcome bonus 20 按一次性理解，是否每月都有未核实"
    ]
   }
  ]
