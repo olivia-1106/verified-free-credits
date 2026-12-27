@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-27
+
+- 新增 Junie Lite、Siteglade/NuboBot、Uppcoder Spark、Altare、The Vibe Hosting、Extend、Reverhost、AgentWeb、AIEEV Air Cloud 九条（现 78 条：实测可领 50、陷阱 7、有门槛 17、已过期 4），四种语言同步。Junie Lite（实测可领）：邮箱注册免绑卡，Junie CLI 首个请求成功、底层 gpt-6-luna 成本 0，仅限 Air/CLI 非通用 API，到期口径矛盾且地区名单不含香港/澳门/大陆。Siteglade/NuboBot（有门槛）：Starter 免费不绑卡但 credits 0 须自带模型，沙箱实测 4 核/4GiB、只有 /workspace 跨沙箱持久，香港被地区限制、须 App 加支持地区网络，自定义 bot 最多 1 个且 workspace 互不共享。Uppcoder Spark（实测可领）：邮箱注册激活，Billing €0/月无付款方式，1 stack/2GB/2GB/500 CPU 秒每天加每月 1,000 AI credits，未建 stack。Altare（有门槛）：Always Free 配额账号实测一致、绑 Discord 首绑 50 Bolts 到账，但免费 hosting 须手机验证、未实测创建。The Vibe Hosting（有门槛）：匿名创建实测 403、共享出口每网络 2 台名额已满，512MB 常开须手机验证。Extend（实测可领）：工作邮箱注册后 10,000 credits 到账、无付款方式，Gmail 被拒，到期规则未公布。Reverhost（实测可领）：Free plan 配额账号实测一致、无付款方式，beta 单地区、部署未实测。AgentWeb（实测可领）：1,000 次免费动作到账、有效期至 2027-12-27、无付款方式，实际调用未实测。AIEEV Air Cloud（陷阱）：宣称圣诞 $50 credit，注册后余额 0、账号曾被限制、申诉恢复后韩国以外暂停发放且不补发，复查余额仍 0。
+
 ## 2026-12-26
 
 - 新增 Crawl4AI Cloud 条目（现 69 条：实测可领 45、陷阱 6、有门槛 14、已过期 4），四种语言同步。2026-12-26 邮箱注册、免绑卡，控制台 Free $0/mo、余额 1,020 credits（每月 1,000 + welcome bonus 20）、2027-01-01 重置、无付款方式，10 请求/分钟、2 并发，正式 API key 已生成（完整值只显示一次）。普通页 0.1 / 真浏览器页 0.8 / 失败不收费为文档宣称，未实测调用；soft launch 额度可变，welcome bonus 按一次性理解。

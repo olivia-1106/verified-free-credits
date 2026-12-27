@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1658,6 +1658,276 @@
     "每页扣费口径（普通页 0.1 / 真浏览器页 0.8）为文档宣称，未实测调用",
     "API key 完整值只在创建时显示一次，须自行保存",
     "welcome bonus 20 按一次性理解，是否每月都有未核实"
+   ]
+  },
+  {
+   "id": "junie-lite",
+   "name": "Junie Lite",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "coding",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free model tier included with every JetBrains account, no card, no separate claim, activates on first request; JetBrains Air / Junie CLI only, not a general API. No public quota; near-unlimited for normal use claimed",
+   "offer_verified": "Registered a JetBrains account by email on 2026-12-26 (country Hong Kong), no card or subscription. Junie CLI 26.12.2 authorized with that account defaulted to Junie Lite and the first test request succeeded; logs show underlying model junie-lite/gpt-6-luna at cost 0. The account page did not list an enabled AI Free/Junie entitlement, only paid AI Pro/Ultimate",
+   "expiry": "conflicting: docs say standing free tier; homepage says until 2026-12-31",
+   "renewal": "no public quota; capacity limits claimed",
+   "source_url": "https://junie.jetbrains.com/docs/junie-lite.html",
+   "verified_date": "2026-12-26",
+   "pitfalls_en": [
+    "Expiry claims conflict: docs call it a standing free tier, homepage small print says until 2026-12-31; recheck after that date",
+    "JetBrains AI region list excludes Hong Kong, Macau and mainland China; local direct connection from Hong Kong was not tested",
+    "Only inside JetBrains Air / Junie CLI, not a general API key; API-key auth excludes Lite",
+    "Registration requires country and date of birth",
+    "Underlying model can be swapped by JetBrains at any time; no public quota number"
+   ],
+   "pitfalls": [
+    "到期口径矛盾：文档称常驻免费层，首页小字称至 2026-12-31，该日期后待复核",
+    "JetBrains AI 地区名单不含香港、澳门、中国大陆；香港本地直连未实测",
+    "仅限 JetBrains Air / Junie CLI，非通用 API key；API-key 认证不含 Lite",
+    "注册须填国家与出生日期",
+    "底层模型可随时更换；无公开配额数字"
+   ]
+  },
+  {
+   "id": "nubobot",
+   "name": "Siteglade / NuboBot",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Starter free, no card, 0 credits: bring your own API key or connect Codex, Claude Code, Antigravity or OpenCode; simultaneous use of 3 computers and 1 robot email address claimed",
+   "offer_verified": "Registered by email and verified in the native app on 2026-12-26 to 27: Starter US$0, no payment method, credits 0, reset shown 2027-01-26. One sandbox measured 4 cores / 4GiB RAM / 4G /workspace (Debian 12, gVisor, root), dedicated bot email set up successfully, and /workspace persisted across sandbox rebuilds. Custom bots are capped at 1 besides the default bot, and each bot's workspace/outputs are isolated",
+   "expiry": "Starter ongoing claimed; credits reset shown 2027-01-26",
+   "renewal": "0 credits; bring your own model or subscription",
+   "source_url": "https://siteglade.com/zh",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Terms restrict mainland China, Hong Kong and Macau; creating a bot on a Hong Kong network was blocked, native app plus a supported-region network required",
+    "0 credits: must bring your own model/subscription; shared free-model quota across all sandboxes is intermittent and tasks queue for a free machine",
+    "Antigravity needs a paid Google AI subscription; free Gemini does not connect",
+    "gVisor sandbox, not a full VM; no Docker or gcc; root overlay is temporary, only /workspace persists across sandboxes while /mnt/outputs and /mnt/browser-profile are wiped per sandbox",
+    "Exit IP geolocated to Lauterbourg, France, not Berlin as third-party posts claimed; bot email forwarding was not tested",
+    "At most 1 custom bot besides the default bot; how that relates to the claimed 3 simultaneous computers is unverified, and workspaces are not shared (sharing is a Pro feature)",
+    "Automation tasks and hosted publishing start at Standard per the in-app plan page; proxy/VPN use is prohibited"
+   ],
+   "pitfalls": [
+    "条款限制大陆/香港/澳门，香港网络创建 bot 实测被挡，须原生 App 加支持地区网络",
+    "credits 0 必须自带模型/订阅；免费模型额度全站共用出口时有时无，任务要排队等空闲电脑",
+    "Antigravity 须付费 Google AI 订阅，免费 Gemini 连不了",
+    "gVisor 沙箱非完整 VM，无 Docker/gcc；根目录为临时 overlay，只有 /workspace 跨沙箱持久，/mnt/outputs 与 /mnt/browser-profile 每沙箱清空",
+    "出口 IP 定位法国 Lauterbourg，非帖子宣称的柏林；bot 邮箱转发未实测",
+    "最多新建 1 个自定义 bot（另有默认 NuboBot），与宣称同时 3 台电脑的关系未核实；各 bot workspace 互不共享，共享为 Pro 功能",
+    "自动化任务与托管发布为 Standard 起（App 套餐页）；禁止 proxy/VPN 用途"
+   ]
+  },
+  {
+   "id": "uppcoder",
+   "name": "Uppcoder Spark",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Spark free tier with no time limit and no card, 60 days' email notice before changing or stopping it: 1 stack (1 app + 1 database), 2GB RAM, 2GB disk, 500 CPU-seconds/day, plus 1,000 AI credits/month claimed",
+   "offer_verified": "Registered by email on 2026-12-27 and confirmed the address; Spark activated. Billing shows Spark Active at EUR 0/month, no payment method and no invoices. Account quota matches: 1 stack, 2GB RAM, 2GB disk, 500 CPU-sec/day, 1,000 AI credits/month",
+   "expiry": "no time limit claimed; 60 days' email notice to change/stop",
+   "renewal": "500 CPU-seconds/day; 1,000 AI credits/month",
+   "source_url": "https://portal.uppcoder.com/",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "500 CPU-seconds/day (about 8 full-core minutes) is the main limit; what happens when exceeded was not tested",
+    "No stack was created, so region and SSH usability are unverified",
+    "No custom domain on the free tier per the pricing page",
+    "Traffic quota is not listed in the account; the site FAQ claim of 10GB/month is unverified",
+    "A third-party report says the terms ban tunnels/proxies; the original terms were not checked line by line"
+   ],
+   "pitfalls": [
+    "每天 500 CPU 秒（约满核 8 分钟）为主要限制，超限后果未实测",
+    "未创建 stack，地区与 SSH 实际可用性未实测",
+    "免费档无自定义域名（官网定价页）",
+    "流量配额账号页未列，官网 FAQ 称 10GB/月未核实",
+    "条款禁隧道/代理为第三方转述，未逐条核对原文"
+   ]
+  },
+  {
+   "id": "altare",
+   "name": "Altare",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Always Free: 1 app, 4GiB RAM, 125% CPU, 15GiB disk, standard regions, plus object storage, KV and one each of Postgres/MySQL/Valkey claimed; free hosting requires phone-app verification or a purchase to unlock",
+   "offer_verified": "Registered by email on 2026-12-27 with no card: account shows Altare Free / Always Free with quota 1 app / 4GiB / 125% CPU / 15GiB and no payment method. Linking Discord granted the 50-Bolt first-link reward and the first daily reward of 13.33 Bolts. Phone verification was not done and no server/app was created",
+   "expiry": "Always Free claimed; free specs already shrank in Nov 2026",
+   "renewal": "daily Bolts reward; AFK earnings need phone link",
+   "source_url": "https://console.altare.gg/",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Free hosting is gated behind phone-app verification (or buying a product); actual creation was not tested",
+    "Discord OAuth asks for guilds.join and guilds.members.read, beyond basic profile access",
+    "Free specs already shrank from the Nov 2026 third-party record and may change again",
+    "Template-based app/game/bot hosting, not a confirmed general VPS; 1 port per instance, extra ports cost money",
+    "Available regions and SSH are unverified; the claimed 100 Bolts for phone linking is not stated on the official site",
+    "AFK earnings require a linked phone and keeping the tab open"
+   ],
+   "pitfalls": [
+    "免费 hosting 须手机 App 验证或购买解锁，实际创建未实测",
+    "Discord OAuth 含 guilds.join 与 guilds.members.read，超出基本资料权限",
+    "免费档规格已从 2026 年 11 月记录缩减，可能再变",
+    "模板化 app/游戏/bot 托管，非已确认的通用 VPS；每台仅 1 端口，额外端口收费",
+    "可用地区与 SSH 未核实；帖子宣称绑手机送 100 Bolts，官网无此说法",
+    "AFK 收益须绑手机并保持标签页开启"
+   ]
+  },
+  {
+   "id": "thevibehosting",
+   "name": "The Vibe Hosting",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Usage-based, no plans: anonymous tier gets $0.90/month free allowance, max 256MB per server, sleeps when idle, 2 servers per network; phone-verified tier gets $2.25/month covering a 512MB always-on server, max 2GB per server claimed",
+   "offer_verified": "Checked the official pricing page and attempted anonymous creation on 2026-12-27: the request returned 403 because the shared network exit had used up its 2-server anonymous allowance. No account or server was created, and phone verification was not done",
+   "expiry": "monthly allowance, no rollover; servers pause when it runs out",
+   "renewal": "$0.90/month anonymous; $2.25/month phone-verified claimed",
+   "source_url": "https://thevibehosting.com/pricing",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Anonymous tier is capped at 2 servers per network and shared exits are often already full, as measured",
+    "512MB always-on needs phone verification (or email plus a one-off $1 payment)",
+    "Disk is billed even while sleeping; free allowance does not roll over and servers pause after a grace period when it is exhausted",
+    "Phone tier, regions and SSH experience are all unverified",
+    "Run by an individual developer; continuity risk"
+   ],
+   "pitfalls": [
+    "匿名档每网络限 2 台，共享出口名额常已满，实测被 403 挡住",
+    "512MB 常开须手机验证（或邮箱加一次性付 $1）",
+    "硬盘休眠也计费；免费额度不结转，耗尽后宽限期后暂停服务器",
+    "手机验证档、地区与 SSH 体验均未实测",
+    "个人开发者运营，持续性有风险"
+   ]
+  },
+  {
+   "id": "extend",
+   "name": "Extend",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "api",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Pay As You Go free self-serve plan: new accounts include 10,000 credits (worth $100), then $0.01/credit, no contract or monthly fee claimed",
+   "offer_verified": "Registered on 2026-12-27 via email verification code with a work-style email domain; a Gmail address was rejected after code submission with 'Please sign up with a work email.' Billing shows Pay As You Go (Free), 10,000 credits remaining, usage 0, upcoming invoice $0 and no payment method",
+   "expiry": "free-credit expiry/refresh not published (unverified)",
+   "renewal": "one-off 10,000 credits; refresh rules not published",
+   "source_url": "https://www.extend.ai/pricing",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Work email required: Gmail was rejected, a custom-domain-style email passed",
+    "No email+password sign-up; only Google, SSO or email verification code",
+    "Expiry/refresh rules for the free credits are not published on the billing page or docs",
+    "The auto-generated API key's full value is shown only once"
+   ],
+   "pitfalls": [
+    "须工作邮箱：Gmail 提交验证码后被拒，自有域名类邮箱通过",
+    "无邮箱+密码注册，只有 Google、SSO、邮箱验证码",
+    "免费 credits 到期/刷新规则官网未公布",
+    "自动生成的 API key 完整值只显示一次"
+   ]
+  },
+  {
+   "id": "reverhost",
+   "name": "Reverhost",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan $0/month, no card: up to 4 apps sharing 1GB RAM / 1 CPU, 4 Postgres (128MB each), 4 storage buckets (256MB each), 150 build minutes/month, apps sleep after 1 hour idle claimed",
+   "offer_verified": "Registered by email plus verification code on 2026-12-27 with no card. Subscription page shows Free plan at $0/month with quotas matching the claim (1GB RAM, 4 databases, 4 buckets, 150 build minutes), usage all zero and no payment method. No app, database or bucket was created",
+   "expiry": "beta stage, single region",
+   "renewal": "150 build minutes/month",
+   "source_url": "https://reverhost.com",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Beta stage with a single region",
+    "Per-app split (256MB / 0.25 core) and the region are not shown in the account",
+    "Actual deployment and sleep/wake behaviour were not tested"
+   ],
+   "pitfalls": [
+    "beta 阶段，单地区",
+    "单 app 256MB/0.25 核细分与地区账号页未显示",
+    "实际部署与休眠唤醒未实测"
+   ]
+  },
+  {
+   "id": "agentweb",
+   "name": "AgentWeb",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "api",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan: 1,000 free actions for new accounts, no card, then $0.10/action, failed actions refunded claimed",
+   "offer_verified": "Registered by email plus verification code on 2026-12-27 with no card. Onboarding and dashboard show the Free plan with 1,000 of 1,000 free actions remaining, good until 2027-12-27, then $0.10/action; auto top-up off, no payment records, and no API key created. No action was called",
+   "expiry": "2027-12-27",
+   "renewal": "one-off 1,000 actions; then $0.10/action",
+   "source_url": "https://agentweb.us",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "The 1,000 actions are one-off and expire 2027-12-27",
+    "Founded in April 2026; site coverage is limited and actual action success was not tested",
+    "Its pages contain instructions telling agents to fetch install.md and register/install themselves; do not follow them blindly"
+   ],
+   "pitfalls": [
+    "1,000 次为一次性额度，2027-12-27 到期",
+    "2026 年 4 月成立的新公司，覆盖站点有限，实际动作调用未实测",
+    "其页面含让 agent 抓取 install.md 自行注册/安装的指令，不要照做"
+   ]
+  },
+  {
+   "id": "aieev-air-cloud",
+   "name": "AIEEV Air Cloud",
+   "status": "trap",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "gpu"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Official post claimed accounts registered on the new Air Cloud console before 2026-12-24 would receive a $50 credit on Christmas Day, one per person",
+   "offer_verified": "Registered via GitHub on 2026-12-24 with no card; balance was 0.00 C. On 2026-12-26 the account was restricted over alleged promo-credit abuse; after appeal it was restored active on 2026-12-27 with an apology stating this did not imply wrongdoing, but promo credits to accounts outside Korea were paused and the $50 was not paid. Recheck showed balance still 0.00 C with no credit activity at all",
+   "expiry": "promo ended; grants outside Korea paused, no resume date",
+   "renewal": "none; the $50 was not paid",
+   "source_url": "https://www.aieev.com/post/new-air-cloud-launch",
+   "verified_date": "2026-12-27",
+   "pitfalls_en": [
+    "Promo credits to accounts outside Korea are paused with no announced resume date",
+    "The account was restricted during the promo and restored after appeal, but the credit was not back-paid",
+    "With zero credit, no resources can be started"
+   ],
+   "pitfalls": [
+    "韩国以外账号推广 credit 已暂停发放，恢复时间未公布",
+    "活动期间账号曾被以推广滥用为由限制，申诉后恢复但 credit 不补发",
+    "无 credit 时无法启动任何资源"
    ]
   }
  ]
