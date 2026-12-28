@@ -4,13 +4,13 @@
 
 免費雲端 / GPU / AI API / 開發者工具額度，每條都分清楚「官網點講」同「帳戶實際到帳」，專記綁卡陷阱、地區限制、電話/實名門檻、到期同簽到規則。唔好淨係信宣傳，要睇實測。**呢個庫每日更新**：新平台核實完就加，過期嘅會標明保留，實際見到嘅變更會記入 CHANGELOG。呢個庫每日檢查一次，兩次檢查之間發生嘅金額或者規則變化可能漏咗，CHANGELOG 只記錄實際見到嘅變更，唔會估中間步驟。
 
-共 **78** 條 · 實測領到 50 · 陷阱 7 · 有門檻 17 · 已過期 4 · 更新於 2026-12-27
+共 **82** 條 · 實測領到 51 · 陷阱 7 · 有門檻 20 · 已過期 4 · 更新於 2026-12-28
 
 篩選站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 結構化數據：[`data/offers.json`](data/offers.json) · 變更記錄：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只記公開條款同實測結果，唔提供共享 key、批量註冊、多帳戶或者繞風控。額度隨時會變，領之前以官方頁面為準。
 
-## ✅ 實測領到（50）
+## ✅ 實測領到（51）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | **[Extend](https://www.extend.ai/pricing)** | API, 開發者工具 | Pay As You Go 免費檔新帳戶 10,000 credits（值 $100、之後 $0.01/credit），冇合約冇月費 | 2026-12-27 用工作電郵類域名經電郵驗證碼註冊成功；Gmail 提交驗證碼後被拒（Please sign up with a work email）。Billing 實測 Pay As You Go（Free）、餘額 10,000 credits、用量 0、待付發票 $0、冇付款方式 | 唔使 | free-credit expiry/refresh not published (unverified) · one-off 10,000 credits; refresh rules not published | 2026-12-27 | 要工作電郵：Gmail 提交驗證碼後被拒，自有域名類電郵通過；冇電郵+密碼註冊，只有 Google、SSO、電郵驗證碼；免費 credits 到期/刷新規則官網冇公布；自動生成嘅 API key 完整值只顯示一次 |
 | **[Reverhost](https://reverhost.com)** | 雲端, 開發者工具 | Free plan $0/月唔綁卡：最多 4 app 共享 1GB RAM/1 CPU、4 Postgres（128MB/個）、4 儲存桶（256MB/個）、每月 150 建置分鐘、閒置 1 小時休眠 | 2026-12-27 電郵註冊加驗證碼成功，冇綁卡。Subscription 頁實測 Free plan $0/月，配額 1GB RAM、4 資料庫、4 儲存桶、150 建置分鐘同宣稱一致，用量全部 0、冇付款方式。冇建 app/資料庫/儲存桶 | 唔使 | beta stage, single region · 150 build minutes/month | 2026-12-27 | beta 階段，單地區；單 app 256MB/0.25 核細分同地區帳戶頁冇顯示；實際部署同休眠喚醒未實測 |
 | **[AgentWeb](https://agentweb.us)** | API, 開發者工具 | Free plan 新帳戶 1,000 次免費動作、唔綁卡，之後 $0.10/次，失敗退款 | 2026-12-27 電郵註冊加驗證碼成功，冇綁卡。onboarding 同 Dashboard 實測 Free plan 免費動作剩 1,000/1,000、有效期至 2027-12-27、用完 $0.10/次，自動充值閂、冇付款記錄、API key 未建。冇調用任何動作 | 唔使 | 2027-12-27 · one-off 1,000 actions; then $0.10/action | 2026-12-27 | 1,000 次係一次性額度，2027-12-27 到期；2026 年 4 月成立嘅新公司，覆蓋站點有限，實際動作調用未實測；佢啲頁面有叫 agent 抓取 install.md 自行註冊/安裝嘅指令，唔好照做 |
+| **[Arka (BuildItOmi)](https://arka.builditomi.com/)** | ai-api | 宣稱註冊送 1,000,000 免費 tokens，唔使綁卡 | 2026-12-28 電郵註冊冇綁卡、冇付款方式，1,000,000 免費 tokens（輸入+輸出、唔重置、帳戶頁話唔過期）已到帳，playground 調用成功已用 12。模型 arka-1.2-max，OpenAI 相容 api.builditomi.com/v1，上下文 262,144 | 唔使 | account page says free tokens do not expire · none; one-time, does not reset | 2026-12-28 | 一次性額度，唔重置；單模型，冇獨立基準；主要語言係英語；key 只顯示一次；超額預付 $0.10/$0.40 每百萬 tokens |
 
 ## 🪤 陷阱避伏（講一套做一套）（7）
 
@@ -77,7 +78,7 @@
 | **[Inferaft](https://inferaft.com/pricing)** | LLM API | 每日 5M 免費 DeepSeek V4.1 Flash tokens，冇套餐免綁卡，至 2027-03-30 | 定價頁宣稱每日 5M tokens（輸入+輸出合併、00:00 UTC 重置、任意 5 小時上限 2M、並發 2），冇套餐免綁卡至 2027-03-30。2026-12-23 Google 註冊成功（新註冊只接受 Google，冇手機號/綁卡/證件驗證），但控制台明示免費名額已經俾先註冊帳號佔滿：Current plan No plan、餘額 $0.00、帳號入面冇免費額度顯示。冇綁卡冇訂閱、key 未新建。名額會唔會釋放未說明、未核實 | 唔使 | claimed until 2027-03-30; free slots full at check time | 2026-12-23 | 定價頁仲宣稱每日 5M 免綁卡，新註冊帳號實測名額已滿、No plan、餘額 $0；名額日後會唔會釋放、有冇排隊機制未說明，未核實；第三方網關，私人代碼唔好餵 |
 | **[AIEEV Air Cloud](https://www.aieev.com/post/new-air-cloud-launch)** | 雲端, GPU | 官方宣稱 2026-12-24 前喺新 Air Cloud 控制台註冊者，聖誕節獲 $50 credit，每人一份 | 2026-12-24 GitHub 註冊唔綁卡，餘額 0.00 C。12-26 帳戶被以推廣 credit 濫用為由限制；申訴後 12-27 恢復 active 並致歉、明講唔代表用戶有不當行為，但暫停向韓國以外帳戶發放推廣 credit、$50 唔補發。覆查餘額仍然 0.00 C、冇任何 credit 明細 | 唔使 | promo ended; grants outside Korea paused, no resume date · none; the $50 was not paid | 2026-12-27 | 韓國以外帳戶推廣 credit 已暫停發放，恢復時間冇公布；活動期間帳戶曾被以推廣濫用為由限制，申訴後恢復但 credit 唔補發；冇 credit 時無法啟動任何資源 |
 
-## 🚧 有門檻（綁卡/電話/實名/審核）（17）
+## 🚧 有門檻（綁卡/電話/實名/審核）（20）
 
 | 名稱 | 類別 | 官網宣稱 | 實測結果 | 綁卡 | 到期/刷新 | 核實 | 伏位 |
 |---|---|---|---|---|---|---|---|
@@ -98,6 +99,9 @@
 | **[Siteglade / NuboBot](https://siteglade.com/zh)** | 雲端, 開發者工具 | Starter 免費唔綁卡、credits 0：自帶 API key 或者連接 Codex、Claude Code、Antigravity、OpenCode；宣稱同時用 3 台電腦加 1 個機械人電郵 | 2026-12-26 至 27 電郵註冊並喺原生 App 實測：Starter US$0、冇付款方式、credits 0、頁面顯示 2027-01-26 重置。1 台沙箱實測 4 核/4GiB//workspace 4G（Debian 12、gVisor、root），專屬 bot 電郵設定成功，/workspace 跨沙箱重建仍然保留。自訂 bot 最多 1 個（另有預設 bot），各 bot 嘅 workspace/outputs 互不共享 | 唔使 | Starter ongoing claimed; credits reset shown 2027-01-26 · 0 credits; bring your own model or subscription | 2026-12-27 | 條款限制大陸/香港/澳門，香港網絡建立 bot 實測被擋，要原生 App 加支援地區網絡；credits 0 要自帶模型/訂閱；免費模型額度全站共用出口時有時冇，任務要排隊等空閒電腦；Antigravity 要付費 Google AI 訂閱，免費 Gemini 連唔到；gVisor 沙箱唔係完整 VM，冇 Docker/gcc；根目錄係臨時 overlay，只有 /workspace 跨沙箱持久，/mnt/outputs 同 /mnt/browser-profile 每沙箱清空；出口 IP 定位法國 Lauterbourg，唔係帖子宣稱嘅柏林；bot 電郵轉發未實測；最多新建 1 個自訂 bot（另有預設 NuboBot），同宣稱同時 3 台電腦嘅關係未核實；各 bot workspace 互不共享，共享係 Pro 功能；自動化任務同託管發布係 Standard 起（App 套餐頁）；禁止 proxy/VPN 用途 |
 | **[Altare](https://console.altare.gg/)** | 雲端 | Always Free：1 app/4GiB 記憶體/125% CPU/15GiB 硬碟、標準地區，另有物件儲存、KV 同 Postgres/MySQL/Valkey 各 1 個；免費 hosting 要手機 App 驗證或者購買解鎖 | 2026-12-27 電郵註冊唔綁卡：帳戶 Altare Free / Always Free，配額 1 app/4GiB/125% CPU/15GiB、冇付款方式。綁 Discord 首綁 50 Bolts 到帳、每日獎勵首領 13.33。手機驗證冇做，冇建立伺服器/應用 | 唔使 | Always Free claimed; free specs already shrank in Nov 2026 · daily Bolts reward; AFK earnings need phone link | 2026-12-27 | 免費 hosting 要手機 App 驗證或者購買解鎖，實際建立未實測；Discord OAuth 包 guilds.join 同 guilds.members.read，超出基本資料權限；免費檔規格已由 2026 年 11 月記錄縮減，可能再變；模板化 app/遊戲/bot 託管，唔係已確認嘅通用 VPS；每台只有 1 個端口，額外端口收費；可用地區同 SSH 未核實；帖子宣稱綁手機送 100 Bolts，官網冇呢個講法；AFK 收益要綁手機並保持分頁開啟 |
 | **[The Vibe Hosting](https://thevibehosting.com/pricing)** | 雲端, 開發者工具 | 按用量計費冇套餐：匿名檔每月 $0.90 額度/單台最高 256MB/閒置休眠/每網絡 2 台；手機驗證檔每月 $2.25 覆蓋 512MB 常開、單台最高 2GB | 2026-12-27 核實官網定價頁並匿名建立實測回 403，共享出口嘅匿名名額已滿（每網絡 2 台），冇建立帳戶或者伺服器，手機驗證冇做 | 唔使 | monthly allowance, no rollover; servers pause when it runs out · $0.90/month anonymous; $2.25/month phone-verified claimed | 2026-12-27 | 匿名檔每網絡限 2 台，共享出口名額成日已滿，實測被 403 擋住；512MB 常開要手機驗證（或者電郵加一次性付 $1）；硬碟休眠都計費；免費額度唔結轉，耗盡後寬限期後暫停伺服器；手機驗證檔、地區同 SSH 體驗全部未實測；個人開發者營運，持續性有風險 |
+| **[Freestyle](https://www.freestyle.sh/pricing)** | 雲端, 開發者工具 | 宣稱 Free 每月 200 vCPU 小時、400 GiB 小時記憶體、60,000 GiB 小時儲存、50GB 流量、10 台並發 VM，唔使綁卡 | 2026-12-28 GitHub 註冊冇綁卡、冇付款方式，帳戶額度啱啱係宣稱嘅一半（100 vCPU 小時、200 GiB 小時記憶體、30,000 GiB 小時儲存、25GB 流量、5 台 VM、5 個快照）。加卡做 $1 驗證（話會退款、可跳過、未實測）先翻倍到宣稱額度。未建 VM | 唔使 | monthly quota; reset date not shown in account · 每月刷新 | 2026-12-28 | 唔綁卡只有宣稱額度嘅一半；完整額度要 $1 卡驗證，退款未實測；預設 VM 4核/8GiB/32GiB，冇見自訂規格；免費檔冇持久 VM/快照，資源可因不活躍被回收；重置日期帳戶頁冇顯示；條款禁公開匿名代理/VPN 出口/頻寬轉售/挖礦；建 VM 實際可用性同出口未實測 |
+| **[Railway (free VM)](https://railway.com/free-vm)** | 雲端, 開發者工具 | 宣稱 ssh railway.new 免帳戶免綁卡開 2 vCPU / 2GB Linux VM：60 分鐘 build 窗口、24 小時內認領保留、每 IP 每日 3 台；認領後新帳戶 30 天 Trial 一次性 $5，之後 Free 每月 $5 唔結轉免綁卡 | 2026-12-28 本機共享出口兩次匿名 SSH 連接都被拒（Anonymous visitors are limited），未開到 VM。帳戶 Trial/Free 額度未註冊核實 | 唔使 | 60-minute build window; unclaimed VMs and files deleted after 24 hours · Trial one-time $5; Free $5/month, no rollover (claimed, untested) | 2026-12-28 | 匿名入口受 IP/區域容量限制，實測被拒；60 分鐘窗口唔係長期伺服器；未認領連檔案刪除；保留要註冊帳戶；Limited Trial 出網受限；VM 實際規格同 Trial/Free 到帳未實測 |
+| **[Weeny Cloud](https://weeny.cloud/free)** | 雲端, storage | 宣稱免費伺服器 1 vCPU / 1GB / 10GiB 磁碟 / 每月 50GB 出站，加 5GB S3，唔使綁卡；閒置 30 分鐘睡眠 | 2026-12-28 電郵註冊冇綁卡，S3 5GB 實測喺帳戶內；免費伺服器已滿要 waitlist（第 5,651 位、5,730 個帳戶等緊、冇確認開放日期），cardless trial 冇容量。2026-12-28 Boxing Day 放出 100 台，站點多次報錯，登入成功時已滿 | 唔使 | waitlist, no confirmed opening date · monthly outbound allowance (claimed); server not yet obtained | 2026-12-28 | 免費伺服器排隊中，冇開放日期；閒置 30 分鐘睡眠，掛唔住常駐服務；常開、自訂域名、直開埠係付費功能；AUP 禁 proxy/VPN 繞地域限制 |
 
 ## ⌛ 已過期 / 已閂（4）
 

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -1928,6 +1928,121 @@
     "韩国以外账号推广 credit 已暂停发放，恢复时间未公布",
     "活动期间账号曾被以推广滥用为由限制，申诉后恢复但 credit 不补发",
     "无 credit 时无法启动任何资源"
+   ]
+  },
+  {
+   "id": "freestyle",
+   "name": "Freestyle",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan claimed 200 vCPU-hours, 400 GiB-hours memory, 60,000 GiB-hours storage, 50GB bandwidth and 10 concurrent VMs per month, no card required",
+   "offer_verified": "Registered via GitHub on 2026-12-28 with no card and no payment method; the account showed exactly half the claimed quota (100 vCPU-hours, 200 GiB-hours memory, 30,000 GiB-hours storage, 25GB bandwidth, 5 VMs, 5 snapshots). Adding a card for a $1 verification (said to be refunded, skippable, not tested) doubles it to the claimed amount. No VM was created",
+   "expiry": "monthly quota; reset date not shown in account",
+   "renewal": "monthly",
+   "source_url": "https://www.freestyle.sh/pricing",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "Without a card you get half the claimed quota; the full amount needs a $1 card verification whose refund was not tested",
+    "Default VM is 4 vCPU / 8GiB / 32GiB with no custom sizing seen; free tier has no persistent VMs or snapshots and resources can be reclaimed for inactivity",
+    "Reset date not shown in the account; terms ban public anonymous proxies, VPN exits, bandwidth resale and mining",
+    "Actually creating a VM and its egress were not tested"
+   ],
+   "pitfalls": [
+    "免绑卡只有宣称额度的一半；完整额度须 $1 卡验证，退款未实测",
+    "默认 VM 4核/8GiB/32GiB，未见自定义规格；免费档无持久 VM/快照，资源可因不活跃回收",
+    "重置日期账号页未显示；条款禁公开匿名代理/VPN 出口/带宽转售/挖矿",
+    "建 VM 实际可用性与出口未实测"
+   ]
+  },
+  {
+   "id": "railway",
+   "name": "Railway (free VM)",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "ssh railway.new opens a 2 vCPU / 2GB Linux VM with no account and no card: 60-minute build window, claim within 24 hours to keep it, 3 per IP per day; claimed accounts get a 30-day Trial with one-time $5, then Free plan $5/month that does not roll over, no card",
+   "offer_verified": "On 2026-12-28 two anonymous SSH connections from a shared egress were both refused with \"Anonymous visitors are limited\"; no VM was opened. The account Trial/Free credits were not registered or tested",
+   "expiry": "60-minute build window; unclaimed VMs and files deleted after 24 hours",
+   "renewal": "Trial one-time $5; Free $5/month, no rollover (claimed, untested)",
+   "source_url": "https://railway.com/free-vm",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "The anonymous entry is limited by IP/region capacity and was refused in testing",
+    "The 60-minute window is not a long-running server; unclaimed VMs are deleted with their files",
+    "Keeping anything requires registering an account; Limited Trial has restricted outbound network",
+    "Actual VM specs and Trial/Free credit arrival were not tested"
+   ],
+   "pitfalls": [
+    "匿名入口受 IP/区域容量限制，实测被拒",
+    "60 分钟窗口不是长期服务器；未认领连文件删除",
+    "保留须注册账号；Limited Trial 出网受限",
+    "VM 实际规格与 Trial/Free 到账未实测"
+   ]
+  },
+  {
+   "id": "arka-builditomi",
+   "name": "Arka (BuildItOmi)",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "ai-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "1,000,000 free tokens on signup, no card",
+   "offer_verified": "Registered by email on 2026-12-28 with no card and no payment method; 1,000,000 free tokens (input+output, no reset, account page says they do not expire) were in the account, and a playground call succeeded using 12 tokens. Model arka-1.2-max, OpenAI-compatible api.builditomi.com/v1, 262,144 context",
+   "expiry": "account page says free tokens do not expire",
+   "renewal": "none; one-time, does not reset",
+   "source_url": "https://arka.builditomi.com/",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "One-time grant, does not reset",
+    "Single model with no independent benchmark",
+    "Primarily English",
+    "API key shown only once; overage is prepaid at $0.10/$0.40 per million tokens"
+   ],
+   "pitfalls": [
+    "一次性额度，不重置",
+    "单模型，无独立基准",
+    "主要语言为英语",
+    "key 只显示一次；超额预付 $0.10/$0.40 每百万 tokens"
+   ]
+  },
+  {
+   "id": "weeny-cloud",
+   "name": "Weeny Cloud",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "storage"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free server 1 vCPU / 1GB / 10GiB disk / 50GB outbound per month plus 5GB S3, no card; sleeps after 30 minutes idle",
+   "offer_verified": "Registered by email on 2026-12-28 with no card; 5GB S3 was present in the account, but free servers were full and required a waitlist (position 5,651, 5,730 accounts waiting, no confirmed opening date) and the cardless trial had no capacity. A Boxing Day drop of 100 servers on 2026-12-28 filled before login succeeded through repeated site errors",
+   "expiry": "waitlist, no confirmed opening date",
+   "renewal": "monthly outbound allowance (claimed); server not yet obtained",
+   "source_url": "https://weeny.cloud/free",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "Free server is waitlisted with no opening date",
+    "Sleeps after 30 minutes idle, cannot hold always-on services",
+    "Always-on, custom domains and direct ports are paid features",
+    "AUP bans proxy/VPN use to bypass regional restrictions"
+   ],
+   "pitfalls": [
+    "免费服务器排队中，无开放日期",
+    "闲置 30 分钟睡眠，挂不住常驻服务",
+    "常开、自定义域名、直开端口为付费功能",
+    "AUP 禁 proxy/VPN 绕地域限制"
    ]
   }
  ]

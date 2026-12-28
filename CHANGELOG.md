@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-28
+
+- 新增 Freestyle、Railway、Arka (BuildItOmi)、Weeny Cloud 四条（现 82 条：实测可领 51、陷阱 7、有门槛 20、已过期 4），四种语言同步。Freestyle（有门槛）：GitHub 注册免绑卡，账号额度正好是宣称一半（100 vCPU 小时/200 GiB 小时内存/30,000 GiB 小时存储/25GB/5 台），$1 卡验证（称退款、未实测）才翻倍，未建 VM。Railway（有门槛）：ssh railway.new 匿名 VM 两次连接均被拒（Anonymous visitors are limited），未开到 VM，Trial/Free 到账未实测。Arka（实测可领）：邮箱注册免绑卡，1,000,000 免费 tokens 到账（不重置、账号页称不过期），playground 调用成功。Weeny Cloud（有门槛）：S3 5GB 实测在账号内，免费服务器满员排队第 5,651 位无开放日期，Boxing Day 100 台放出时站点报错、登录成功已满。
+
 ## 2026-12-27
 
 - 新增 Junie Lite、Siteglade/NuboBot、Uppcoder Spark、Altare、The Vibe Hosting、Extend、Reverhost、AgentWeb、AIEEV Air Cloud 九条（现 78 条：实测可领 50、陷阱 7、有门槛 17、已过期 4），四种语言同步。Junie Lite（实测可领）：邮箱注册免绑卡，Junie CLI 首个请求成功、底层 gpt-6-luna 成本 0，仅限 Air/CLI 非通用 API，到期口径矛盾且地区名单不含香港/澳门/大陆。Siteglade/NuboBot（有门槛）：Starter 免费不绑卡但 credits 0 须自带模型，沙箱实测 4 核/4GiB、只有 /workspace 跨沙箱持久，香港被地区限制、须 App 加支持地区网络，自定义 bot 最多 1 个且 workspace 互不共享。Uppcoder Spark（实测可领）：邮箱注册激活，Billing €0/月无付款方式，1 stack/2GB/2GB/500 CPU 秒每天加每月 1,000 AI credits，未建 stack。Altare（有门槛）：Always Free 配额账号实测一致、绑 Discord 首绑 50 Bolts 到账，但免费 hosting 须手机验证、未实测创建。The Vibe Hosting（有门槛）：匿名创建实测 403、共享出口每网络 2 台名额已满，512MB 常开须手机验证。Extend（实测可领）：工作邮箱注册后 10,000 credits 到账、无付款方式，Gmail 被拒，到期规则未公布。Reverhost（实测可领）：Free plan 配额账号实测一致、无付款方式，beta 单地区、部署未实测。AgentWeb（实测可领）：1,000 次免费动作到账、有效期至 2027-12-27、无付款方式，实际调用未实测。AIEEV Air Cloud（陷阱）：宣称圣诞 $50 credit，注册后余额 0、账号曾被限制、申诉恢复后韩国以外暂停发放且不补发，复查余额仍 0。

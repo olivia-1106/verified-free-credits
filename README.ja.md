@@ -4,13 +4,13 @@
 
 無料のクラウド / GPU / AI API / 開発者ツール向けクレジットを、公式サイトの宣伝文句と、実際にアカウントへ付与された内容に分けて記録しています。カード登録の罠、地域制限、電話・本人確認の壁、有効期限とチェックインのルールまで含みます。**毎日更新しています**：新しい特典は確認でき次第追加し、終了したものも印を付けて残します。実際に確認した変更を CHANGELOG に記録します。このデータベースは1日1回確認するため、確認と確認の間に起きた金額やルールの変更を見逃す場合があります。CHANGELOG には実際に確認した変更のみを記録し、途中の経緯は推測しません。
 
-全 **78** 件 · 取得確認済み 50 · 罠 7 · 条件あり 17 · 終了 4 · 更新 2026-12-27
+全 **82** 件 · 取得確認済み 51 · 罠 7 · 条件あり 20 · 終了 4 · 更新 2026-12-28
 
 絞り込みサイト：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 構造化データ：[`data/offers.json`](data/offers.json) · 変更履歴：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 公開されている条件と実測結果のみを記録しています。キーの共有、大量登録、複数アカウント、リスク管理の回避は扱いません。特典は予告なく変わるため、取得前に公式ページをご確認ください。
 
-## ✅ 取得確認済み（50）
+## ✅ 取得確認済み（51）
 
 | 名前 | カテゴリ | 公式の宣伝 | 実測結果 | カード | 期限 / 更新 | 確認日 | 注意点 |
 |---|---|---|---|---|---|---|---|
@@ -64,6 +64,7 @@
 | **[Extend](https://www.extend.ai/pricing)** | API, 開発者ツール | Pay As You Go無料プランは新規アカウントに10,000 credits（$100相当）を含み、以降は$0.01/credit。契約も月額もなしと主張 | 2026-12-27に仕事用メール系ドメインでメール認証コード登録に成功。Gmailはコード送信後に拒否された（Please sign up with a work email）。BillingではPay As You Go（Free）、残高10,000 credits、使用量0、請求予定$0、支払い方法なしを実測 | 不要 | free-credit expiry/refresh not published (unverified) · one-off 10,000 credits; refresh rules not published | 2026-12-27 | 仕事用メールが必須。Gmailは拒否され、独自ドメイン系メールは通った；メール＋パスワード登録はなく、Google、SSO、メール認証コードのみ；無料creditsの期限/更新ルールは公式に未公表；自動生成されたAPIキーの完全な値は一度だけ表示される |
 | **[Reverhost](https://reverhost.com)** | クラウド, 開発者ツール | Freeプランは$0/月でカード不要。最大4 appで1GB RAM / 1 CPUを共有、Postgres 4つ（各128MB）、ストレージバケット4つ（各256MB）、月150ビルド分、アイドル1時間で休止と主張 | 2026-12-27にメール登録と認証コードで成功、カードなし。Subscription画面ではFreeプラン$0/月、枠は1GB RAM、データベース4、バケット4、150ビルド分で主張と一致し、使用量は全て0、支払い方法なし。app/データベース/バケットは未作成 | 不要 | beta stage, single region · 150 build minutes/month | 2026-12-27 | beta段階で単一リージョン；appごとの内訳（256MB / 0.25コア）とリージョンはアカウント画面に表示なし；実際のデプロイと休止/復帰は未テスト |
 | **[AgentWeb](https://agentweb.us)** | API, 開発者ツール | Freeプランは新規アカウントに無料アクション1,000回、カード不要、以降は$0.10/回、失敗時は返金と主張 | 2026-12-27にメール登録と認証コードで成功、カードなし。onboardingとDashboardではFreeプランの無料アクション残り1,000/1,000、期限2027-12-27、使い切ると$0.10/回、自動チャージはオフ、支払い記録なし、APIキーは未作成を実測。アクションは一度も呼んでいない | 不要 | 2027-12-27 · one-off 1,000 actions; then $0.10/action | 2026-12-27 | 1,000回は一度きりの枠で2027-12-27に期限切れ；2026年4月設立の新会社で対応サイトは限られ、実際のアクション呼び出しは未テスト；ページにはagentにinstall.mdを取得させて自ら登録/インストールさせる指示がある。鵜呑みにしないこと |
+| **[Arka (BuildItOmi)](https://arka.builditomi.com/)** | ai-api | 登録で1,000,000無料tokens、カード不要と主張 | 2026-12-28にメール登録、カードも支払い方法もなし。1,000,000無料tokens（入力+出力、リセットなし、アカウントページでは期限なしと表示）が付与され、playground呼び出し成功で12使用。モデルarka-1.2-max、OpenAI互換api.builditomi.com/v1、コンテキスト262,144 | 不要 | account page says free tokens do not expire · none; one-time, does not reset | 2026-12-28 | 一回限りでリセットなし；単一モデルで独立ベンチマークなし；主に英語；keyは一度だけ表示。超過分は前払い$0.10/$0.40/100万tokens |
 
 ## 🪤 罠（宣伝と実態が違う）（7）
 
@@ -77,7 +78,7 @@
 | **[Inferaft](https://inferaft.com/pricing)** | LLM API | DeepSeek V4.1 Flashを1日5M tokens無料、プラン・カード不要、2027-03-30まで | 料金ページは1日5M tokens（入力+出力合算、00:00 UTCリセット、任意の5時間で上限2M、同時実行2）をプラン・カード不要で2027-03-30までと主張する。2026-12-23にGoogleで登録できた（新規登録はGoogleのみ、電話番号・カード・本人確認なし）が、コンソールには無料枠が先行アカウントで埋まったと明示され、Current planはNo plan、残高$0.00、アカウント内に無料枠の表示はなかった。カードも購読もなく、APIキーは未作成。枠が再び開くかは未記載で未確認 | 不要 | claimed until 2027-03-30; free slots full at check time | 2026-12-23 | 料金ページは今も1日5M無料と宣伝するが、新規アカウントは無料枠満杯でNo plan・残高$0だった；枠が再び開くか、待機リストがあるかは未記載で未確認；第三者ゲートウェイのため、非公開コードを送らないこと |
 | **[AIEEV Air Cloud](https://www.aieev.com/post/new-air-cloud-launch)** | クラウド, GPU | 公式投稿では、2026-12-24までに新しいAir Cloudコンソールへ登録した人にクリスマスに$50 creditを1人1つ配ると主張 | 2026-12-24にGitHubで登録、カードなし、残高0.00 C。12-26にプロモcredit乱用を理由にアカウントが制限され、申立て後の12-27にactiveへ復旧して謝罪があり、不正行為を意味しないと明言されたが、韓国以外のアカウントへのプロモcredit配布は停止され、$50は補填されなかった。再確認でも残高は0.00 Cでcredit明細は一切なし | 不要 | promo ended; grants outside Korea paused, no resume date · none; the $50 was not paid | 2026-12-27 | 韓国以外のアカウントへのプロモcredit配布は停止中で、再開時期は未公表；キャンペーン中にアカウントが乱用を理由に制限され、申立てで復旧したがcreditは補填されなかった；creditがゼロではリソースを一切起動できない |
 
-## 🚧 条件あり（カード / 電話 / 本人確認 / 審査）（17）
+## 🚧 条件あり（カード / 電話 / 本人確認 / 審査）（20）
 
 | 名前 | カテゴリ | 公式の宣伝 | 実測結果 | カード | 期限 / 更新 | 確認日 | 注意点 |
 |---|---|---|---|---|---|---|---|
@@ -98,6 +99,9 @@
 | **[Siteglade / NuboBot](https://siteglade.com/zh)** | クラウド, 開発者ツール | Starterは無料でカード不要、credits 0。自分のAPIキーを持ち込むか、Codex、Claude Code、Antigravity、OpenCodeを接続。コンピュータ3台同時利用＋ロボットメール1つと主張 | 2026-12-26〜27にメール登録しネイティブアプリで実測：Starter US$0、支払い方法なし、credits 0、2027-01-26リセット表示。サンドボックス1台は4コア/4GiB//workspace 4G（Debian 12、gVisor、root）、専用botメールの設定に成功し、/workspaceはサンドボックス再作成後も残った。カスタムbotは最大1つ（デフォルトbotが別にある）で、各botのworkspace/outputsは共有されない | 不要 | Starter ongoing claimed; credits reset shown 2027-01-26 · 0 credits; bring your own model or subscription | 2026-12-27 | 規約で中国本土・香港・マカオを制限。香港のネットワークでbot作成がブロックされることを実測。ネイティブアプリと対応地域のネットワークが必要；credits 0のため自分のモデル/サブスクが必須。無料モデルの枠は全サンドボックス共通の出口で不安定、タスクは空きマシン待ちで並ぶ；Antigravityには有料のGoogle AIサブスクが必要で、無料Geminiは接続できない；gVisorサンドボックスで完全なVMではない。Docker/gccなし。ルートは一時overlayで、サンドボックスをまたいで残るのは/workspaceのみ。/mnt/outputsと/mnt/browser-profileは毎回消える；出口IPの位置はフランスのLauterbourgで、投稿が主張したベルリンではない。botメールの転送は未テスト；カスタムbotは最大1つ（デフォルトのNuboBotが別にある）。主張する同時3台との関係は未確認で、workspaceは共有されない（共有はPro機能）；自動化タスクとホスティング公開はStandardから（アプリのプラン画面）。proxy/VPN用途は禁止 |
 | **[Altare](https://console.altare.gg/)** | クラウド | Always Free：1 app、メモリ4GiB、125% CPU、ディスク15GiB、標準リージョン、オブジェクトストレージ、KV、Postgres/MySQL/Valkey各1つ。無料ホスティングはスマホアプリ認証か購入で解錠と主張 | 2026-12-27にメール登録、カードなし。アカウントはAltare Free / Always Freeで、枠は1 app/4GiB/125% CPU/15GiB、支払い方法なし。Discord連携で初回50 Bolts、デイリー報酬の初回13.33が付与された。スマホ認証はしておらず、サーバー/アプリは未作成 | 不要 | Always Free claimed; free specs already shrank in Nov 2026 · daily Bolts reward; AFK earnings need phone link | 2026-12-27 | 無料ホスティングはスマホアプリ認証か購入での解錠が必要で、実際の作成は未テスト；Discord OAuthにはguilds.joinとguilds.members.readが含まれ、基本プロフィール以上の権限；無料枠のスペックは2026年11月の記録から既に縮小しており、また変わる可能性がある；テンプレート型のapp/ゲーム/botホスティングで、汎用VPSとは未確認。1台あたり1ポートで追加ポートは有料；利用可能リージョンとSSHは未確認。スマホ連携で100 Boltsという投稿の主張は公式サイトにない；AFK収益にはスマホ連携とタブを開いたままにすることが必要 |
 | **[The Vibe Hosting](https://thevibehosting.com/pricing)** | クラウド, 開発者ツール | 従量課金でプランなし。匿名枠は月$0.90の無料枠、1台最大256MB、アイドルで休止、ネットワークごとに2台。スマホ認証枠は月$2.25で512MB常時稼働をまかない、1台最大2GBと主張 | 2026-12-27に公式料金ページを確認し匿名作成を試すと403。共有出口の匿名枠（ネットワークごとに2台）が埋まっていた。アカウントもサーバーも作成しておらず、スマホ認証もしていない | 不要 | monthly allowance, no rollover; servers pause when it runs out · $0.90/month anonymous; $2.25/month phone-verified claimed | 2026-12-27 | 匿名枠はネットワークごとに2台までで、共有出口は埋まっていることが多く、実測でも403で止められた；512MB常時稼働にはスマホ認証（またはメール＋一回払い$1）が必要；ディスクは休止中も課金。無料枠は繰り越せず、尽きると猶予期間の後にサーバーが止まる；スマホ認証枠、リージョン、SSHの使い勝手はすべて未確認；個人開発者の運営で継続性にリスクがある |
+| **[Freestyle](https://www.freestyle.sh/pricing)** | クラウド, 開発者ツール | Freeは月200 vCPU時間、400 GiB時間メモリ、60,000 GiB時間ストレージ、50GB転送量、同時10台VMでカード不要と主張 | 2026-12-28にGitHubで登録、カードも支払い方法もなし。アカウントの枠は主張のちょうど半分だった（100 vCPU時間、200 GiB時間メモリ、30,000 GiB時間ストレージ、25GB転送量、VM 5台、スナップショット5）。$1のカード認証（返金されると説明、スキップ可、未検証）で主張額まで倍増する。VMは未作成 | 不要 | monthly quota; reset date not shown in account · 毎月更新 | 2026-12-28 | カードなしでは主張額の半分のみ。満額には$1カード認証が必要で返金は未検証；デフォルトVMは4 vCPU/8GiB/32GiBでカスタム構成は見当たらず、無料枠に永続VM/スナップショットはなく、非アクティブで回収されうる；リセット日はアカウントに表示なし。規約は公開匿名プロキシ、VPN出口、帯域転売、マイニングを禁止；VM作成の実際の可否と出口は未検証 |
+| **[Railway (free VM)](https://railway.com/free-vm)** | クラウド, 開発者ツール | ssh railway.newでアカウントもカードもなしに2 vCPU / 2GB Linux VMを開けると主張：60分のbuildウィンドウ、24時間以内にclaimで保持、IPごとに1日3台。claim後は新規アカウント30日Trialで一時金$5、その後Free月$5（繰越なし、カード不要） | 2026-12-28に共有出口から匿名SSH接続を2回試み、いずれも「Anonymous visitors are limited」で拒否され、VMは開けなかった。アカウントのTrial/Free枠は未登録・未検証 | 不要 | 60-minute build window; unclaimed VMs and files deleted after 24 hours · Trial one-time $5; Free $5/month, no rollover (claimed, untested) | 2026-12-28 | 匿名入口はIP/リージョン容量で制限され、実測で拒否された；60分ウィンドウは常駐サーバーではない。未claimのVMはファイルごと削除；保持にはアカウント登録が必要。Limited Trialは外向き通信が制限される；VMの実スペックとTrial/Freeの付与は未検証 |
+| **[Weeny Cloud](https://weeny.cloud/free)** | クラウド, storage | 無料サーバー1 vCPU / 1GB / 10GiBディスク / 月50GBアウトバウンド＋5GB S3、カード不要と主張。30分アイドルでスリープ | 2026-12-28にメール登録、カードなし。S3 5GBはアカウント内に実在したが、無料サーバーは満員でwaitlist必須（5,651位、5,730アカウント待ち、開放日未確定）、カードなしtrialも容量なし。2026-12-28のBoxing Day 100台放出はサイトエラー続きで、ログイン成功時には満員だった | 不要 | waitlist, no confirmed opening date · monthly outbound allowance (claimed); server not yet obtained | 2026-12-28 | 無料サーバーはwaitlist中で開放日なし；30分アイドルでスリープし常駐サービスは維持できない；常時稼働、カスタムドメイン、直接ポートは有料機能；AUPは地域制限回避のproxy/VPNを禁止 |
 
 ## ⌛ 終了 / 閉鎖（4）
 
