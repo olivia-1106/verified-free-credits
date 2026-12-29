@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-29
+
+- 新增 CLōD、Keenable、Inola、treg、Epochal、Devsky 六条（现 88 条：实测可领 54、陷阱 7、有门槛 23、已过期 4），四种语言同步。CLōD（实测可领）：邮箱注册免绑卡，账号每日免费文本 50 次/图片 5 张/视频 3 条，免费视频仅 LTX 2.5。Keenable（实测可领）：Gmail 验证码注册免绑卡，每月 $400 免费额度全额到账（按 $4/1,000 次折算 100,000 次 search/fetch）、2027-01-28 重置。Inola（实测可领）：邮箱注册免绑卡，Cordon mini 每月 15.9M tokens、Decider mini 每月 47.6M tokens，非聊天模型。treg（有门槛）：邮箱验证码注册免绑卡、$1 + free 到账，但 350 次/天等上限只在官网、账号页未确认且未实测调用。Epochal（有门槛）：每月 $10 免费额度账号实测到账，维护者最高 $1,000 额度申请已提交待审核，香港直连被地区限制挡下。Devsky（有门槛）：邮箱注册免绑卡，免费 small 4 vCPU/8GB/30GB 巴黎，但排队第 6,187 位、闲置 30 分钟移除。
+
 ## 2026-12-28
 
 - 新增 Freestyle、Railway、Arka (BuildItOmi)、Weeny Cloud 四条（现 82 条：实测可领 51、陷阱 7、有门槛 20、已过期 4），四种语言同步。Freestyle（有门槛）：GitHub 注册免绑卡，账号额度正好是宣称一半（100 vCPU 小时/200 GiB 小时内存/30,000 GiB 小时存储/25GB/5 台），$1 卡验证（称退款、未实测）才翻倍，未建 VM。Railway（有门槛）：ssh railway.new 匿名 VM 两次连接均被拒（Anonymous visitors are limited），未开到 VM，Trial/Free 到账未实测。Arka（实测可领）：邮箱注册免绑卡，1,000,000 免费 tokens 到账（不重置、账号页称不过期），playground 调用成功。Weeny Cloud（有门槛）：S3 5GB 实测在账号内，免费服务器满员排队第 5,651 位无开放日期，Boxing Day 100 台放出时站点报错、登录成功已满。

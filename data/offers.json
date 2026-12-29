@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -2043,6 +2043,174 @@
     "闲置 30 分钟睡眠，挂不住常驻服务",
     "常开、自定义域名、直开端口为付费功能",
     "AUP 禁 proxy/VPN 绕地域限制"
+   ]
+  },
+  {
+   "id": "clod",
+   "name": "CLōD",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "ai-api",
+    "media"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Daily free 50 text requests / 200K tokens (8K in / 2K out per call), 5 images, 3 videos and 5 lifetime premium images, no card; hitting the limit errors instead of billing",
+   "offer_verified": "Registered by email on 2026-12-28 with no card, no payment method, no top-up and auto reload off, balance $0; account showed Free today: 50 text requests, 5 images, 3 videos. Free text models Trinity Mini, Gemma 4 31B IT and Qwen 3.5 9B; free images FLUX.1 Schnell and the Nano Banana series; free video only LTX 2.5, up to 10 seconds",
+   "expiry": "daily free allowance; reset time not stated",
+   "renewal": "daily",
+   "source_url": "https://clod.io/pricing",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "Watermark and reset time/timezone not stated on the page",
+    "Whether the 5 free images are shared across models or per model is not stated",
+    "Free model list can change; API key not created in the test",
+    "Paid use is prepaid from $5, some models carry a +5% routing fee, and auto reload exists as a switch"
+   ],
+   "pitfalls": [
+    "水印与重置时间/时区页面未说明",
+    "图片 5 次是共用还是每模型页面未说明",
+    "免费模型名单会变；实测未建 API key",
+    "付费 $5 起预付，部分模型 +5% 路由费，有 auto reload 开关"
+   ]
+  },
+  {
+   "id": "keenable",
+   "name": "Keenable",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "search",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "100,000 free search/fetch calls per month after registering and creating a key, no card, 10 RPS; keyless public pool 1,000 calls/hour per IP",
+   "offer_verified": "Registered on 2026-12-28 with a Gmail verification code, no card, no top-up, auto top-up off; account showed the full $400/month free allowance ($400 of $400 left, resets Jan 28, 2027, balance $0, 10 RPS, no card-unlock prompt). At $4 per 1,000 calls that is 100,000 search/fetch calls shared",
+   "expiry": "monthly allowance; tested account resets 2027-01-28",
+   "renewal": "monthly",
+   "source_url": "https://keenable.ai/pricing",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "Docs say disposable/privacy emails get only 1,000 calls/month until a card is saved; the tested Gmail account got the full amount",
+    "Overage returns 402 without auto-charging, but auto top-up can be switched on",
+    "API key not created in the test; free-tier policy can change"
+   ],
+   "pitfalls": [
+    "文档称一次性/隐私邮箱只给 1,000 次/月、存卡才解锁；实测 Gmail 拿到全额",
+    "超额返回 402 不自动扣，但 auto top-up 可开启",
+    "实测未建 API key；免费档政策可变"
+   ]
+  },
+  {
+   "id": "inola",
+   "name": "Inola",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "ai-api"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan with decision models Decider (classification/routing probability scores) and Cordon (prompt-injection detection), about 30,000 batch or 15,000 real-time documents per month, no card",
+   "offer_verified": "Registered by email on 2026-12-28 with no card, no top-up and no payment method, balance €0; Free plan showed Cordon mini 15.9M tokens/month and Decider mini 47.6M tokens/month, cycle 2026-12-28 to 2027-01-28, 60 req/min and 100,000 tokens/min per model",
+   "expiry": "monthly quota; tested cycle resets 2027-01-28",
+   "renewal": "monthly",
+   "source_url": "https://inola.ai/",
+   "verified_date": "2026-12-28",
+   "pitfalls_en": [
+    "Not chat models and not OpenAI-compatible; integrate separately via api.inola.ai/v1/infer",
+    "Default key's full value was not saved in the test; check or recreate it in the console",
+    "Resolver early access is not included in the free plan"
+   ],
+   "pitfalls": [
+    "非聊天模型、非 OpenAI 兼容，须单独接 api.inola.ai/v1/infer",
+    "默认 key 完整值实测未保存，要用须在 console 查看/新建",
+    "Resolver 早期访问未含在免费档"
+   ]
+  },
+  {
+   "id": "treg",
+   "name": "treg",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "api",
+    "search",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "350 free API calls per team per day (about 10,500/month, 50/hour cap, 30/day per tool, 200/day each for People and other categories, 200/day shared social pool), via a :free suffix, stops at the limit instead of billing, resets 00:00 UTC; new accounts also get $1, no card. Tools cover LinkedIn/people/company/email lookup, social search, Google SERP/Maps, SEO, ChatGPT/Gemini answer scraping and web search/fetch",
+   "offer_verified": "Registered on 2026-12-29 with an email verification code, no card, no top-up, auto top-up off, no phone or invite code asked; balance $1.00 + free with no payment methods. The account page only says free calls refill at midnight UTC with no rollover; it does not show the 350/day or other caps, the $1 expiry is not stated, and no API call was tested",
+   "expiry": "free calls refill 00:00 UTC daily (caps claimed); $1 expiry not stated",
+   "renewal": "daily",
+   "source_url": "https://treg.to/free",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Core caps (350/day etc.) are only on the website, not confirmed in the account, and no :free call was tested",
+    "The shared social pool can run dry during the day",
+    "Per-tool and per-category caps make real usable volume far below 10,500/month",
+    "$1 expiry not stated; calls without the :free suffix bill at standard rates"
+   ],
+   "pitfalls": [
+    "核心次数上限只在官网、账号页未确认，且未实测 :free 调用",
+    "社交共享池可能当天枯竭",
+    "单工具与分类上限使实际可用远低于 10,500/月",
+    "$1 到期未写明；不带 :free 后缀的调用按标准价收费"
+   ]
+  },
+  {
+   "id": "epochal",
+   "name": "Epochal",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "search",
+    "api",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "$10 free credit every month for everyone, no card; MCP 200 calls/day without an account (claimed). Maintainers of public OSI-licensed projects can apply via a read-only GitHub connection for up to $1,000 promotional credit valid 12 months, for Live Search/Fetch, Time Portal and Sandboxes, max 3 maintainers per repo",
+   "offer_verified": "Account tested on 2026-12-29: $10.00 monthly free credit present, refreshes 2027-01-29, no payment method, auto reload off, no API key created. A maintainer application for a public MIT project was submitted after GitHub read:user+read:org authorization (authorization page showed no write scope); maintainer credit not yet granted, pending review. Direct access from Hong Kong was blocked as US-only; registration and application were completed via a US egress",
+   "expiry": "$10 refreshes 2027-01-29 in the tested account; maintainer credit 12 months if granted (claimed)",
+   "renewal": "monthly",
+   "source_url": "https://epochal.com/open-source",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Direct access from Hong Kong is region-blocked; the page says US-only for now (a US egress could register and apply)",
+    "Maintainer credit needs review and the granted amount is not fixed",
+    "$10/month buys limited calls at rates like Live Search $5/1k; free Time Portal coverage is restricted",
+    "Overage is pay-as-you-go and needs a card with auto reload"
+   ],
+   "pitfalls": [
+    "香港直连被地区限制挡下，页面称目前仅美国可用（美国出口可完成注册申请）",
+    "维护者额度须审核，发放金额未定",
+    "$10/月按 Live Search $5/1k 等单价折算次数有限，Time Portal 免费覆盖受限",
+    "超额 pay-as-you-go 须绑卡开 auto reload"
+   ]
+  },
+  {
+   "id": "devsky",
+   "name": "Devsky",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud-vm"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free small VM, 4 vCPU / 8GB RAM / 30GB SSD in Paris, by email signup with no card",
+   "offer_verified": "Registered by email on 2026-12-29 with no card, no payment, no invoices and no payment methods; account showed the free small 4 vCPU/8GB/30GB in Paris but queue position 6,187 with 318 running, auto-start plus email notification when reached. Idle 30 minutes removes the VM and consumes the queue spot",
+   "expiry": "queue, no start date shown",
+   "renewal": "monthly credit amount not shown",
+   "source_url": "https://devsky.cloud/",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Queue is thousands deep (6,187 in the test)",
+    "Idle 30 minutes removes the VM and the queue spot is spent",
+    "SSH/root not tested (no VM yet); monthly credit amount not shown"
+   ],
+   "pitfalls": [
+    "排队数千位（实测第 6,187 位）",
+    "闲置 30 分钟移除且排队位置用掉",
+    "SSH/root 未实测（尚无 VM）；monthly credit 金额未显示"
    ]
   }
  ]
