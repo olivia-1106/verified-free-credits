@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-30
+
+- 新增 SnapDeploy、Runta、serv00、KmerHosting 四条（现 92 条：实测可领 55、陷阱 7、有门槛 26、已过期 4），四种语言同步。SnapDeploy（实测可领）：邮箱验证码注册免绑卡，Free Tier $0/forever、100.0 小时剩余、无付款方式，一键 Flask 示例容器实际 RUNNING 且公开 URL 返回页面；约 15 分钟睡眠仅浏览器唤醒、无持久磁盘、US East 单区，首月 free trial 措辞与 Small vCPU 口径冲突已标注。Runta（有门槛）：官网称每 organization 一次性 $50 trial credits 免绑卡，注册后工作区 HIGH DEMAND 排队，$50 是否到账等全部未核实。serv00（有门槛）：波兰非营利免费 FreeBSD 虚拟主机，申请已受理待人工审核，账号未开通、规格未实测，国家列表无 Hong Kong。KmerHosting（有门槛）：免费 LXC VPS 账号页规格与官网一致，但名额已满加入 waitlist，未开通、SSH 未实测。
+
 ## 2026-12-29
 
 - 新增 CLōD、Keenable、Inola、treg、Epochal、Devsky 六条（现 88 条：实测可领 54、陷阱 7、有门槛 23、已过期 4），四种语言同步。CLōD（实测可领）：邮箱注册免绑卡，账号每日免费文本 50 次/图片 5 张/视频 3 条，免费视频仅 LTX 2.5。Keenable（实测可领）：Gmail 验证码注册免绑卡，每月 $400 免费额度全额到账（按 $4/1,000 次折算 100,000 次 search/fetch）、2027-01-28 重置。Inola（实测可领）：邮箱注册免绑卡，Cordon mini 每月 15.9M tokens、Decider mini 每月 47.6M tokens，非聊天模型。treg（有门槛）：邮箱验证码注册免绑卡、$1 + free 到账，但 350 次/天等上限只在官网、账号页未确认且未实测调用。Epochal（有门槛）：每月 $10 免费额度账号实测到账，维护者最高 $1,000 额度申请已提交待审核，香港直连被地区限制挡下。Devsky（有门槛）：邮箱注册免绑卡，免费 small 4 vCPU/8GB/30GB 巴黎，但排队第 6,187 位、闲置 30 分钟移除。

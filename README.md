@@ -4,13 +4,13 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **88** 条 · 实测可领 54 · 陷阱 7 · 有门槛 23 · 已过期 4 · 更新于 2026-12-29
+共 **92** 条 · 实测可领 55 · 陷阱 7 · 有门槛 26 · 已过期 4 · 更新于 2026-12-30
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
 > 只记录公开条款与实测结论，不提供共享 key、批量注册、多账号或风控绕过。额度随时会变，领取前以官方页面为准。
 
-## ✅ 实测可领（54）
+## ✅ 实测可领（55）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -68,6 +68,7 @@
 | **[CLōD](https://clod.io/pricing)** | ai-api, media | 宣称每日免费文本 50 次/200K tokens（单次 8K 入/2K 出）、图片 5 张、视频 3 条、终身 5 张 premium 图，免绑卡，到限额报错不转付费 | 2026-12-28 邮箱注册没绑卡、无付款方式、未充值、auto reload 未开，余额 $0；账号显示 Free today：文本 50 次、图片 5 张、视频 3 条。免费文本模型 Trinity Mini、Gemma 4 31B IT、Qwen 3.5 9B；免费图片 FLUX.1 Schnell 与 Nano Banana 系列；免费视频仅 LTX 2.5（最长 10 秒） | 否 | daily free allowance; reset time not stated · 每日刷新 | 2026-12-28 | 水印与重置时间/时区页面未说明；图片 5 次是共用还是每模型页面未说明；免费模型名单会变；实测未建 API key；付费 $5 起预付，部分模型 +5% 路由费，有 auto reload 开关 |
 | **[Keenable](https://keenable.ai/pricing)** | 搜索, 开发者工具 | 宣称注册建 key 后每月 100,000 次免费 search/fetch，免绑卡、10 RPS；无 key 公共池每 IP 每小时 1,000 次 | 2026-12-28 用 Gmail 验证码注册没绑卡、未充值、auto top-up 关；账号实测每月 $400 免费额度全额（$400/$400 未用、2027-01-28 重置、余额 $0、10 RPS、无存卡解锁提示），按 $4/1,000 次换算为 100,000 次 search/fetch 共用 | 否 | monthly allowance; tested account resets 2027-01-28 · 每月刷新 | 2026-12-28 | 文档称一次性/隐私邮箱只给 1,000 次/月、存卡才解锁；实测 Gmail 拿到全额；超额返回 402 不自动扣，但 auto top-up 可开启；实测未建 API key；免费档政策可变 |
 | **[Inola](https://inola.ai/)** | ai-api | 宣称 Free 档含判断模型 Decider（分类/路由概率分）与 Cordon（prompt injection 检测），每月批处理约 30,000 份或实时约 15,000 份文档，免绑卡 | 2026-12-28 邮箱注册没绑卡、未充值、无付款方式，余额 €0；Free 档实测 Cordon mini 每月 15.9M tokens、Decider mini 每月 47.6M tokens，周期 2026-12-28 至 2027-01-28，每模型 60 req/min、100,000 tokens/min | 否 | monthly quota; tested cycle resets 2027-01-28 · 每月刷新 | 2026-12-28 | 非聊天模型、非 OpenAI 兼容，须单独接 api.inola.ai/v1/infer；默认 key 完整值实测未保存，要用须在 console 查看/新建；Resolver 早期访问未含在免费档 |
+| **[SnapDeploy](https://snapdeploy.dev/pricing)** | 云, 开发者工具 | 免费档最多 4 个容器，每容器 Small 512 MB RAM（vCPU 口径冲突见坑）、AWS Fargate ARM64，全账号共享 100 container-hours/月，睡眠不计；部署任意 12 小时 5 次、每日最多 10 次（失败也计），镜像上传上限 2 GB，免费 HTTPS 子域名，免绑卡 | 2026-12-29 邮箱验证码注册实测：没绑卡未付费未填手机号未连 GitHub，计划 Free Tier $0/forever，剩余 100.0 小时，无付款方式、无订阅、auto top-up 关；一键 Flask 示例容器实际部署 RUNNING 且公开 URL 返回页面（模板 1 小时自动停止） | 否 | $0/forever in account; first-month free-trial wording also shown (see pitfalls) · 100 container-hours/month, sleep not counted; exact refresh date not shown | 2026-12-29 | 约 15 分钟无流量睡眠，只有浏览器访问唤醒（60–90 秒，宣称），脚本/cron/webhook 不唤醒，睡眠计时未实测；无持久磁盘：唤醒/重启/重新部署重置文件系统；单区 AWS US East，无亚洲区；自定义域名与 WebSocket 须付费 Always-On；条款零容忍禁代理/隧道/VPN/SSH 跳板/Telegram bot；小时说明弹窗称首月 free trial，与 $0/forever 并存；Small vCPU 口径冲突：定价页 0.25 与账单页 0.5；刷新口径每月/每自然月/每 30 天账号日多处说法并存，确切刷新日账号页未显示 |
 
 ## 🪤 陷阱避坑（宣称与实测不符）（7）
 
@@ -81,7 +82,7 @@
 | **[Inferaft](https://inferaft.com/pricing)** | LLM API | 每日 5M 免费 DeepSeek V4.1 Flash tokens，无套餐免绑卡，至 2027-03-30 | 定价页宣称每日 5M tokens（输入+输出合并、00:00 UTC 重置、任意 5 小时上限 2M、并发 2），无套餐免绑卡至 2027-03-30。2026-12-23 Google 注册成功（新注册只接受 Google，无手机号/绑卡/证件验证），但控制台明示免费名额已被先注册账号占满：Current plan No plan、余额 $0.00、账号内无免费额度显示。没绑卡没订阅、key 未新建。名额是否释放未说明、未核实 | 否 | claimed until 2027-03-30; free slots full at check time | 2026-12-23 | 定价页仍宣称每日 5M 免绑卡，新注册账号实测名额已满、No plan、余额 $0；名额日后是否释放、有无排队机制未说明，未核实；第三方网关，私人代码勿喂 |
 | **[AIEEV Air Cloud](https://www.aieev.com/post/new-air-cloud-launch)** | 云, GPU | 官方宣称 2026-12-24 前在新 Air Cloud 控制台注册者，圣诞节获 $50 credit，每人一份 | 2026-12-24 GitHub 注册不绑卡，余额 0.00 C。12-26 账号被以推广 credit 滥用为由限制；申诉后 12-27 恢复 active 并致歉、明说不代表用户有不当行为，但暂停向韩国以外账号发放推广 credit、$50 不补发。复查余额仍 0.00 C、无任何 credit 明细 | 否 | promo ended; grants outside Korea paused, no resume date · none; the $50 was not paid | 2026-12-27 | 韩国以外账号推广 credit 已暂停发放，恢复时间未公布；活动期间账号曾被以推广滥用为由限制，申诉后恢复但 credit 不补发；无 credit 时无法启动任何资源 |
 
-## 🚧 有门槛（绑卡/电话/实名/审核）（23）
+## 🚧 有门槛（绑卡/电话/实名/审核）（26）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -108,6 +109,9 @@
 | **[treg](https://treg.to/free)** | API, 搜索, 开发者工具 | 宣称每 team 每天 350 次免费 API 调用（约 10,500/月、每小时上限 50、单工具 30/天、People 与其他分类各 200/天、社交类共享池 200/天），接口加 :free 后缀、到限停不转付费、00:00 UTC 重置；新账号另送 $1，免绑卡。工具覆盖 LinkedIn/人物/公司/邮箱查找、社交搜索、Google SERP/Maps、SEO、ChatGPT/Gemini 答案抓取、网页搜索/抓取 | 2026-12-29 邮箱验证码注册没绑卡、未充值、auto top-up 关，未要求手机/邀请码；余额 $1.00 + free、无付款方式。账号页只写免费次数每日 UTC 午夜重置不累积，未显示 350/天等具体上限，$1 到期未写明，未实测 API 调用 | 否 | free calls refill 00:00 UTC daily (caps claimed); $1 expiry not stated · 每日刷新 | 2026-12-29 | 核心次数上限只在官网、账号页未确认，且未实测 :free 调用；社交共享池可能当天枯竭；单工具与分类上限使实际可用远低于 10,500/月；$1 到期未写明；不带 :free 后缀的调用按标准价收费 |
 | **[Epochal](https://epochal.com/open-source)** | 搜索, API, 开发者工具 | 宣称所有人每月 $10 免费额度免绑卡；MCP 每天 200 次免账号（官网宣称）。公开 OSI 许可项目维护者经 GitHub 只读连接申请审核，最高 $1,000 推广额度、12 个月有效，用于 Live Search/Fetch、Time Portal、Sandboxes，每仓库最多 3 名维护者 | 2026-12-29 账号实测每月 $10.00 免费额度到账、2027-01-29 刷新、无付款方式、auto reload 关、未建 API key；以公开 MIT 项目提交维护者申请，GitHub 授权页实测 read:user+read:org、无写权限，维护者额度未发放、待审核。香港直连被地区限制挡下（称仅美国可用），经美国出口完成注册申请 | 否 | $10 refreshes 2027-01-29 in the tested account; maintainer credit 12 months if granted (claimed) · 每月刷新 | 2026-12-29 | 香港直连被地区限制挡下，页面称目前仅美国可用（美国出口可完成注册申请）；维护者额度须审核，发放金额未定；$10/月按 Live Search $5/1k 等单价折算次数有限，Time Portal 免费覆盖受限；超额 pay-as-you-go 须绑卡开 auto reload |
 | **[Devsky](https://devsky.cloud/)** | cloud-vm | 宣称邮箱注册免绑卡得免费 small VM：4 vCPU/8GB RAM/30GB SSD，巴黎 | 2026-12-29 邮箱注册没绑卡、未付费、无发票无付款方式；账号实测免费 small 4 vCPU/8GB/30GB 巴黎，但排队第 6,187 位（318 台运行中），轮到自动启动加邮件通知；闲置 30 分钟移除且排队位置用掉 | 否 | queue, no start date shown · monthly credit amount not shown | 2026-12-29 | 排队数千位（实测第 6,187 位）；闲置 30 分钟移除且排队位置用掉；SSH/root 未实测（尚无 VM）；monthly credit 金额未显示 |
+| **[Runta](https://runta.com/pricing/)** | 云, 开发者工具 | 每 organization 一次性 $50 trial credits、免绑卡可启动 runtime、只抵按量用量不能买 $30/$50 月付套餐、无套餐预付按量无月最低消费（手动充值最低 $5）、试用合计上限 32 vCPU/64 GiB、官网未写到期日 | 2026-12-29 邮箱验证码注册实测：没绑卡未付费未填手机号，onboarding 完成后工作区因 HIGH DEMAND 排队 Queued、称就绪后邮件通知，$50 是否到账/到期/付款方式/单价/runtime 全部未核实 | 否 | $50 one-time, no expiry date published; not yet verified in account · one-time, does not refresh | 2026-12-29 | 注册后工作区容量排队，额度未进账号实测；一次性不刷新，到期未公布；模型费用不含，须自备模型账号/key；egress 白名单受控，不能当中继；按量单价当前定价页未显示（第三方旧口径 $0.0504/vCPU-时+$0.0162/GiB-时须账号复核）；余额归零停用量与条款余额转负停账号收利息口径并存；条款禁挖矿与滥用试用额度 |
+| **[serv00](https://www.serv00.com/)** | 云, 开发者工具 | 波兰 ADMIN.NET.PL 非营利免费虚拟主机（FreeBSD、无 root、非 VPS），官网宣称 3 GB SSD、512 MB RAM、15 个系统进程、流量不限、100 个网站、MySQL ×10 + PostgreSQL ×3 + MongoDB ×3、3 个 TCP/UDP 端口、SSH + DevilWEB 面板、cron、免费子域名 login.serv00.net、可绑自有域名、每日备份保留 7 天、无广告，服务器在欧盟，条款写明站上所有服务免费 | 2026-12-29 邮箱申请实测：表单只要姓名/用户名/邮箱/国家/知识验证题，没绑卡未付费未填手机号，页面确认受理并等待人工审核（通常数小时至 72 小时），账号未开通、规格未进账号实测 | 否 | manual review pending; 90 days without panel/SSH login deletes the account (terms) · free hosting, no renewal stated; log in at least every 90 days (terms) | 2026-12-29 | 人工审核且名额有限，满员关注册；注册国家列表无 Hong Kong（须选其他国家）；90 天不登录面板或 SSH 自动删号，数据不可恢复；一人一号，可无理由封号；条款禁代理/VPN/隧道/Alist/Nezha，只限网站/邮件/仓库用途；FreeBSD 非 Linux，无 SLA，支持只有论坛；账号与 serv00.net 域名属 serv00，不得转售 |
+| **[KmerHosting](https://kmerhosting.com/services/free-vps)** | 云, 开发者工具 | 喀麦隆运营、法国服务器的免费 LXC VPS，$0 永久免费免绑卡，1 vCPU、256 MB RAM、3 GB 磁盘、每月 3 GB 流量（超量限速）、200 Mbit/s、root + SSH、无快照，共享 IPv4 给 1 个 SSH TCP 端口 + 同号 UDP、自有域名 HTTPS，文档明写个人 WireGuard 可用 | 2026-12-29 邮箱注册实测：国家可选 Hong Kong、电话选填，没绑卡未付费；账号页规格与官网一致，但 Free VPS 名额已满、已加入 waitlist（无排名/预计等待，称可用时邮件通知），未开通、SSH 未实测 | 否 | waitlist, no opening date; use at least every 30 days once provisioned (terms) · 3 GB traffic/month (claimed); 30 days unused stops it, 60 days deletes data | 2026-12-29 | 名额有限满员 waitlist，开通须申请审批；每 30 天至少使用一次（开门户页/终端或 SSH，拷文件不算），30 天停机、60 天连数据删除；每月仅 3 GB 流量；共享 IPv4，无独立 IP；仅个人用途，商业须付费；禁挖矿/垃圾邮件/攻击/钓鱼；运营方在喀麦隆，具体法律实体公开页未明 |
 
 ## ⌛ 已过期 / 已关闭（4）
 

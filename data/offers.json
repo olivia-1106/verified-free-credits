@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -2211,6 +2211,148 @@
     "排队数千位（实测第 6,187 位）",
     "闲置 30 分钟移除且排队位置用掉",
     "SSH/root 未实测（尚无 VM）；monthly credit 金额未显示"
+   ]
+  },
+  {
+   "id": "snapdeploy",
+   "name": "SnapDeploy",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free tier: up to 4 containers, each Small 512 MB RAM (vCPU figure conflicts, see pitfalls) on AWS Fargate ARM64, sharing 100 container-hours/month per account (sleep does not count); 5 deploys per any 12 hours, max 10/day including failures, image upload up to 2 GB, free HTTPS subdomain, no card",
+   "offer_verified": "Registered on 2026-12-29 with an email verification code, no card, no payment, no phone number, no GitHub connection; plan Free Tier $0/forever, 100.0 hours remaining, no payment method, no subscription, auto top-up off. A one-click Flask example container actually deployed, reached RUNNING and its public URL returned the page (template auto-stops after 1 hour)",
+   "expiry": "$0/forever in account; first-month free-trial wording also shown (see pitfalls)",
+   "renewal": "100 container-hours/month, sleep not counted; exact refresh date not shown",
+   "source_url": "https://snapdeploy.dev/pricing",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Sleeps after about 15 minutes without traffic; only a browser visit wakes it (60-90s, claimed), scripts/cron/webhooks do not, and sleep timing was not tested",
+    "No persistent disk: filesystem resets on wake, restart or redeploy",
+    "Single region AWS US East, no Asia region",
+    "Custom domains and WebSocket need paid Always-On",
+    "Terms zero-tolerance ban proxy/tunnel/VPN/SSH jump host/Telegram bots",
+    "Hours dialog calls the first month a free trial, alongside $0/forever",
+    "Small vCPU conflicts: 0.25 on the pricing page vs 0.5 on the billing page",
+    "Refresh wording conflicts (monthly / calendar month / every 30 days from account date); exact refresh date not shown in account"
+   ],
+   "pitfalls": [
+    "约 15 分钟无流量睡眠，只有浏览器访问唤醒（60–90 秒，宣称），脚本/cron/webhook 不唤醒，睡眠计时未实测",
+    "无持久磁盘：唤醒/重启/重新部署重置文件系统",
+    "单区 AWS US East，无亚洲区",
+    "自定义域名与 WebSocket 须付费 Always-On",
+    "条款零容忍禁代理/隧道/VPN/SSH 跳板/Telegram bot",
+    "小时说明弹窗称首月 free trial，与 $0/forever 并存",
+    "Small vCPU 口径冲突：定价页 0.25 与账单页 0.5",
+    "刷新口径每月/每自然月/每 30 天账号日多处说法并存，确切刷新日账号页未显示"
+   ]
+  },
+  {
+   "id": "runta",
+   "name": "Runta",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "One-time $50 trial credits per organization, no card needed to start a runtime; credits only offset pay-as-you-go usage and cannot buy the $30/$50 monthly plans; no plan means prepaid usage with no monthly minimum (manual top-up minimum $5); trial cap 32 vCPU / 64 GiB total; no expiry date published",
+   "offer_verified": "Registered on 2026-12-29 with an email verification code, no card, no payment, no phone number; after onboarding the workspace was Queued due to HIGH DEMAND, with email notification promised when ready. Whether the $50 arrived, its expiry, payment methods, unit prices and any runtime are all unverified",
+   "expiry": "$50 one-time, no expiry date published; not yet verified in account",
+   "renewal": "one-time, does not refresh",
+   "source_url": "https://runta.com/pricing/",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Workspace capacity is queued after signup; credit not verified in the account",
+    "One-time, does not refresh, expiry not published",
+    "Model costs not included; bring your own model account/key",
+    "Egress is allowlist-controlled; cannot be used as a relay",
+    "Pay-as-you-go unit prices not shown on the current pricing page (third-party older figures $0.0504/vCPU-hour + $0.0162/GiB-hour need account re-check)",
+    "Balance-zero usage stop vs terms saying a negative balance stops the account with interest: both wordings coexist",
+    "Terms ban mining and abusing trial credits"
+   ],
+   "pitfalls": [
+    "注册后工作区容量排队，额度未进账号实测",
+    "一次性不刷新，到期未公布",
+    "模型费用不含，须自备模型账号/key",
+    "egress 白名单受控，不能当中继",
+    "按量单价当前定价页未显示（第三方旧口径 $0.0504/vCPU-时+$0.0162/GiB-时须账号复核）",
+    "余额归零停用量与条款余额转负停账号收利息口径并存",
+    "条款禁挖矿与滥用试用额度"
+   ]
+  },
+  {
+   "id": "serv00",
+   "name": "serv00",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Polish ADMIN.NET.PL non-profit free virtual hosting (FreeBSD, no root, not a VPS): claimed 3 GB SSD, 512 MB RAM, 15 system processes, unlimited traffic, 100 websites, MySQL x10 + PostgreSQL x3 + MongoDB x3, 3 TCP/UDP ports, SSH + DevilWEB panel, cron, free login.serv00.net subdomain, own domains allowed, daily backups kept 7 days, no ads, servers in the EU; terms say all services on the site are free",
+   "offer_verified": "Applied by email on 2026-12-29: the form asked only name/username/email/country/knowledge question, no card, no payment, no phone; the page confirmed receipt pending manual review (usually hours to 72 hours). Account not yet opened, specs not verified in account",
+   "expiry": "manual review pending; 90 days without panel/SSH login deletes the account (terms)",
+   "renewal": "free hosting, no renewal stated; log in at least every 90 days (terms)",
+   "source_url": "https://www.serv00.com/",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Manual review, limited slots, registration closes when full",
+    "Country list has no Hong Kong (another country must be selected)",
+    "90 days without DevilWEB or SSH login auto-deletes the account, data unrecoverable",
+    "One account per person; may be banned without reason",
+    "Terms ban proxy/VPN/tunnel/Alist/Nezha; website/email/repository use only",
+    "FreeBSD, not Linux; no SLA, forum-only support",
+    "Account and serv00.net domain belong to serv00, may not be resold"
+   ],
+   "pitfalls": [
+    "人工审核且名额有限，满员关注册",
+    "注册国家列表无 Hong Kong（须选其他国家）",
+    "90 天不登录面板或 SSH 自动删号，数据不可恢复",
+    "一人一号，可无理由封号",
+    "条款禁代理/VPN/隧道/Alist/Nezha，只限网站/邮件/仓库用途",
+    "FreeBSD 非 Linux，无 SLA，支持只有论坛",
+    "账号与 serv00.net 域名属 serv00，不得转售"
+   ]
+  },
+  {
+   "id": "kmerhosting",
+   "name": "KmerHosting",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free LXC VPS run from Cameroon with servers in France: $0 permanently free, no card, 1 vCPU, 256 MB RAM, 3 GB disk, 3 GB traffic/month (throttled beyond), 200 Mbit/s, root + SSH, no snapshots, shared IPv4 with 1 SSH TCP port + same-number UDP, own-domain HTTPS; docs say personal WireGuard works",
+   "offer_verified": "Registered by email on 2026-12-29: Hong Kong selectable as country, phone optional, no card, no payment; account page specs matched the website, but free VPS slots were full and the account joined the waitlist (no rank or estimated wait, email promised when available). Not yet provisioned, SSH not tested",
+   "expiry": "waitlist, no opening date; use at least every 30 days once provisioned (terms)",
+   "renewal": "3 GB traffic/month (claimed); 30 days unused stops it, 60 days deletes data",
+   "source_url": "https://kmerhosting.com/services/free-vps",
+   "verified_date": "2026-12-29",
+   "pitfalls_en": [
+    "Limited slots, full means waitlist, provisioning needs application approval",
+    "Must be used at least every 30 days (portal page/terminal or SSH; copying files does not count); 30 days stops it, 60 days deletes data",
+    "Only 3 GB traffic per month",
+    "Shared IPv4, no dedicated IP",
+    "Personal use only; commercial use needs a paid plan",
+    "Mining/spam/attacks/phishing banned",
+    "Operator is in Cameroon; exact legal entity not stated on public pages"
+   ],
+   "pitfalls": [
+    "名额有限满员 waitlist，开通须申请审批",
+    "每 30 天至少使用一次（开门户页/终端或 SSH，拷文件不算），30 天停机、60 天连数据删除",
+    "每月仅 3 GB 流量",
+    "共享 IPv4，无独立 IP",
+    "仅个人用途，商业须付费",
+    "禁挖矿/垃圾邮件/攻击/钓鱼",
+    "运营方在喀麦隆，具体法律实体公开页未明"
    ]
   }
  ]
