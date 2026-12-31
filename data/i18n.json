@@ -53,7 +53,7 @@
    "免费档有每周 GPU 配额（实测约 30 小时/周）和 TPU 配额；只有部分比赛/TPU 要身份验证"
   ],
   "google-vids": [
-   "2027-01-31 前最多免费生成 25 条 AI 视频",
+   "2027-01-31 前最多免费生成 25 条 AI 视频（个人 Google 与 Workspace 账号，此前每月 4 条）",
    "账号生成前显示 AI 视频额度还剩 250 秒，生成 1 条 3 秒 720p 视频后剩 247 秒；全程没要求绑卡、付款或升级。实测账号带 Google AI Plus，官方限额表里 AI Plus 与免费个人账号同为 60 秒/月，250 秒高于常规套餐限额；无套餐免费账号未单独实测",
    [
     "额度按秒扣，不是按条：250 秒按默认 10 秒一条正好 25 条，选短一点能多生成几条、选长一点就少几条",
@@ -449,7 +449,7 @@
    ]
   ],
   "junie-lite": [
-   "每个 JetBrains 账号自动包含的免费模型层，免绑卡、无公开配额、首次请求开通，仅限 JetBrains Air/Junie CLI、非通用 API",
+   "每个 JetBrains 账号自动包含的免费模型层，免绑卡、无公开配额、首次请求开通，仅限 JetBrains Air/Junie CLI、非通用 API；宣称日常使用近乎无限",
    "2026-12-26 邮箱注册 JetBrains 账号（国家 Hong Kong），无绑卡无订阅。Junie CLI 26.12.2 授权后默认模型即 Junie Lite，首个测试请求成功，日志确认底层 junie-lite/gpt-6-luna、成本 0。账号页未显示已启用的 AI Free/Junie 权益，只列付费 AI Pro/Ultimate",
    [
     "到期口径矛盾：文档称常驻免费层，首页小字称至 2026-12-31，该日期后待复核",
@@ -692,6 +692,29 @@
     "禁挖矿/垃圾邮件/攻击/钓鱼",
     "运营方在喀麦隆，具体法律实体公开页未明"
    ]
+  ],
+  "coderabbit": [
+   "Individual Developer（限个人 GitHub 账户）：一名开发者每月 50 Carrot credits（$50），Essentials/Advanced 共用同一余额，覆盖 Review、Verify、Deep Scan 与 CodeRabbit Agent；未用完过期不结转；公开仓库审查不扣额度",
+   "2026-12-30 GitHub 登录注册实测：没绑卡，计划 Individual Developer/Essentials，余额 50/50 Carrot credits、用量 0，2027-01-30 23:40 重置（页面未标时区），付款方式 0 个，付费用量与多开发者覆盖均未启用、超出额度暂停；GitHub App 只授权一个公开仓库试点",
+   [
+    "只覆盖个人仓库第一个合格私有 PR 的作者；他人开 PR 或贡献一个 commit，该 PR 即被跳过",
+    "启用多开发者付费覆盖会终止每月免费额度，不要误开",
+    "Essentials 每 25 个文件 1 Carrot，每次 re-review 单独计费",
+    "GitHub App 对所选仓库要求 code/pull requests/issues/workflows 读写权限，建议只选指定仓库",
+    "官方称客户代码不用于训练，但开源项目为例外，官方明说用 OSS 训练其系统",
+    "review caching 与 Knowledge Base 会存储数据，Knowledge Base 可用 knowledge_base.opt_out 退出",
+    "onboarding 按钮名为 Begin Free Trial，与 FAQ「no trial needed」口径不一致"
+   ]
+  ],
+  "steel": [
+   "Launch $0/月，一次性 $30 credits，官方明说不需信用卡，到账后 90 天过期；10 并发浏览器会话、单会话最长 1 小时、60 请求/分钟、最多 3 seats、数据保留 7 天。浏览器 $0.10/小时按秒计、代理带宽 $10/GB、CAPTCHA $3/1,000、/scrape $5/1,000 另加会话时长；预付制，余额归零拒绝新会话",
+   "2026-12-31 邮箱链接注册实测：没绑卡未充值，计划 Launch，余额 $30.00（Included $30/$30、Purchased $0），无付款方式，auto top-up 未开启；账号页未显示到期日",
+   [
+    "一次性额度官方称 90 天过期，账号页不显示到期日",
+    "Steel 代理、CAPTCHA solving 与 Stealth Browser 须先充值至少 $10 付费 credits 验证账号，免费额度不算",
+    "auto top-up 可选，须保持关闭",
+    "官方文档引导 agent 读取 install.md 自行安装 CLI/skill，安装前先审查"
+   ]
   ]
  },
  "zht": {
@@ -790,7 +813,7 @@
    ]
   ],
   "google-vids": [
-   "2027-01-31 前最多免費生成 25 條 AI 影片",
+   "2027-01-31 前最多免費生成 25 條 AI 影片（個人 Google 同 Workspace 帳戶，之前每月 4 條）",
    "帳戶生成前顯示 AI 影片額度仲剩 250 秒，生成 1 條 3 秒 720p 影片之後剩 247 秒；全程冇要求綁卡、付款或者升級。實測帳戶有 Google AI Plus，官方限額表入面 AI Plus 同免費個人帳戶都係 60 秒/月，250 秒高過常規套餐限額；冇套餐嘅免費帳戶未有另外實測",
    [
     "額度按秒扣，唔係按條：250 秒用預設 10 秒一條啱啱好 25 條，揀短啲可以生成多幾條、揀長啲就少幾條",
@@ -1267,7 +1290,7 @@
    ]
   ],
   "junie-lite": [
-   "每個 JetBrains 帳戶自動包埋嘅免費模型層，免綁卡、冇公開配額、首次請求開通，只限 JetBrains Air/Junie CLI、唔係通用 API",
+   "每個 JetBrains 帳戶自動包埋嘅免費模型層，免綁卡、冇公開配額、首次請求開通，只限 JetBrains Air/Junie CLI、唔係通用 API；宣稱日常使用近乎無限",
    "2026-12-26 電郵註冊 JetBrains 帳戶（國家 Hong Kong），冇綁卡冇訂閱。Junie CLI 26.12.2 授權後預設模型就係 Junie Lite，第一個測試請求成功，日誌確認底層 junie-lite/gpt-6-luna、成本 0。帳戶頁冇顯示已啟用嘅 AI Free/Junie 權益，只列付費 AI Pro/Ultimate",
    [
     "到期口徑矛盾：文件稱常駐免費層，首頁細字稱至 2026-12-31，嗰日之後要覆核",
@@ -1510,6 +1533,29 @@
     "禁挖礦/垃圾電郵/攻擊/釣魚",
     "營運方喺喀麥隆，具體法律實體公開頁未明"
    ]
+  ],
+  "coderabbit": [
+   "Individual Developer（限個人 GitHub 帳戶）：一名開發者每月 50 Carrot credits（$50），Essentials/Advanced 共用同一餘額，覆蓋 Review、Verify、Deep Scan 同 CodeRabbit Agent；未用完過期唔結轉；公開倉庫審查唔扣額度",
+   "2026-12-30 用 GitHub 登入註冊實測：冇綁卡，計劃 Individual Developer/Essentials，餘額 50/50 Carrot credits、用量 0，2027-01-30 23:40 重置（頁面冇標時區），付款方式 0 個，付費用量同多開發者覆蓋都冇啟用、超出額度會暫停；GitHub App 只授權一個公開倉庫試點",
+   [
+    "只覆蓋個人倉庫第一個合格私有 PR 嘅作者；他人開 PR 或者貢獻一個 commit，嗰個 PR 就會被跳過",
+    "啟用多開發者付費覆蓋會終止每月免費額度，唔好誤開",
+    "Essentials 每 25 個檔案 1 Carrot，每次 re-review 單獨計費",
+    "GitHub App 對所選倉庫要求 code/pull requests/issues/workflows 讀寫權限，建議只揀指定倉庫",
+    "官方話客戶代碼唔用嚟訓練，但開源項目係例外，官方明說用 OSS 訓練其系統",
+    "review caching 同 Knowledge Base 會儲存數據，Knowledge Base 可以用 knowledge_base.opt_out 退出",
+    "onboarding 按鈕叫 Begin Free Trial，同 FAQ「no trial needed」講法唔一致"
+   ]
+  ],
+  "steel": [
+   "Launch $0/月，一次性 $30 credits，官方明說唔使信用卡，到帳後 90 日過期；10 並發瀏覽器會話、單會話最長 1 小時、60 請求/分鐘、最多 3 seats、數據保留 7 日。瀏覽器 $0.10/小時按秒計、代理頻寬 $10/GB、CAPTCHA $3/1,000、/scrape $5/1,000 另加會話時長；預付制，餘額歸零拒絕新會話",
+   "2026-12-31 電郵連結註冊實測：冇綁卡冇充值，計劃 Launch，餘額 $30.00（Included $30/$30、Purchased $0），冇付款方式，auto top-up 未開啟；帳戶頁冇顯示到期日",
+   [
+    "一次性額度官方話 90 日過期，帳戶頁唔顯示到期日",
+    "Steel 代理、CAPTCHA solving 同 Stealth Browser 要先充值至少 $10 付費 credits 驗證帳戶，免費額度唔計",
+    "auto top-up 可選，要保持關閉",
+    "官方文件引導 agent 讀 install.md 自行安裝 CLI/skill，安裝前先審查"
+   ]
   ]
  },
  "ja": {
@@ -1608,7 +1654,7 @@
    ]
   ],
   "google-vids": [
-   "2027-01-31までAI動画を最大25本無料生成",
+   "2027-01-31までAI動画を最大25本無料生成（個人GoogleおよびWorkspaceアカウント対象、従来は月4本）",
    "生成前にアカウントにはAI動画枠が250秒残っていると表示され、3秒の720p動画を1本生成した後は247秒に。カード登録・支払い・アップグレードの要求は一切なし。実測アカウントにはGoogle AI Plusが付いていたが、公式の上限表ではAI Plusも無料の個人アカウントと同じ月60秒で、250秒は通常プランの上限を上回る。プランなしの無料アカウントは別途未検証",
    [
     "枠は本数ではなく秒数で消費される。250秒はデフォルトの10秒/本でちょうど25本分。短くすれば本数は増え、長くすれば減る",
@@ -2085,7 +2131,7 @@
    ]
   ],
   "junie-lite": [
-   "JetBrainsアカウント全てに自動で含まれる無料モデル層。カード不要、公開クォータなし、初回リクエストで有効化。JetBrains Air / Junie CLI専用で汎用APIではない",
+   "JetBrainsアカウント全てに自動で含まれる無料モデル層。カード不要、公開クォータなし、初回リクエストで有効化。JetBrains Air / Junie CLI専用で汎用APIではない。通常利用ではほぼ無制限と主張",
    "2026-12-26にメールでJetBrainsアカウントを登録（国はHong Kong）、カードもサブスクもなし。Junie CLI 26.12.2で認可するとデフォルトモデルがJunie Liteで、最初のテストリクエストが成功。ログで基盤モデルjunie-lite/gpt-6-luna、コスト0を確認。アカウント画面に有効なAI Free/Junie特典は表示されず、有料のAI Pro/Ultimateのみ",
    [
     "期限の説明が矛盾：ドキュメントは常設の無料層、ホームページの注記は2026-12-31まで。その日以降に再確認が必要",
@@ -2327,6 +2373,29 @@
     "個人用途のみ、商用は有料プランが必要",
     "マイニング/スパム/攻撃/フィッシング禁止",
     "運営者はカメルーン。正確な法的主体は公開ページに明記なし"
+   ]
+  ],
+  "coderabbit": [
+   "Individual Developer（個人GitHubアカウント限定）：開発者1名あたり月50 Carrot credits（$50）、Essentials/Advancedで同一残高を共有し、Review、Verify、Deep Scan、CodeRabbit Agentをカバー。未使用分は更新時に失効し繰り越しなし。公開リポジトリのレビューはクレジットを消費しない",
+   "2026-12-30にGitHubログインで登録を実測：カードなし、プランはIndividual Developer/Essentials、残高50/50 Carrot credits、利用量0、2027-01-30 23:40リセット（タイムゾーン表示なし）、支払い方法0件、有料利用と複数開発者カバーはいずれも無効で枠超過時は一時停止。GitHub Appは公開リポジトリ1つだけに認可",
+   [
+    "個人リポジトリで最初に条件を満たすプライベートPRの作者のみ対象。他者が開いたPR、または他者のコミットが1つでもあるPRはスキップされる",
+    "複数開発者の有料カバーを有効化すると毎月の無料クレジットが終了する。誤って有効化しないこと",
+    "Essentialsは25ファイルごとに1 Carrotで、re-reviewは毎回別途課金",
+    "GitHub Appは選択したリポジトリのcode/pull requests/issues/workflowsの読み書きを要求する。指定リポジトリのみ選択を推奨",
+    "公式には顧客コードは学習に使わないが、オープンソースプロジェクトは例外で、OSSをシステム学習に使うと明記",
+    "review cachingとKnowledge Baseはデータを保存する。Knowledge Baseはknowledge_base.opt_outでオプトアウト可",
+    "オンボーディングのボタンはBegin Free Trialだが、FAQはno trial neededと説明が食い違う"
+   ]
+  ],
+  "steel": [
+   "Launch $0/月、一回限り$30 credits、公式にクレジットカード不要と明記、付与から90日で失効。同時10ブラウザセッション、1セッション最長1時間、60リクエスト/分、最大3 seats、データ保持7日。ブラウザ$0.10/時間（秒課金）、プロキシ帯域$10/GB、CAPTCHA $3/1,000、/scrape $5/1,000にセッション時間加算。前払い制で残高ゼロでは新規セッション拒否",
+   "2026-12-31にメールリンクで登録を実測：カード・チャージなし、プランはLaunch、残高$30.00（Included $30/$30、Purchased $0）、支払い方法なし、auto top-up無効。アカウント画面に失効日の表示なし",
+   [
+    "一回限りのクレジットは公式には90日で失効し、アカウント画面に失効日が表示されない",
+    "Steelプロキシ、CAPTCHA solving、Stealth Browserは有料creditsを少なくとも$10チャージしてアカウント確認が必要。無料分は算入されない",
+    "auto top-upは任意。有効化しないこと",
+    "公式ドキュメントはagentにinstall.mdを読ませてCLI/skillを自己インストールさせる導線。インストール前に監査すること"
    ]
   ]
  }

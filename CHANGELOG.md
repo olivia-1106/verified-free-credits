@@ -1,5 +1,9 @@
 # 变更日志
 
+## 2026-12-31
+
+- 新增 CodeRabbit、Steel 两条（现 94 条：实测可领 57、陷阱 7、有门槛 26、已过期 4），四种语言同步，并修正三处四语口径（Articul8 英文版补信心分数、Google Vids 三版标题补适用账号限定、Junie Lite 三版补「宣称日常使用近乎无限」）。CodeRabbit（实测可领）：GitHub 登录注册免绑卡，Individual Developer/Essentials 每月 50 Carrot credits（$50）账号实测到账、用量 0、2027-01-30 23:40 重置（时区未标），无付款方式、付费用量与多开发者覆盖未启用；只覆盖个人仓库第一个合格私有 PR 作者、启用多开发者付费覆盖会终止免费额度、GitHub App 读写权限与 OSS 训练例外已标注。Steel（实测可领）：邮箱链接注册免绑卡，Launch 一次性 $30 credits 账号实测到账、无付款方式、auto top-up 未开启，账号页未显示到期日（官方称 90 天）；Steel 代理/CAPTCHA/Stealth 须先充值至少 $10 付费 credits 已标注。
+
 ## 2026-12-30
 
 - 新增 SnapDeploy、Runta、serv00、KmerHosting 四条（现 92 条：实测可领 55、陷阱 7、有门槛 26、已过期 4），四种语言同步。SnapDeploy（实测可领）：邮箱验证码注册免绑卡，Free Tier $0/forever、100.0 小时剩余、无付款方式，一键 Flask 示例容器实际 RUNNING 且公开 URL 返回页面；约 15 分钟睡眠仅浏览器唤醒、无持久磁盘、US East 单区，首月 free trial 措辞与 Small vCPU 口径冲突已标注。Runta（有门槛）：官网称每 organization 一次性 $50 trial credits 免绑卡，注册后工作区 HIGH DEMAND 排队，$50 是否到账等全部未核实。serv00（有门槛）：波兰非营利免费 FreeBSD 虚拟主机，申请已受理待人工审核，账号未开通、规格未实测，国家列表无 Hong Kong。KmerHosting（有门槛）：免费 LXC VPS 账号页规格与官网一致，但名额已满加入 waitlist，未开通、SSH 未实测。

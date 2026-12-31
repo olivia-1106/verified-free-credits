@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -36,7 +36,7 @@
    "id": "articul8-bivia",
    "name": "Articul8 Bivia",
    "offer_claimed": "1B free tokens",
-   "offer_verified": "1.0B free tokens (not 10B), expires in 90 days; Bivia is a decision model returning typed decisions, not a chat model",
+   "offer_verified": "1.0B free tokens (not 10B), expires in 90 days; Bivia is a decision model returning typed decisions with confidence scores, not a chat model",
    "pitfalls": [
     "是决策模型不是聊天模型",
     "key 只显示一次"
@@ -2353,6 +2353,70 @@
     "仅个人用途，商业须付费",
     "禁挖矿/垃圾邮件/攻击/钓鱼",
     "运营方在喀麦隆，具体法律实体公开页未明"
+   ]
+  },
+  {
+   "id": "coderabbit",
+   "name": "CodeRabbit",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "devtool",
+    "ai"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Individual Developer (personal GitHub account only): 50 Carrot credits ($50) per month for one developer, shared across Essentials/Advanced and covering Review, Verify, Deep Scan and CodeRabbit Agent; unused credits expire at renewal and do not roll over; public-repository reviews do not consume credits",
+   "offer_verified": "Registered with GitHub on 2026-12-30, no card: plan Individual Developer / Essentials, 50 of 50 Carrot credits left, usage 0, resets 2027-01-30 23:40 (timezone not shown), 0 payment methods, paid usage and multi-developer coverage both off so usage pauses past the credits; the GitHub App was authorized for one public repository only",
+   "expiry": "monthly credits expire at renewal, no rollover; account showed reset 2027-01-30 23:40 (timezone not shown)",
+   "renewal": "50 Carrot credits ($50) monthly for one developer",
+   "source_url": "https://www.coderabbit.ai/pricing",
+   "verified_date": "2026-12-30",
+   "pitfalls_en": [
+    "Only covers the author of the first eligible private PR in a personal repository; a PR opened by someone else, or with even one commit from someone else, is skipped",
+    "Enabling paid multi-developer coverage ends the monthly free credits; do not turn it on by mistake",
+    "Essentials costs 1 Carrot per 25 files and every re-review is billed separately",
+    "The GitHub App asks for read/write on code, pull requests, issues and workflows for selected repositories; select only specific repositories",
+    "Officially customer code is not used for training, but open-source projects are an exception and the official policy says OSS is used to train its systems",
+    "Review caching and the Knowledge Base store data; Knowledge Base can be opted out (knowledge_base.opt_out)",
+    "Onboarding button says Begin Free Trial while the FAQ says no trial is needed; wording conflicts"
+   ],
+   "pitfalls": [
+    "只覆盖个人仓库第一个合格私有 PR 的作者；他人开 PR 或贡献一个 commit，该 PR 即被跳过",
+    "启用多开发者付费覆盖会终止每月免费额度，不要误开",
+    "Essentials 每 25 个文件 1 Carrot，每次 re-review 单独计费",
+    "GitHub App 对所选仓库要求 code/pull requests/issues/workflows 读写权限，建议只选指定仓库",
+    "官方称客户代码不用于训练，但开源项目为例外，官方明说用 OSS 训练其系统",
+    "review caching 与 Knowledge Base 会存储数据，Knowledge Base 可用 knowledge_base.opt_out 退出",
+    "onboarding 按钮名为 Begin Free Trial，与 FAQ「no trial needed」口径不一致"
+   ]
+  },
+  {
+   "id": "steel",
+   "name": "Steel",
+   "status": "verified",
+   "card_required": "no",
+   "category": [
+    "cloud",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Launch $0/month with one-time $30 credits, officially no credit card needed; credits expire 90 days after landing; 10 concurrent browser sessions, up to 1 hour per session, 60 requests/minute, up to 3 seats, 7-day data retention. Browser $0.10/hour billed per second, proxy bandwidth $10/GB, CAPTCHA $3/1,000, /scrape $5/1,000 plus session time; prepaid, zero balance rejects new sessions",
+   "offer_verified": "Registered by email link on 2026-12-31, no card and no top-up: plan Launch, balance $30.00 (Included $30/$30, Purchased $0), no payment method, auto top-up not enabled; the account pages showed no expiry date",
+   "expiry": "one-time $30, officially expires 90 days after landing; account page shows no expiry date",
+   "renewal": "one-time, does not refresh",
+   "source_url": "https://steel.dev/pricing",
+   "verified_date": "2026-12-31",
+   "pitfalls_en": [
+    "One-time credits expire after 90 days (official claim) and the account page does not show the expiry date",
+    "Steel proxy, CAPTCHA solving and Stealth Browser require topping up at least $10 of paid credits first; the free credits do not count",
+    "Auto top-up is optional; keep it off",
+    "Official docs steer agents to read an install.md and install the CLI/skill themselves; audit before installing"
+   ],
+   "pitfalls": [
+    "一次性额度官方称 90 天过期，账号页不显示到期日",
+    "Steel 代理、CAPTCHA solving 与 Stealth Browser 须先充值至少 $10 付费 credits 验证账号，免费额度不算",
+    "auto top-up 可选，须保持关闭",
+    "官方文档引导 agent 读取 install.md 自行安装 CLI/skill，安装前先审查"
    ]
   }
  ]
