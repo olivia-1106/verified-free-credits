@@ -4,7 +4,7 @@
 
 免费云 / GPU / AI API / 开发者工具额度，每条区分「官网宣称」与「账号实测到账」，专记绑卡陷阱、地区限制、电话/实名门槛、到期与签到规则。**本库每日更新**：新平台核实后增补，过期条目标记保留，实际看到的变更记入 CHANGELOG。本库每天检查一次，两次检查之间发生的金额或规则变化可能被漏掉，CHANGELOG 只记录实际看到的变更，不猜测中间步骤。
 
-共 **94** 条 · 实测可领 57 · 陷阱 7 · 有门槛 26 · 已过期 4 · 更新于 2026-12-31
+共 **96** 条 · 实测可领 57 · 陷阱 7 · 有门槛 28 · 已过期 4 · 更新于 2027-01-01
 
 筛选站：[olivia-1106.github.io/verified-free-credits](https://olivia-1106.github.io/verified-free-credits/) · 结构化数据：[`data/offers.json`](data/offers.json) · 变更日志：[`CHANGELOG.md`](CHANGELOG.md)
 
@@ -84,7 +84,7 @@
 | **[Inferaft](https://inferaft.com/pricing)** | LLM API | 每日 5M 免费 DeepSeek V4.1 Flash tokens，无套餐免绑卡，至 2027-03-30 | 定价页宣称每日 5M tokens（输入+输出合并、00:00 UTC 重置、任意 5 小时上限 2M、并发 2），无套餐免绑卡至 2027-03-30。2026-12-23 Google 注册成功（新注册只接受 Google，无手机号/绑卡/证件验证），但控制台明示免费名额已被先注册账号占满：Current plan No plan、余额 $0.00、账号内无免费额度显示。没绑卡没订阅、key 未新建。名额是否释放未说明、未核实 | 否 | claimed until 2027-03-30; free slots full at check time | 2026-12-23 | 定价页仍宣称每日 5M 免绑卡，新注册账号实测名额已满、No plan、余额 $0；名额日后是否释放、有无排队机制未说明，未核实；第三方网关，私人代码勿喂 |
 | **[AIEEV Air Cloud](https://www.aieev.com/post/new-air-cloud-launch)** | 云, GPU | 官方宣称 2026-12-24 前在新 Air Cloud 控制台注册者，圣诞节获 $50 credit，每人一份 | 2026-12-24 GitHub 注册不绑卡，余额 0.00 C。12-26 账号被以推广 credit 滥用为由限制；申诉后 12-27 恢复 active 并致歉、明说不代表用户有不当行为，但暂停向韩国以外账号发放推广 credit、$50 不补发。复查余额仍 0.00 C、无任何 credit 明细 | 否 | promo ended; grants outside Korea paused, no resume date · none; the $50 was not paid | 2026-12-27 | 韩国以外账号推广 credit 已暂停发放，恢复时间未公布；活动期间账号曾被以推广滥用为由限制，申诉后恢复但 credit 不补发；无 credit 时无法启动任何资源 |
 
-## 🚧 有门槛（绑卡/电话/实名/审核）（26）
+## 🚧 有门槛（绑卡/电话/实名/审核）（28）
 
 | 名称 | 品类 | 官网宣称 | 实测结果 | 绑卡 | 到期/刷新 | 核实 | 坑 |
 |---|---|---|---|---|---|---|---|
@@ -114,6 +114,8 @@
 | **[Runta](https://runta.com/pricing/)** | 云, 开发者工具 | 每 organization 一次性 $50 trial credits、免绑卡可启动 runtime、只抵按量用量不能买 $30/$50 月付套餐、无套餐预付按量无月最低消费（手动充值最低 $5）、试用合计上限 32 vCPU/64 GiB、官网未写到期日 | 2026-12-29 邮箱验证码注册实测：没绑卡未付费未填手机号，onboarding 完成后工作区因 HIGH DEMAND 排队 Queued、称就绪后邮件通知，$50 是否到账/到期/付款方式/单价/runtime 全部未核实 | 否 | $50 one-time, no expiry date published; not yet verified in account · one-time, does not refresh | 2026-12-29 | 注册后工作区容量排队，额度未进账号实测；一次性不刷新，到期未公布；模型费用不含，须自备模型账号/key；egress 白名单受控，不能当中继；按量单价当前定价页未显示（第三方旧口径 $0.0504/vCPU-时+$0.0162/GiB-时须账号复核）；余额归零停用量与条款余额转负停账号收利息口径并存；条款禁挖矿与滥用试用额度 |
 | **[serv00](https://www.serv00.com/)** | 云, 开发者工具 | 波兰 ADMIN.NET.PL 非营利免费虚拟主机（FreeBSD、无 root、非 VPS），官网宣称 3 GB SSD、512 MB RAM、15 个系统进程、流量不限、100 个网站、MySQL ×10 + PostgreSQL ×3 + MongoDB ×3、3 个 TCP/UDP 端口、SSH + DevilWEB 面板、cron、免费子域名 login.serv00.net、可绑自有域名、每日备份保留 7 天、无广告，服务器在欧盟，条款写明站上所有服务免费 | 2026-12-29 邮箱申请实测：表单只要姓名/用户名/邮箱/国家/知识验证题，没绑卡未付费未填手机号，页面确认受理并等待人工审核（通常数小时至 72 小时），账号未开通、规格未进账号实测 | 否 | manual review pending; 90 days without panel/SSH login deletes the account (terms) · free hosting, no renewal stated; log in at least every 90 days (terms) | 2026-12-29 | 人工审核且名额有限，满员关注册；注册国家列表无 Hong Kong（须选其他国家）；90 天不登录面板或 SSH 自动删号，数据不可恢复；一人一号，可无理由封号；条款禁代理/VPN/隧道/Alist/Nezha，只限网站/邮件/仓库用途；FreeBSD 非 Linux，无 SLA，支持只有论坛；账号与 serv00.net 域名属 serv00，不得转售 |
 | **[KmerHosting](https://kmerhosting.com/services/free-vps)** | 云, 开发者工具 | 喀麦隆运营、法国服务器的免费 LXC VPS，$0 永久免费免绑卡，1 vCPU、256 MB RAM、3 GB 磁盘、每月 3 GB 流量（超量限速）、200 Mbit/s、root + SSH、无快照，共享 IPv4 给 1 个 SSH TCP 端口 + 同号 UDP、自有域名 HTTPS，文档明写个人 WireGuard 可用 | 2026-12-29 邮箱注册实测：国家可选 Hong Kong、电话选填，没绑卡未付费；账号页规格与官网一致，但 Free VPS 名额已满、已加入 waitlist（无排名/预计等待，称可用时邮件通知），未开通、SSH 未实测 | 否 | waitlist, no opening date; use at least every 30 days once provisioned (terms) · 3 GB traffic/month (claimed); 30 days unused stops it, 60 days deletes data | 2026-12-29 | 名额有限满员 waitlist，开通须申请审批；每 30 天至少使用一次（开门户页/终端或 SSH，拷文件不算），30 天停机、60 天连数据删除；每月仅 3 GB 流量；共享 IPv4，无独立 IP；仅个人用途，商业须付费；禁挖矿/垃圾邮件/攻击/钓鱼；运营方在喀麦隆，具体法律实体公开页未明 |
+| **[Hello](https://hello.ai)** | ai, 开发者工具 | Hello AI 助手（hello.ai，日本 HelloAI 2026-12-24 发布，公开报道称香港为首发九个市场之一）免费计划：免费点数只显示百分比，绝对值不公布；付费 Plus/Max 与点数包走应用内购（公开报道点数包 5,000 点起） | 2027-01-01 Google 注册实测：香港直连可用、无绑卡；须验手机号，香港号码收不到验证码、美国号码可以。免费点数初始剩余 100%、2027-01-31 重设；约 6 个任务（联网研究、终端命令、浏览器填表、CSV 生成、定时）用掉 3%。沙箱实测：gVisor、2 核、2.0 GiB 内存、9.8G /workspace 账号级共享、root，Python/Node/Git，无 Docker/gcc | 否 | free points reset 2027-01-31 as shown in account; purchased top-up points do not reset and are usable for 6 months after purchase · monthly reset shown in account; absolute free amount not published | 2027-01-01 | 须验手机号；香港号码收不到验证码，美国号码可以（2027-01-01 实测）；免费点数只显示百分比，绝对值不公布，重任务消耗未实测；隔夜沙箱文件持久与隔天记忆召回未核实；文件下载到手机未确认；API/MCP 未核实 |
+| **[Hark](https://hark.com)** | ai, 开发者工具 | hark pro 免费档（hark.com；账号显示 pro² US$20/月起）：免费档有每日与每月双上限，只显示百分比，绝对值不公布 | 2027-01-01 经美国代理注册实测：无绑卡；须验手机号，香港号码收不到验证码、美国号码可以；注册方式与香港直连使用未确认。账号显示每日上限 2027-01-02 13:46 重置、每月上限 2027-02-01 11:46 重置；约 5 个任务（联网研究、终端命令、浏览器填表、CSV 生成、定时）用掉每日 4%、每月 1%。沙箱实测：ARM64、2 核、7.8 GiB 内存、/workspace 为 JuiceFS，Python/Node/Git，无 Docker/gcc | 否 | daily and monthly percentage caps; account showed resets 2027-01-02 13:46 (daily) and 2027-02-01 11:46 (monthly) · daily plus monthly caps, percentages only; absolute free amounts not published | 2027-01-01 | 须验手机号；香港号码收不到验证码，美国号码可以（2027-01-01 实测）；经美国代理注册；香港直连使用与注册方式未确认；免费上限只显示百分比，绝对值不公布，重任务消耗未实测；/workspace 为 JuiceFS 显示 1.0P 虚拟容量，实际配额未知，隔夜持久未核实；文件下载到手机未确认；API/MCP 未核实 |
 
 ## ⌛ 已过期 / 已关闭（4）
 

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "note": "Public offer terms and first-hand verified outcomes only. No personal account data, balances, or keys.",
  "offers": [
   {
@@ -2417,6 +2417,66 @@
     "Steel 代理、CAPTCHA solving 与 Stealth Browser 须先充值至少 $10 付费 credits 验证账号，免费额度不算",
     "auto top-up 可选，须保持关闭",
     "官方文档引导 agent 读取 install.md 自行安装 CLI/skill，安装前先审查"
+   ]
+  },
+  {
+   "id": "hello",
+   "name": "Hello",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "ai",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "Free plan for the Hello AI assistant (hello.ai, launched 2026-12-24 by Japan's HelloAI, Hong Kong among the first nine markets per public reports): free points are shown only as a percentage and the absolute amount is not published; paid Plus/Max tiers and point packs are sold as in-app purchases (packs from 5,000 points per public reports)",
+   "offer_verified": "Registered with Google on 2027-01-01, Hong Kong direct connection worked, no card; phone verification is required and a Hong Kong number did not receive the code while a US number did. Free points showed 100% remaining at the start with reset on 2027-01-31; about 6 tasks (web research, terminal commands, browser form filling, CSV generation, scheduling) used 3%. Sandbox tested: gVisor, 2 cores, 2.0 GiB RAM, 9.8G /workspace shared account-wide, root, Python/Node/Git, no Docker/gcc",
+   "expiry": "free points reset 2027-01-31 as shown in account; purchased top-up points do not reset and are usable for 6 months after purchase",
+   "renewal": "monthly reset shown in account; absolute free amount not published",
+   "source_url": "https://hello.ai",
+   "verified_date": "2027-01-01",
+   "pitfalls_en": [
+    "Phone verification required; a Hong Kong number did not receive the code, a US number worked (tested 2027-01-01)",
+    "Free points are shown only as a percentage; the absolute amount is not published and heavy-task cost is untested",
+    "Overnight sandbox file persistence and next-day memory recall untested",
+    "File download to phone unconfirmed; API/MCP untested"
+   ],
+   "pitfalls": [
+    "须验手机号；香港号码收不到验证码，美国号码可以（2027-01-01 实测）",
+    "免费点数只显示百分比，绝对值不公布，重任务消耗未实测",
+    "隔夜沙箱文件持久与隔天记忆召回未核实",
+    "文件下载到手机未确认；API/MCP 未核实"
+   ]
+  },
+  {
+   "id": "hark",
+   "name": "Hark",
+   "status": "gated",
+   "card_required": "no",
+   "category": [
+    "ai",
+    "devtool"
+   ],
+   "verification_method": "account",
+   "offer_claimed": "hark pro free tier (hark.com; pro² from US$20/month as shown in account): the free tier has both daily and monthly caps shown only as percentages, and the absolute amounts are not published",
+   "offer_verified": "Registered via a US proxy on 2027-01-01, no card; phone verification is required and a Hong Kong number did not receive the code while a US number did; sign-up method and Hong Kong direct use unconfirmed. Account showed daily cap resetting 2027-01-02 13:46 and monthly cap resetting 2027-02-01 11:46; about 5 tasks (web research, terminal commands, browser form filling, CSV generation, scheduling) used 4% of the daily cap and 1% of the monthly cap. Sandbox tested: ARM64, 2 cores, 7.8 GiB RAM, /workspace on JuiceFS, Python/Node/Git, no Docker/gcc",
+   "expiry": "daily and monthly percentage caps; account showed resets 2027-01-02 13:46 (daily) and 2027-02-01 11:46 (monthly)",
+   "renewal": "daily plus monthly caps, percentages only; absolute free amounts not published",
+   "source_url": "https://hark.com",
+   "verified_date": "2027-01-01",
+   "pitfalls_en": [
+    "Phone verification required; a Hong Kong number did not receive the code, a US number worked (tested 2027-01-01)",
+    "Registration was via a US proxy; Hong Kong direct use and the sign-up method are unconfirmed",
+    "Free caps are shown only as percentages; absolute amounts are not published and heavy-task cost is untested",
+    "/workspace shows 1.0P virtual JuiceFS capacity; the real quota is unknown, and overnight persistence is untested",
+    "File download to phone unconfirmed; API/MCP untested"
+   ],
+   "pitfalls": [
+    "须验手机号；香港号码收不到验证码，美国号码可以（2027-01-01 实测）",
+    "经美国代理注册；香港直连使用与注册方式未确认",
+    "免费上限只显示百分比，绝对值不公布，重任务消耗未实测",
+    "/workspace 为 JuiceFS 显示 1.0P 虚拟容量，实际配额未知，隔夜持久未核实",
+    "文件下载到手机未确认；API/MCP 未核实"
    ]
   }
  ]
